@@ -53,3 +53,23 @@
 - 下一轮：在独立可用的 QCAD CE 或另一真正支持该 DXF 的原生编辑器中补 B 固定路线并做独立回读；然后将关联尺寸的实际更新、状态所有权与明确锁/事务加入试验。并行深入现有 MechCraft、EngiWorld、OS-Helix、KiCad Agentic MCP 和 FreeCAD 集成的真实机制，避免重复研究。当前没有足够的对照结果足以宣称动态选择策略优于已有工具。
 
 参考：[FreeCAD DXF 官方文档](https://github.com/FreeCAD/FreeCAD-documentation/blob/main/wiki/Draft_DXF.md)、[EngiWorld 正文](https://arxiv.org/html/2609.37686v1)、[MechCraft 正文](https://arxiv.org/html/2612.10499v1)。
+
+
+## 6. 专项失败处理复验（2026-12-24，第一轮之后）
+
+按用户要求对 B 进行一次定向诊断，保留前面三次失败证据。原试件 run1/base.dxf 的 SHA-256 在诊断前后均为 `40733c239ef31560b75de7329d502cec6da83542f81850d882094b203ff26f1c`，所有试验输出独立保存。
+
+FreeCAD 1.0.0 的 [原生 DXF 导入源码](https://github.com/FreeCAD/FreeCAD/blob/1.0.0/src/Mod/Import/App/dxf/ImpExpDxf.cpp) 公开了图层保留和几何分组参数；[Import.readDXF](https://github.com/FreeCAD/FreeCAD/blob/1.0.0/src/Mod/Import/App/AppImportPy.cpp) 支持指定独立参数组。对照脚本不改安装文件，用临时参数组和独立会话。实际观察 `GuiUp=0`，在另一个空文档中调用 Draft.make_layer 后，其 `ViewObject` 是 None。源码在构造图层时获取 ViewObject 并设置视图属性，这与异常现象相符；尚未通过带符号原生堆栈确定具体出错语句，因此只认定触发条件，不声称已定位全部上游根因。
+
+| 对照条件 | 导入 | 实际结果 |
+|---|---|---|
+| 原始默认配置 | ERROR | RuntimeError，2 个部分图层对象 |
+| 独立参数组，保留图层+合并几何 | ERROR | 同类型异常，2 个部分图层对象 |
+| 同参数组，仅关闭原图层保留（dxfUseDraftVisGroups=False） | 成功 | 2 个复合几何，不能按现有单目标对象契约唯一修改 |
+| 再关闭几何分组（groupLayers=False, dxfCreatePart=True） | 成功 | 9 个单对象，唯一目标圆；FreeCAD 原生修改并导出 |
+
+用**原有、未改变的** gate 回读最后一份原生 DXF：目标中心仍为 (10,10,0) mm，半径 4 mm，其余三孔仍为 3 mm，轮廓位置保留，单位是 mm；然而 `model`、`block`、`layers` 三项不通过，原 TITLEBOX 只剩一条线，块引用和 NAME 属性消失，原指定图层被以对象名称替换。
+
+**结论：导入执行层障碍已经可规避，完整工程交付仍 FAIL。** 不把丢失图层与块属性的导出用于替代原文档，也不降低验收标准。此案例应将 B 的能力进一步拆分为原生几何读取/修改与完整文档语义往返；下一阶段可用 B 的读取结果辅助几何验证，或补真正支持同等 DXF 语义的原生编辑器，保留 A/H 路线作为可用基线。
+
+证据：[专项脚本](retry/probe_import.py) 与 [四组参数对照和原 gate 完整记录](retry/retry-results.json)。复现：先通过原研究脚本产生 run1/base.dxf，再从实验目录运行匹配 FreeCAD 的系统 Python，例如 `/usr/bin/python3 retry/probe_import.py single_shapes run1/base.dxf retry/single_shapes`（Linux 原生库与模块位于已安装 FreeCAD 默认路径；独立进程，建议为每个模式使用独立 HOME/XDG_CONFIG_HOME 和 QT_QPA_PLATFORM=offscreen）；其他模式依次为 original、layer_preserve、no_layers。原始失败与后续诊断结果均留存。
