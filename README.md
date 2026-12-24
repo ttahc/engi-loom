@@ -1,2 +1,15 @@
-# catia-mcp
-Model Context Protocol (MCP) server for CATIA V5 automation and AI-assisted CAD workflows.
+# EngiLoom（工枢）
+
+**Adaptive AI Engineering Design Engine · 自适应 AI 工程设计引擎**
+
+One Design, Many Paths.
+
+EngiLoom is an early-stage research project exploring how AI can select and combine lawful, verifiable execution methods to deliver mechanical engineering artifacts. Methods may include structured file editing, native application APIs, command-line tools, scripts, geometry kernels, graphical interaction, and other suitable techniques. The priority is engineering correctness, preservation of design intent, and reproducibility rather than any particular interaction method.
+
+工枢面向工程设计目标，研究多种合法、可验证的执行手段及其组合、状态交接、工程语义保持与结果验收。先查重、复用成熟方案，再设计可证伪的对照实验。当前处于研究和原型阶段，尚不宣称支持任意格式、跨软件可靠执行或已建立创新性。
+
+## Research / 研究
+
+- [机械工程格式与既有研究地图（中文）](docs/research/landscape.zh-CN.md)：格式体系、论文、数据、标准、开源项目、重复风险、验证方向。
+
+The project uses synthetic or appropriately licensed public test artifacts. Closed-source vendor files and interfaces are considered only through authorized, documented access. No third-party code or data is incorporated merely because it is publicly viewable.
