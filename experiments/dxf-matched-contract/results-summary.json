@@ -1,0 +1,371 @@
+{
+  "scope": "three isolated sequential synthetic DXF runs; do not infer concurrency or generalized CAD fidelity",
+  "runs": [
+    {
+      "run": 1,
+      "python": "3.12.16",
+      "platform": "Linux-6.18.64-x86_64-with-glibc2.41",
+      "ezdxf": "1.4.5",
+      "assertions": {
+        "fixture_valid": true,
+        "positive": true,
+        "direct": true,
+        "negative_controls": true,
+        "blind_loss_detected": true,
+        "stale_refused": true,
+        "replay": true,
+        "target_conflict": true,
+        "source_unchanged": true,
+        "hybrid": true
+      },
+      "direct": {
+        "pass": true,
+        "seconds_including_gate": 0.046573
+      },
+      "native_whole": {
+        "version": [
+          "1",
+          "0",
+          "0",
+          "",
+          "https://code.launchpad.net/~vcs-imports/freecad/trunk",
+          "2026/08/25 11:49:11"
+        ],
+        "gui_up": false,
+        "stage": "native_import",
+        "status": "error",
+        "error_type": "RuntimeError",
+        "error": "<function _import at <runtime address>> returned a result with an exception set",
+        "partial_objects": [
+          {
+            "name": "Layer",
+            "type": "App::FeaturePython"
+          },
+          {
+            "name": "LayerContainer",
+            "type": "App::DocumentObjectGroupPython"
+          }
+        ],
+        "returncode": 2,
+        "seconds": 2.544513
+      },
+      "native_circle": {
+        "status": "ok",
+        "curve": {
+          "radius": 4.0,
+          "center": [
+            10.0,
+            10.0,
+            0.0
+          ],
+          "length": 25.132741228718345
+        },
+        "seconds": 0.536393,
+        "returncode": 0
+      },
+      "hybrid": {
+        "pass": true,
+        "merge_seconds_including_gate": 0.038171
+      },
+      "negative_cases": {
+        "wrong_hole": [
+          "model"
+        ],
+        "moved_center": [
+          "model"
+        ],
+        "deleted_title": [
+          "model"
+        ],
+        "wrong_attribute": [
+          "model"
+        ],
+        "wrong_units": [
+          "units"
+        ],
+        "unrequested_note": [
+          "model"
+        ],
+        "unchanged_target_negative": [
+          "model"
+        ]
+      },
+      "blind_stale_overwrite": {
+        "note_preserved": false,
+        "hole_only": true
+      },
+      "guarded_stale": {
+        "status": "CONFLICT",
+        "current_intact": true
+      },
+      "replay": true,
+      "same_target_conflict": {
+        "status": "TARGET_CONFLICT",
+        "input_intact": true,
+        "no_output": true
+      },
+      "artifact_sha256": {
+        "base.dxf": "40733c239ef31560b75de7329d502cec6da83542f81850d882094b203ff26f1c",
+        "blind-overwrite.dxf": "4560211a5987c8c8480f784fa6b3a892001451a011705ee12692ed2644a8f639",
+        "circle-native.dxf": "2dab2bf278e70641147941b1688a80e726baff065d06d0894198e8904855b336",
+        "current.dxf": "3cd45b04b6f6d6633bf17c4d50c7d36b962a2548eff14b43acf57ea8a39fbe32",
+        "deleted_title.dxf": "89c7445bf74d9cae3c8bbddc1c6414ba5ae35a90b7b00ddebf36c092fe1f651c",
+        "direct.dxf": "683a1575af78d3e630450fa65b67d9cecf54434e006e8479f91a6b978f57e962",
+        "fresh-note.dxf": "3cd45b04b6f6d6633bf17c4d50c7d36b962a2548eff14b43acf57ea8a39fbe32",
+        "hybrid.dxf": "4560211a5987c8c8480f784fa6b3a892001451a011705ee12692ed2644a8f639",
+        "moved_center.dxf": "d1a17a511a9d91687763266140e570489e163719927c3cbc3cc8e2e2e4f16350",
+        "other-target-edit.dxf": "77d50415eb7c3213b67ccc1668f202bc172b26eb1716703bc567e7687793f8dd",
+        "positive.dxf": "9e6fee9ebb8430a868c820c4bcc0804f011f1fa799955bc267a69d7d8c136d37",
+        "rebased.dxf": "66fd0bc70c05083e9971a34b2606c6d36b9338886b8489c81a4781cc276a1e1e",
+        "unrequested_note.dxf": "e6947bcd1722cdd5d4f21d4e46a8e37c31b8197ef974db1041464f8a18c97dc8",
+        "wrong_attribute.dxf": "61ead73dfec104d21f1600f60aae3fe8e79bce88147794c1dc3d398f1b377324",
+        "wrong_hole.dxf": "11b5f9ba52d654671d519a71acaff707c47118e7bbd55c62ea85a5f05ae3dcad",
+        "wrong_units.dxf": "86e886a74ed75de51ff6cb3c51d1a2b1b65d4b1131d3b123e9b4db7c8ec5c819"
+      }
+    },
+    {
+      "run": 2,
+      "python": "3.12.16",
+      "platform": "Linux-6.18.64-x86_64-with-glibc2.41",
+      "ezdxf": "1.4.5",
+      "assertions": {
+        "fixture_valid": true,
+        "positive": true,
+        "direct": true,
+        "negative_controls": true,
+        "blind_loss_detected": true,
+        "stale_refused": true,
+        "replay": true,
+        "target_conflict": true,
+        "source_unchanged": true,
+        "hybrid": true
+      },
+      "direct": {
+        "pass": true,
+        "seconds_including_gate": 0.042978
+      },
+      "native_whole": {
+        "version": [
+          "1",
+          "0",
+          "0",
+          "",
+          "https://code.launchpad.net/~vcs-imports/freecad/trunk",
+          "2026/08/25 11:49:11"
+        ],
+        "gui_up": false,
+        "stage": "native_import",
+        "status": "error",
+        "error_type": "RuntimeError",
+        "error": "<function _import at <runtime address>> returned a result with an exception set",
+        "partial_objects": [
+          {
+            "name": "Layer",
+            "type": "App::FeaturePython"
+          },
+          {
+            "name": "LayerContainer",
+            "type": "App::DocumentObjectGroupPython"
+          }
+        ],
+        "returncode": 2,
+        "seconds": 2.747379
+      },
+      "native_circle": {
+        "status": "ok",
+        "curve": {
+          "radius": 4.0,
+          "center": [
+            10.0,
+            10.0,
+            0.0
+          ],
+          "length": 25.132741228718345
+        },
+        "seconds": 0.568949,
+        "returncode": 0
+      },
+      "hybrid": {
+        "pass": true,
+        "merge_seconds_including_gate": 0.052393
+      },
+      "negative_cases": {
+        "wrong_hole": [
+          "model"
+        ],
+        "moved_center": [
+          "model"
+        ],
+        "deleted_title": [
+          "model"
+        ],
+        "wrong_attribute": [
+          "model"
+        ],
+        "wrong_units": [
+          "units"
+        ],
+        "unrequested_note": [
+          "model"
+        ],
+        "unchanged_target_negative": [
+          "model"
+        ]
+      },
+      "blind_stale_overwrite": {
+        "note_preserved": false,
+        "hole_only": true
+      },
+      "guarded_stale": {
+        "status": "CONFLICT",
+        "current_intact": true
+      },
+      "replay": true,
+      "same_target_conflict": {
+        "status": "TARGET_CONFLICT",
+        "input_intact": true,
+        "no_output": true
+      },
+      "artifact_sha256": {
+        "base.dxf": "ca055fca8f5b5883966940cf120128e592ce803c52bae2d30548ad5ea1efa92e",
+        "blind-overwrite.dxf": "2b73e51decfde93c8b012e647533519329b03ec777090efed3e3e3762612585c",
+        "circle-native.dxf": "2dab2bf278e70641147941b1688a80e726baff065d06d0894198e8904855b336",
+        "current.dxf": "cbc6e7a55a47386c0a1e1548f94b7cf8a40ca6f1b09825285df25c85a54c0d04",
+        "deleted_title.dxf": "c331e86494efa55ab89e11b3093ff6d61585e0ef3a9169ff8ad1b08ff53fe1b6",
+        "direct.dxf": "bb406e2f1459024507f375a2fda80ae8caa35c8df0271a1f5070ed23f83afcc2",
+        "fresh-note.dxf": "cbc6e7a55a47386c0a1e1548f94b7cf8a40ca6f1b09825285df25c85a54c0d04",
+        "hybrid.dxf": "2b73e51decfde93c8b012e647533519329b03ec777090efed3e3e3762612585c",
+        "moved_center.dxf": "41abbadc5bbd95b0613c02c165163ef04e64baef86da845d0e0cb41488f8e1c8",
+        "other-target-edit.dxf": "6856f8a5c576c7b397be3fad7b3f660459acf51b44f506790a5f10caa7716408",
+        "positive.dxf": "1df32c33f7423a4dfc1db7d608da9b300958e4dc40d652641dfe62c43557c0c0",
+        "rebased.dxf": "d0cd7af917df97fe6c7e41418d112c82a3776cd9cbf736ae8a631234c1b118e3",
+        "unrequested_note.dxf": "75c9087c5009bbf630251b7680b186d528cceaf26e87df7521a104de50bdf516",
+        "wrong_attribute.dxf": "dbc39bfa1c476d2f7b1598b63db5a5f1daba532f965a0ec35520dd439728aee3",
+        "wrong_hole.dxf": "7e6b5dc7e73a4314c0ff8a0843dbcd4e1667adf4cfb186ad356e994c0f128995",
+        "wrong_units.dxf": "044a4effc26e8f881bfcf9438836ed30944d582a8244d614c733b6809795e88d"
+      }
+    },
+    {
+      "run": 3,
+      "python": "3.12.16",
+      "platform": "Linux-6.18.64-x86_64-with-glibc2.41",
+      "ezdxf": "1.4.5",
+      "assertions": {
+        "fixture_valid": true,
+        "positive": true,
+        "direct": true,
+        "negative_controls": true,
+        "blind_loss_detected": true,
+        "stale_refused": true,
+        "replay": true,
+        "target_conflict": true,
+        "source_unchanged": true,
+        "hybrid": true
+      },
+      "direct": {
+        "pass": true,
+        "seconds_including_gate": 0.03619
+      },
+      "native_whole": {
+        "version": [
+          "1",
+          "0",
+          "0",
+          "",
+          "https://code.launchpad.net/~vcs-imports/freecad/trunk",
+          "2026/08/25 11:49:11"
+        ],
+        "gui_up": false,
+        "stage": "native_import",
+        "status": "error",
+        "error_type": "RuntimeError",
+        "error": "<function _import at <runtime address>> returned a result with an exception set",
+        "partial_objects": [
+          {
+            "name": "Layer",
+            "type": "App::FeaturePython"
+          },
+          {
+            "name": "LayerContainer",
+            "type": "App::DocumentObjectGroupPython"
+          }
+        ],
+        "returncode": 2,
+        "seconds": 1.59955
+      },
+      "native_circle": {
+        "status": "ok",
+        "curve": {
+          "radius": 4.0,
+          "center": [
+            10.0,
+            10.0,
+            0.0
+          ],
+          "length": 25.132741228718345
+        },
+        "seconds": 0.411491,
+        "returncode": 0
+      },
+      "hybrid": {
+        "pass": true,
+        "merge_seconds_including_gate": 0.040687
+      },
+      "negative_cases": {
+        "wrong_hole": [
+          "model"
+        ],
+        "moved_center": [
+          "model"
+        ],
+        "deleted_title": [
+          "model"
+        ],
+        "wrong_attribute": [
+          "model"
+        ],
+        "wrong_units": [
+          "units"
+        ],
+        "unrequested_note": [
+          "model"
+        ],
+        "unchanged_target_negative": [
+          "model"
+        ]
+      },
+      "blind_stale_overwrite": {
+        "note_preserved": false,
+        "hole_only": true
+      },
+      "guarded_stale": {
+        "status": "CONFLICT",
+        "current_intact": true
+      },
+      "replay": true,
+      "same_target_conflict": {
+        "status": "TARGET_CONFLICT",
+        "input_intact": true,
+        "no_output": true
+      },
+      "artifact_sha256": {
+        "base.dxf": "0d2259b9dbbbd0415a3445811d9652d20c78c6fb1a00b5291dafc951bcd2b888",
+        "blind-overwrite.dxf": "6b2d6657f57970b1ce39e8f9d6242c39692824d13cc4265c621bb69aa5b24958",
+        "circle-native.dxf": "2dab2bf278e70641147941b1688a80e726baff065d06d0894198e8904855b336",
+        "current.dxf": "ee73297e479981b4e530e79479f85c465c9ac856c48fb6cef5bceb9f87e62c0a",
+        "deleted_title.dxf": "cf35a641e2d5775bd072fed2f657d8561f5a7c15b2f4e2b51e7a4b67422d7afe",
+        "direct.dxf": "4b7a8582d000e08017ebeb0e14a6d8755cf12a66345006ed887f233de3896831",
+        "fresh-note.dxf": "ee73297e479981b4e530e79479f85c465c9ac856c48fb6cef5bceb9f87e62c0a",
+        "hybrid.dxf": "6b2d6657f57970b1ce39e8f9d6242c39692824d13cc4265c621bb69aa5b24958",
+        "moved_center.dxf": "ff0329af0899a97e5c086c3fb950d702ef75954bfd7f7248d295ab5291ae1b4b",
+        "other-target-edit.dxf": "ff5641a85c8795176be3ce5ebae8ca026cb59b66b71c8581c00aee7ad2678ec0",
+        "positive.dxf": "f60b714a09f2fba5f883313c40c3cb212e6667d8f2de296ce55965a1ac304dd8",
+        "rebased.dxf": "9d27e0c30b4bc223dcca39bdf717aedd67ab267823139199fbc22fd357e3e33c",
+        "unrequested_note.dxf": "086632c903fa37c78f3281c5c66b8be8accd580dcce287862b5e16593508df2b",
+        "wrong_attribute.dxf": "1f2fd732682896ea9898a46763f06d0b62a549f43eef6bfe56906bc12d233083",
+        "wrong_hole.dxf": "ba89f281fddada4e347fed23970698d77ca882cd3a516f88e0f8dd56d1c0163c",
+        "wrong_units.dxf": "06edab13b50d4b5396c2032da3ad351a1cfe5001bcc4a747470775fadd555107"
+      }
+    }
+  ]
+}
