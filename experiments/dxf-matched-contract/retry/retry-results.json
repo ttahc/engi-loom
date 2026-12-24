@@ -1,0 +1,519 @@
+{
+  "cases": {
+    "original": {
+      "mode": "original",
+      "gui_up": false,
+      "version": [
+        "1",
+        "0",
+        "0",
+        "",
+        "https://code.launchpad.net/~vcs-imports/freecad/trunk",
+        "2026/08/25 11:49:11"
+      ],
+      "import_status": "error",
+      "exception": "<function _import at <runtime address>> returned a result with an exception set",
+      "objects": [
+        {
+          "name": "Layer",
+          "label": "0",
+          "type": "App::FeaturePython"
+        },
+        {
+          "name": "LayerContainer",
+          "label": "Layers",
+          "type": "App::DocumentObjectGroupPython"
+        }
+      ]
+    },
+    "layer_preserve": {
+      "mode": "layer_preserve",
+      "gui_up": false,
+      "version": [
+        "1",
+        "0",
+        "0",
+        "",
+        "https://code.launchpad.net/~vcs-imports/freecad/trunk",
+        "2026/08/25 11:49:11"
+      ],
+      "import_status": "error",
+      "exception": "<function _import at <runtime address>> returned a result with an exception set",
+      "objects": [
+        {
+          "name": "Layer",
+          "label": "0",
+          "type": "App::FeaturePython"
+        },
+        {
+          "name": "LayerContainer",
+          "label": "Layers",
+          "type": "App::DocumentObjectGroupPython"
+        }
+      ]
+    },
+    "no_layers": {
+      "mode": "no_layers",
+      "gui_up": false,
+      "version": [
+        "1",
+        "0",
+        "0",
+        "",
+        "https://code.launchpad.net/~vcs-imports/freecad/trunk",
+        "2026/08/25 11:49:11"
+      ],
+      "import_status": "ok",
+      "objects": [
+        {
+          "name": "Compound",
+          "label": "Compound",
+          "type": "Part::Feature",
+          "edges": [
+            {
+              "curve": "<class 'Part.Circle'>",
+              "radius": 3.0,
+              "center": [
+                10.0,
+                10.0,
+                0.0
+              ]
+            },
+            {
+              "curve": "<class 'Part.Circle'>",
+              "radius": 3.0,
+              "center": [
+                50.0,
+                10.0,
+                0.0
+              ]
+            },
+            {
+              "curve": "<class 'Part.Circle'>",
+              "radius": 3.0,
+              "center": [
+                50.0,
+                30.0,
+                0.0
+              ]
+            },
+            {
+              "curve": "<class 'Part.Circle'>",
+              "radius": 3.0,
+              "center": [
+                10.0,
+                30.0,
+                0.0
+              ]
+            }
+          ]
+        },
+        {
+          "name": "Compound001",
+          "label": "Compound001",
+          "type": "Part::Feature",
+          "edges": [
+            {
+              "curve": "<class 'Part.Line'>",
+              "vertices": [
+                [
+                  0.0,
+                  0.0,
+                  0.0
+                ],
+                [
+                  60.0,
+                  0.0,
+                  0.0
+                ]
+              ]
+            },
+            {
+              "curve": "<class 'Part.Line'>",
+              "vertices": [
+                [
+                  60.0,
+                  0.0,
+                  0.0
+                ],
+                [
+                  60.0,
+                  40.0,
+                  0.0
+                ]
+              ]
+            },
+            {
+              "curve": "<class 'Part.Line'>",
+              "vertices": [
+                [
+                  60.0,
+                  40.0,
+                  0.0
+                ],
+                [
+                  0.0,
+                  40.0,
+                  0.0
+                ]
+              ]
+            },
+            {
+              "curve": "<class 'Part.Line'>",
+              "vertices": [
+                [
+                  0.0,
+                  40.0,
+                  0.0
+                ],
+                [
+                  0.0,
+                  0.0,
+                  0.0
+                ]
+              ]
+            },
+            {
+              "curve": "<class 'Part.Line'>",
+              "vertices": [
+                [
+                  0.0,
+                  -10.0,
+                  0.0
+                ],
+                [
+                  15.0,
+                  -10.0,
+                  0.0
+                ]
+              ]
+            }
+          ]
+        }
+      ],
+      "shape_count": 2,
+      "target_count": 0
+    },
+    "single_shapes": {
+      "mode": "single_shapes",
+      "gui_up": false,
+      "version": [
+        "1",
+        "0",
+        "0",
+        "",
+        "https://code.launchpad.net/~vcs-imports/freecad/trunk",
+        "2026/08/25 11:49:11"
+      ],
+      "import_status": "ok",
+      "objects": [
+        {
+          "name": "Line",
+          "label": "Line",
+          "type": "Part::Feature",
+          "edges": [
+            {
+              "curve": "<class 'Part.Line'>",
+              "vertices": [
+                [
+                  0.0,
+                  0.0,
+                  0.0
+                ],
+                [
+                  60.0,
+                  0.0,
+                  0.0
+                ]
+              ]
+            }
+          ]
+        },
+        {
+          "name": "Line001",
+          "label": "Line001",
+          "type": "Part::Feature",
+          "edges": [
+            {
+              "curve": "<class 'Part.Line'>",
+              "vertices": [
+                [
+                  60.0,
+                  0.0,
+                  0.0
+                ],
+                [
+                  60.0,
+                  40.0,
+                  0.0
+                ]
+              ]
+            }
+          ]
+        },
+        {
+          "name": "Line002",
+          "label": "Line002",
+          "type": "Part::Feature",
+          "edges": [
+            {
+              "curve": "<class 'Part.Line'>",
+              "vertices": [
+                [
+                  60.0,
+                  40.0,
+                  0.0
+                ],
+                [
+                  0.0,
+                  40.0,
+                  0.0
+                ]
+              ]
+            }
+          ]
+        },
+        {
+          "name": "Line003",
+          "label": "Line003",
+          "type": "Part::Feature",
+          "edges": [
+            {
+              "curve": "<class 'Part.Line'>",
+              "vertices": [
+                [
+                  0.0,
+                  40.0,
+                  0.0
+                ],
+                [
+                  0.0,
+                  0.0,
+                  0.0
+                ]
+              ]
+            }
+          ]
+        },
+        {
+          "name": "Circle",
+          "label": "Circle",
+          "type": "Part::Feature",
+          "edges": [
+            {
+              "curve": "<class 'Part.Circle'>",
+              "radius": 3.0,
+              "center": [
+                10.0,
+                10.0,
+                0.0
+              ]
+            }
+          ]
+        },
+        {
+          "name": "Circle001",
+          "label": "Circle001",
+          "type": "Part::Feature",
+          "edges": [
+            {
+              "curve": "<class 'Part.Circle'>",
+              "radius": 3.0,
+              "center": [
+                50.0,
+                10.0,
+                0.0
+              ]
+            }
+          ]
+        },
+        {
+          "name": "Circle002",
+          "label": "Circle002",
+          "type": "Part::Feature",
+          "edges": [
+            {
+              "curve": "<class 'Part.Circle'>",
+              "radius": 3.0,
+              "center": [
+                50.0,
+                30.0,
+                0.0
+              ]
+            }
+          ]
+        },
+        {
+          "name": "Circle003",
+          "label": "Circle003",
+          "type": "Part::Feature",
+          "edges": [
+            {
+              "curve": "<class 'Part.Circle'>",
+              "radius": 3.0,
+              "center": [
+                10.0,
+                30.0,
+                0.0
+              ]
+            }
+          ]
+        },
+        {
+          "name": "InsertPart",
+          "label": "InsertPart",
+          "type": "Part::Feature",
+          "edges": [
+            {
+              "curve": "<class 'Part.Line'>",
+              "vertices": [
+                [
+                  0.0,
+                  -10.0,
+                  0.0
+                ],
+                [
+                  15.0,
+                  -10.0,
+                  0.0
+                ]
+              ]
+            }
+          ]
+        }
+      ],
+      "shape_count": 9,
+      "target_count": 1,
+      "export_status": "ok"
+    }
+  },
+  "unchanged_gate": {
+    "pass": false,
+    "mismatch": [
+      "model",
+      "block",
+      "layers"
+    ],
+    "observed": {
+      "units": 4,
+      "model": [
+        [
+          "CIRCLE",
+          "Circle",
+          [
+            10.0,
+            10.0,
+            0.0
+          ],
+          4.0
+        ],
+        [
+          "CIRCLE",
+          "Circle001",
+          [
+            50.0,
+            10.0,
+            0.0
+          ],
+          3.0
+        ],
+        [
+          "CIRCLE",
+          "Circle002",
+          [
+            50.0,
+            30.0,
+            0.0
+          ],
+          3.0
+        ],
+        [
+          "CIRCLE",
+          "Circle003",
+          [
+            10.0,
+            30.0,
+            0.0
+          ],
+          3.0
+        ],
+        [
+          "LINE",
+          "InsertPart",
+          [
+            0.0,
+            -10.0,
+            0.0
+          ],
+          [
+            15.0,
+            -10.0,
+            0.0
+          ]
+        ],
+        [
+          "LINE",
+          "Line",
+          [
+            0.0,
+            0.0,
+            0.0
+          ],
+          [
+            60.0,
+            0.0,
+            0.0
+          ]
+        ],
+        [
+          "LINE",
+          "Line001",
+          [
+            60.0,
+            0.0,
+            0.0
+          ],
+          [
+            60.0,
+            40.0,
+            0.0
+          ]
+        ],
+        [
+          "LINE",
+          "Line002",
+          [
+            60.0,
+            40.0,
+            0.0
+          ],
+          [
+            0.0,
+            40.0,
+            0.0
+          ]
+        ],
+        [
+          "LINE",
+          "Line003",
+          [
+            0.0,
+            40.0,
+            0.0
+          ],
+          [
+            0.0,
+            0.0,
+            0.0
+          ]
+        ]
+      ],
+      "block": [],
+      "layers": {}
+    }
+  },
+  "input_sha256_before": "40733c239ef31560b75de7329d502cec6da83542f81850d882094b203ff26f1c",
+  "input_sha256_after": "40733c239ef31560b75de7329d502cec6da83542f81850d882094b203ff26f1c",
+  "output_sha256": "01f590f2198e5107b7a070bef93594d58c33b87d79462bb531d8c2d00923de11",
+  "layer_view_object_none_observed": true
+}
