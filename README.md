@@ -8,6 +8,16 @@ EngiLoom is an early-stage research project exploring how AI can select and comb
 
 工枢面向工程设计目标，研究多种合法、可验证的执行手段及其组合、状态交接、工程语义保持与结果验收。先查重、复用成熟方案，再设计可证伪的对照实验。当前处于研究和原型阶段，尚不宣称支持任意格式、跨软件可靠执行或已建立创新性。
 
+## Reproduce / 快速验证
+
+```sh
+python -m pip install -r requirements-research.txt
+python -B scripts/check_research.py
+```
+
+Python 3.12，合成 DXF 快速验证，不需要原生 CAD、模型 API 或历史证据包。
+详情：[可复现基础](docs/research/reproducibility.md) · [协作规范](CONTRIBUTING.md)。
+
 ## Research / 研究
 
 - [机械工程格式与既有研究地图（中文）](docs/research/landscape.zh-CN.md)：格式体系、论文、数据、标准、开源项目、重复风险、验证方向。
