@@ -1,0 +1,3 @@
+# Minimal portable DXF research smoke test dependency.
+# Native CAD routes require separately documented applications and versions.
+ezdxf==1.4.5
