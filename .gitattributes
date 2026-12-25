@@ -1,0 +1,6 @@
+# Preserve exact historical source hashes on Windows and Linux.
+*.py text eol=lf
+*.md text eol=lf
+*.json text eol=lf
+*.yml text eol=lf
+*.txt text eol=lf
