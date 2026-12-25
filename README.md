@@ -11,5 +11,7 @@ EngiLoom is an early-stage research project exploring how AI can select and comb
 ## Research / 研究
 
 - [机械工程格式与既有研究地图（中文）](docs/research/landscape.zh-CN.md)：格式体系、论文、数据、标准、开源项目、重复风险、验证方向。
+- [第一轮 DXF 多路线实验](experiments/dxf-matched-contract/README.md)：直接编辑、FreeCAD 原生/混合路线、语义丢失与状态交接。
+- [第二轮 DXF 验收契约补强](experiments/dxf-gate-extension/README.md)：9 正、9 负对照，检查圆的世界坐标/法向、目标格式版本与块基点。
 
 The project uses synthetic or appropriately licensed public test artifacts. Closed-source vendor files and interfaces are considered only through authorized, documented access. No third-party code or data is incorporated merely because it is publicly viewable.
