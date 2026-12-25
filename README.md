@@ -15,3 +15,9 @@ Active research and prototype work is maintained in the [research branch](https:
 - [机械工程格式与既有研究地图（中文）](https://github.com/ttahc/engi-loom/blob/research/initial-prototype/docs/research/landscape.zh-CN.md)：格式体系、论文、数据、标准、开源项目、重复风险、验证方向。
 
 The project uses synthetic or appropriately licensed public test artifacts. Closed-source vendor files and interfaces are considered only through authorized, documented access. No third-party code or data is incorporated merely because it is publicly viewable.
+
+## License / 许可证
+
+EngiLoom's original project materials are licensed under the [Apache License, Version 2.0](LICENSE), unless otherwise noted. Third-party components, data and vendor interfaces remain subject to their respective terms.
+
+工枢原创项目内容采用 Apache-2.0（除另有说明外）；第三方组件、数据及厂商接口仍遵循各自的授权条款。
