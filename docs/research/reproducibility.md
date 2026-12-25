@@ -15,6 +15,8 @@ FreeCAD、不使用模型 API，不读取真实工程文件。测试过程中使
 每例检查输入保持不变；有失败即退出非零。首次实测（2026-12-25）为 Python 3.12.16，
 13/13 通过。ezdxf 版本已固定，但此 requirements 不是跨平台全依赖哈希锁文件。
 
+GitHub Actions 首次独立 Linux runner 验证：[Research smoke #1](https://github.com/ttahc/engi-loom/actions/runs/51745528644)，13/13 通过，日志运行 0.376s。工作流只使用标准公开仓库 runner、只读内容权限、无密钥、5 分钟上限。两次验证的部分间接依赖版本不同；这里没有建立全依赖锁定或 Windows 实测结论。
+
 ## 2. 区分验收与研究证据
 
 | 层级 | 入口 | 验证边界 |
