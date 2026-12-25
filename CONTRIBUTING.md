@@ -2,8 +2,9 @@
 
 EngiLoom is an early-stage engineering research project. This is a contribution
 quality guide, not an additional license or a general CAD compatibility claim.
-Do not submit third-party or employer/client material. A repository-wide
-license decision and review of existing rights remain outstanding.
+Do not submit third-party or employer/client material. Original project materials
+are licensed under [Apache-2.0](LICENSE), unless otherwise noted. Third-party
+rights and dependency obligations remain separate.
 
 ## 工作约定
 
@@ -21,5 +22,6 @@ See [reproducibility guide](docs/research/reproducibility.md).
 The portable smoke tests run only against generated DXF fixtures. They do
 not assert native CAD support or replace the versioned native experiments.
 
-Before submitting third-party work, clarify the project's applicable license
-and ensure that you hold the rights to make the contribution.
+Submit contributions consistently with Apache-2.0 and only if you hold the
+rights to do so. Clearly identify any separately licensed material and its
+provenance before proposing inclusion; do not introduce incompatible material.
