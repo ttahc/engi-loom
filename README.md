@@ -25,3 +25,9 @@ Python 3.12，合成 DXF 快速验证，不需要原生 CAD、模型 API 或历�
 - [第二轮 DXF 验收契约补强](experiments/dxf-gate-extension/README.md)：9 正、9 负对照，检查圆的世界坐标/法向、目标格式版本与块基点。
 
 The project uses synthetic or appropriately licensed public test artifacts. Closed-source vendor files and interfaces are considered only through authorized, documented access. No third-party code or data is incorporated merely because it is publicly viewable.
+
+## License / 许可证
+
+EngiLoom's original project materials are licensed under the [Apache License, Version 2.0](LICENSE), unless otherwise noted. Third-party components, data and vendor interfaces remain subject to their respective terms.
+
+工枢原创项目内容采用 Apache-2.0（除另有说明外）；第三方组件、数据及厂商接口仍遵循各自的授权条款。
