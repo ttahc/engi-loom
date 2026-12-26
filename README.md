@@ -24,6 +24,8 @@ Python 3.12，合成 DXF 快速验证，不需要原生 CAD、模型 API 或历�
 - [第一轮 DXF 多路线实验](experiments/dxf-matched-contract/README.md)：直接编辑、FreeCAD 原生/混合路线、语义丢失与状态交接。
 - [第二轮 DXF 验收契约补强](experiments/dxf-gate-extension/README.md)：9 正、9 负对照，检查圆的世界坐标/法向、目标格式版本与块基点。
 
+- [第三轮 STEP 装配同契约实验](experiments/step-assembly-matched-contract/README.md)：直接文件编辑与 CadQuery API 均通过；8 个真实 STEP 产物（4 正、4 负），两次 9/9 断言。
+
 The project uses synthetic or appropriately licensed public test artifacts. Closed-source vendor files and interfaces are considered only through authorized, documented access. No third-party code or data is incorporated merely because it is publicly viewable.
 
 ## License / 许可证
