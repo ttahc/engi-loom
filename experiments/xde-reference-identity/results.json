@@ -1,0 +1,2032 @@
+{
+  "python": "3.12.16",
+  "ocp": "7.8.1.1",
+  "cadquery_ocp_distribution": "7.8.1.1.post1",
+  "reader": "STEPCAFControl_Reader with CadQuery 2.7.0 importStep reader configuration; no _importDoc",
+  "cases": {
+    "shared": {
+      "sha256": "d7bb3b88a602a6fd655b3d2b5f0baec2da4c8442d6ba7e67572d163c8c5ce7f0",
+      "raw": {
+        "nodes": {
+          "ROOT": {
+            "definition_entity": 5,
+            "definition_name": "ROOT",
+            "shape_representation_entity": 10,
+            "assembly": true,
+            "local_matrix": [
+              [
+                1.0,
+                0.0,
+                0.0,
+                0.0
+              ],
+              [
+                0.0,
+                1.0,
+                0.0,
+                0.0
+              ],
+              [
+                0.0,
+                0.0,
+                1.0,
+                0.0
+              ]
+            ],
+            "world_matrix": [
+              [
+                1.0,
+                0.0,
+                0.0,
+                0.0
+              ],
+              [
+                0.0,
+                1.0,
+                0.0,
+                0.0
+              ],
+              [
+                0.0,
+                0.0,
+                1.0,
+                0.0
+              ]
+            ]
+          },
+          "ROOT/A": {
+            "definition_entity": 35,
+            "definition_name": "A",
+            "shape_representation_entity": 40,
+            "assembly": false,
+            "local_matrix": [
+              [
+                1.0,
+                -0.0,
+                0.0,
+                0.0
+              ],
+              [
+                0.0,
+                1.0,
+                0.0,
+                0.0
+              ],
+              [
+                -0.0,
+                0.0,
+                1.0,
+                0.0
+              ]
+            ],
+            "world_matrix": [
+              [
+                1.0,
+                0.0,
+                0.0,
+                0.0
+              ],
+              [
+                0.0,
+                1.0,
+                0.0,
+                0.0
+              ],
+              [
+                0.0,
+                0.0,
+                1.0,
+                0.0
+              ]
+            ]
+          },
+          "ROOT/S1": {
+            "definition_entity": 384,
+            "definition_name": "S",
+            "shape_representation_entity": 389,
+            "assembly": true,
+            "local_matrix": [
+              [
+                1.110223024625e-16,
+                -1.0,
+                0.0,
+                40.0
+              ],
+              [
+                1.0,
+                1.110223024625e-16,
+                -0.0,
+                10.0
+              ],
+              [
+                0.0,
+                0.0,
+                1.0,
+                0.0
+              ]
+            ],
+            "world_matrix": [
+              [
+                1.110223024625e-16,
+                -1.0,
+                0.0,
+                40.0
+              ],
+              [
+                1.0,
+                1.110223024625e-16,
+                0.0,
+                10.0
+              ],
+              [
+                0.0,
+                0.0,
+                1.0,
+                0.0
+              ]
+            ]
+          },
+          "ROOT/S1/B": {
+            "definition_entity": 35,
+            "definition_name": "A",
+            "shape_representation_entity": 40,
+            "assembly": false,
+            "local_matrix": [
+              [
+                1.0,
+                -0.0,
+                0.0,
+                10.0
+              ],
+              [
+                0.0,
+                1.0,
+                0.0,
+                0.0
+              ],
+              [
+                -0.0,
+                0.0,
+                1.0,
+                0.0
+              ]
+            ],
+            "world_matrix": [
+              [
+                1.110223024625e-16,
+                -1.0,
+                0.0,
+                40.0
+              ],
+              [
+                1.0,
+                1.110223024625e-16,
+                0.0,
+                20.0
+              ],
+              [
+                0.0,
+                0.0,
+                1.0,
+                0.0
+              ]
+            ]
+          },
+          "ROOT/S2": {
+            "definition_entity": 384,
+            "definition_name": "S",
+            "shape_representation_entity": 389,
+            "assembly": true,
+            "local_matrix": [
+              [
+                1.110223024625e-16,
+                1.0,
+                -0.0,
+                80.0
+              ],
+              [
+                -1.0,
+                1.110223024625e-16,
+                0.0,
+                50.0
+              ],
+              [
+                0.0,
+                0.0,
+                1.0,
+                0.0
+              ]
+            ],
+            "world_matrix": [
+              [
+                1.110223024625e-16,
+                1.0,
+                0.0,
+                80.0
+              ],
+              [
+                -1.0,
+                1.110223024625e-16,
+                0.0,
+                50.0
+              ],
+              [
+                0.0,
+                0.0,
+                1.0,
+                0.0
+              ]
+            ]
+          },
+          "ROOT/S2/B": {
+            "definition_entity": 35,
+            "definition_name": "A",
+            "shape_representation_entity": 40,
+            "assembly": false,
+            "local_matrix": [
+              [
+                1.0,
+                -0.0,
+                0.0,
+                10.0
+              ],
+              [
+                0.0,
+                1.0,
+                0.0,
+                0.0
+              ],
+              [
+                -0.0,
+                0.0,
+                1.0,
+                0.0
+              ]
+            ],
+            "world_matrix": [
+              [
+                1.110223024625e-16,
+                1.0,
+                0.0,
+                80.0
+              ],
+              [
+                -1.0,
+                1.110223024625e-16,
+                0.0,
+                40.0
+              ],
+              [
+                0.0,
+                0.0,
+                1.0,
+                0.0
+              ]
+            ]
+          }
+        },
+        "partition": [
+          [
+            "ROOT"
+          ],
+          [
+            "ROOT/A",
+            "ROOT/S1/B",
+            "ROOT/S2/B"
+          ],
+          [
+            "ROOT/S1",
+            "ROOT/S2"
+          ]
+        ]
+      },
+      "xde": {
+        "nodes": {
+          "ROOT": {
+            "occurrence_name": "ROOT",
+            "occurrence_label": "0:1:1:1",
+            "referred_definition_label": "0:1:1:1",
+            "definition_name": "ROOT",
+            "assembly": true,
+            "is_reference": false,
+            "local_matrix": [
+              [
+                1.0,
+                0.0,
+                0.0,
+                0.0
+              ],
+              [
+                0.0,
+                1.0,
+                0.0,
+                0.0
+              ],
+              [
+                0.0,
+                0.0,
+                1.0,
+                0.0
+              ]
+            ],
+            "world_matrix": [
+              [
+                1.0,
+                0.0,
+                0.0,
+                0.0
+              ],
+              [
+                0.0,
+                1.0,
+                0.0,
+                0.0
+              ],
+              [
+                0.0,
+                0.0,
+                1.0,
+                0.0
+              ]
+            ]
+          },
+          "ROOT/A": {
+            "occurrence_name": "A",
+            "occurrence_label": "0:1:1:1:1",
+            "referred_definition_label": "0:1:1:2",
+            "definition_name": "A",
+            "assembly": false,
+            "is_reference": true,
+            "local_matrix": [
+              [
+                1.0,
+                0.0,
+                0.0,
+                0.0
+              ],
+              [
+                0.0,
+                1.0,
+                0.0,
+                0.0
+              ],
+              [
+                0.0,
+                0.0,
+                1.0,
+                0.0
+              ]
+            ],
+            "world_matrix": [
+              [
+                1.0,
+                0.0,
+                0.0,
+                0.0
+              ],
+              [
+                0.0,
+                1.0,
+                0.0,
+                0.0
+              ],
+              [
+                0.0,
+                0.0,
+                1.0,
+                0.0
+              ]
+            ]
+          },
+          "ROOT/S1": {
+            "occurrence_name": "S1",
+            "occurrence_label": "0:1:1:1:2",
+            "referred_definition_label": "0:1:1:3",
+            "definition_name": "S",
+            "assembly": true,
+            "is_reference": true,
+            "local_matrix": [
+              [
+                1.110223024625e-16,
+                -1.0,
+                0.0,
+                40.0
+              ],
+              [
+                1.0,
+                1.110223024625e-16,
+                0.0,
+                10.0
+              ],
+              [
+                0.0,
+                0.0,
+                1.0,
+                0.0
+              ]
+            ],
+            "world_matrix": [
+              [
+                1.110223024625e-16,
+                -1.0,
+                0.0,
+                40.0
+              ],
+              [
+                1.0,
+                1.110223024625e-16,
+                0.0,
+                10.0
+              ],
+              [
+                0.0,
+                0.0,
+                1.0,
+                0.0
+              ]
+            ]
+          },
+          "ROOT/S1/B": {
+            "occurrence_name": "B",
+            "occurrence_label": "0:1:1:3:1",
+            "referred_definition_label": "0:1:1:2",
+            "definition_name": "A",
+            "assembly": false,
+            "is_reference": true,
+            "local_matrix": [
+              [
+                1.0,
+                0.0,
+                0.0,
+                10.0
+              ],
+              [
+                0.0,
+                1.0,
+                0.0,
+                0.0
+              ],
+              [
+                0.0,
+                0.0,
+                1.0,
+                0.0
+              ]
+            ],
+            "world_matrix": [
+              [
+                1.110223024625e-16,
+                -1.0,
+                0.0,
+                40.0
+              ],
+              [
+                1.0,
+                1.110223024625e-16,
+                0.0,
+                20.0
+              ],
+              [
+                0.0,
+                0.0,
+                1.0,
+                0.0
+              ]
+            ]
+          },
+          "ROOT/S2": {
+            "occurrence_name": "S2",
+            "occurrence_label": "0:1:1:1:3",
+            "referred_definition_label": "0:1:1:3",
+            "definition_name": "S",
+            "assembly": true,
+            "is_reference": true,
+            "local_matrix": [
+              [
+                1.110223024625e-16,
+                1.0,
+                0.0,
+                80.0
+              ],
+              [
+                -1.0,
+                1.110223024625e-16,
+                0.0,
+                50.0
+              ],
+              [
+                0.0,
+                0.0,
+                1.0,
+                0.0
+              ]
+            ],
+            "world_matrix": [
+              [
+                1.110223024625e-16,
+                1.0,
+                0.0,
+                80.0
+              ],
+              [
+                -1.0,
+                1.110223024625e-16,
+                0.0,
+                50.0
+              ],
+              [
+                0.0,
+                0.0,
+                1.0,
+                0.0
+              ]
+            ]
+          },
+          "ROOT/S2/B": {
+            "occurrence_name": "B",
+            "occurrence_label": "0:1:1:3:1",
+            "referred_definition_label": "0:1:1:2",
+            "definition_name": "A",
+            "assembly": false,
+            "is_reference": true,
+            "local_matrix": [
+              [
+                1.0,
+                0.0,
+                0.0,
+                10.0
+              ],
+              [
+                0.0,
+                1.0,
+                0.0,
+                0.0
+              ],
+              [
+                0.0,
+                0.0,
+                1.0,
+                0.0
+              ]
+            ],
+            "world_matrix": [
+              [
+                1.110223024625e-16,
+                1.0,
+                0.0,
+                80.0
+              ],
+              [
+                -1.0,
+                1.110223024625e-16,
+                0.0,
+                40.0
+              ],
+              [
+                0.0,
+                0.0,
+                1.0,
+                0.0
+              ]
+            ]
+          }
+        },
+        "partition": [
+          [
+            "ROOT"
+          ],
+          [
+            "ROOT/A",
+            "ROOT/S1/B",
+            "ROOT/S2/B"
+          ],
+          [
+            "ROOT/S1",
+            "ROOT/S2"
+          ]
+        ],
+        "reference_identity": {
+          "subassembly_definition_same": true,
+          "subassembly_occurrence_label_same": false,
+          "leaf_B_component_label_same": true,
+          "leaf_B_definition_same": true
+        },
+        "all_top_shape_labels": [
+          {
+            "label": "0:1:1:1",
+            "name": "ROOT",
+            "assembly": true,
+            "simple": false
+          },
+          {
+            "label": "0:1:1:2",
+            "name": "A",
+            "assembly": false,
+            "simple": true
+          },
+          {
+            "label": "0:1:1:3",
+            "name": "S",
+            "assembly": true,
+            "simple": false
+          }
+        ],
+        "leaf_bom": [
+          {
+            "paths": [
+              "ROOT/A",
+              "ROOT/S1/B",
+              "ROOT/S2/B"
+            ],
+            "quantity": 3
+          }
+        ]
+      },
+      "matrix_match": true,
+      "expected_authorized_partition": [
+        [
+          "ROOT"
+        ],
+        [
+          "ROOT/A",
+          "ROOT/S1/B",
+          "ROOT/S2/B"
+        ],
+        [
+          "ROOT/S1",
+          "ROOT/S2"
+        ]
+      ],
+      "raw_partition_gate_pass": true,
+      "xde_only_partition_gate_pass": true
+    },
+    "split": {
+      "sha256": "c834f32a96efd1ee445eebe0fa2e7a0ffa67347d8337359dd0b82d7a02015c24",
+      "raw": {
+        "nodes": {
+          "ROOT": {
+            "definition_entity": 5,
+            "definition_name": "ROOT",
+            "shape_representation_entity": 10,
+            "assembly": true,
+            "local_matrix": [
+              [
+                1.0,
+                0.0,
+                0.0,
+                0.0
+              ],
+              [
+                0.0,
+                1.0,
+                0.0,
+                0.0
+              ],
+              [
+                0.0,
+                0.0,
+                1.0,
+                0.0
+              ]
+            ],
+            "world_matrix": [
+              [
+                1.0,
+                0.0,
+                0.0,
+                0.0
+              ],
+              [
+                0.0,
+                1.0,
+                0.0,
+                0.0
+              ],
+              [
+                0.0,
+                0.0,
+                1.0,
+                0.0
+              ]
+            ]
+          },
+          "ROOT/A": {
+            "definition_entity": 35,
+            "definition_name": "A",
+            "shape_representation_entity": 40,
+            "assembly": false,
+            "local_matrix": [
+              [
+                1.0,
+                -0.0,
+                0.0,
+                0.0
+              ],
+              [
+                0.0,
+                1.0,
+                0.0,
+                0.0
+              ],
+              [
+                -0.0,
+                0.0,
+                1.0,
+                0.0
+              ]
+            ],
+            "world_matrix": [
+              [
+                1.0,
+                0.0,
+                0.0,
+                0.0
+              ],
+              [
+                0.0,
+                1.0,
+                0.0,
+                0.0
+              ],
+              [
+                0.0,
+                0.0,
+                1.0,
+                0.0
+              ]
+            ]
+          },
+          "ROOT/S1": {
+            "definition_entity": 434,
+            "definition_name": "S-local",
+            "shape_representation_entity": 437,
+            "assembly": true,
+            "local_matrix": [
+              [
+                1.110223024625e-16,
+                -1.0,
+                0.0,
+                40.0
+              ],
+              [
+                1.0,
+                1.110223024625e-16,
+                -0.0,
+                10.0
+              ],
+              [
+                0.0,
+                0.0,
+                1.0,
+                0.0
+              ]
+            ],
+            "world_matrix": [
+              [
+                1.110223024625e-16,
+                -1.0,
+                0.0,
+                40.0
+              ],
+              [
+                1.0,
+                1.110223024625e-16,
+                0.0,
+                10.0
+              ],
+              [
+                0.0,
+                0.0,
+                1.0,
+                0.0
+              ]
+            ]
+          },
+          "ROOT/S1/B": {
+            "definition_entity": 35,
+            "definition_name": "A",
+            "shape_representation_entity": 40,
+            "assembly": false,
+            "local_matrix": [
+              [
+                1.0,
+                -0.0,
+                0.0,
+                13.0
+              ],
+              [
+                0.0,
+                1.0,
+                0.0,
+                0.0
+              ],
+              [
+                -0.0,
+                0.0,
+                1.0,
+                0.0
+              ]
+            ],
+            "world_matrix": [
+              [
+                1.110223024625e-16,
+                -1.0,
+                0.0,
+                40.0
+              ],
+              [
+                1.0,
+                1.110223024625e-16,
+                0.0,
+                23.0
+              ],
+              [
+                0.0,
+                0.0,
+                1.0,
+                0.0
+              ]
+            ]
+          },
+          "ROOT/S2": {
+            "definition_entity": 384,
+            "definition_name": "S",
+            "shape_representation_entity": 389,
+            "assembly": true,
+            "local_matrix": [
+              [
+                1.110223024625e-16,
+                1.0,
+                -0.0,
+                80.0
+              ],
+              [
+                -1.0,
+                1.110223024625e-16,
+                0.0,
+                50.0
+              ],
+              [
+                0.0,
+                0.0,
+                1.0,
+                0.0
+              ]
+            ],
+            "world_matrix": [
+              [
+                1.110223024625e-16,
+                1.0,
+                0.0,
+                80.0
+              ],
+              [
+                -1.0,
+                1.110223024625e-16,
+                0.0,
+                50.0
+              ],
+              [
+                0.0,
+                0.0,
+                1.0,
+                0.0
+              ]
+            ]
+          },
+          "ROOT/S2/B": {
+            "definition_entity": 35,
+            "definition_name": "A",
+            "shape_representation_entity": 40,
+            "assembly": false,
+            "local_matrix": [
+              [
+                1.0,
+                -0.0,
+                0.0,
+                10.0
+              ],
+              [
+                0.0,
+                1.0,
+                0.0,
+                0.0
+              ],
+              [
+                -0.0,
+                0.0,
+                1.0,
+                0.0
+              ]
+            ],
+            "world_matrix": [
+              [
+                1.110223024625e-16,
+                1.0,
+                0.0,
+                80.0
+              ],
+              [
+                -1.0,
+                1.110223024625e-16,
+                0.0,
+                40.0
+              ],
+              [
+                0.0,
+                0.0,
+                1.0,
+                0.0
+              ]
+            ]
+          }
+        },
+        "partition": [
+          [
+            "ROOT"
+          ],
+          [
+            "ROOT/A",
+            "ROOT/S1/B",
+            "ROOT/S2/B"
+          ],
+          [
+            "ROOT/S1"
+          ],
+          [
+            "ROOT/S2"
+          ]
+        ]
+      },
+      "xde": {
+        "nodes": {
+          "ROOT": {
+            "occurrence_name": "ROOT",
+            "occurrence_label": "0:1:1:1",
+            "referred_definition_label": "0:1:1:1",
+            "definition_name": "ROOT",
+            "assembly": true,
+            "is_reference": false,
+            "local_matrix": [
+              [
+                1.0,
+                0.0,
+                0.0,
+                0.0
+              ],
+              [
+                0.0,
+                1.0,
+                0.0,
+                0.0
+              ],
+              [
+                0.0,
+                0.0,
+                1.0,
+                0.0
+              ]
+            ],
+            "world_matrix": [
+              [
+                1.0,
+                0.0,
+                0.0,
+                0.0
+              ],
+              [
+                0.0,
+                1.0,
+                0.0,
+                0.0
+              ],
+              [
+                0.0,
+                0.0,
+                1.0,
+                0.0
+              ]
+            ]
+          },
+          "ROOT/A": {
+            "occurrence_name": "A",
+            "occurrence_label": "0:1:1:1:1",
+            "referred_definition_label": "0:1:1:2",
+            "definition_name": "A",
+            "assembly": false,
+            "is_reference": true,
+            "local_matrix": [
+              [
+                1.0,
+                0.0,
+                0.0,
+                0.0
+              ],
+              [
+                0.0,
+                1.0,
+                0.0,
+                0.0
+              ],
+              [
+                0.0,
+                0.0,
+                1.0,
+                0.0
+              ]
+            ],
+            "world_matrix": [
+              [
+                1.0,
+                0.0,
+                0.0,
+                0.0
+              ],
+              [
+                0.0,
+                1.0,
+                0.0,
+                0.0
+              ],
+              [
+                0.0,
+                0.0,
+                1.0,
+                0.0
+              ]
+            ]
+          },
+          "ROOT/S1": {
+            "occurrence_name": "S1",
+            "occurrence_label": "0:1:1:1:2",
+            "referred_definition_label": "0:1:1:3",
+            "definition_name": "S-local",
+            "assembly": true,
+            "is_reference": true,
+            "local_matrix": [
+              [
+                1.110223024625e-16,
+                -1.0,
+                0.0,
+                40.0
+              ],
+              [
+                1.0,
+                1.110223024625e-16,
+                0.0,
+                10.0
+              ],
+              [
+                0.0,
+                0.0,
+                1.0,
+                0.0
+              ]
+            ],
+            "world_matrix": [
+              [
+                1.110223024625e-16,
+                -1.0,
+                0.0,
+                40.0
+              ],
+              [
+                1.0,
+                1.110223024625e-16,
+                0.0,
+                10.0
+              ],
+              [
+                0.0,
+                0.0,
+                1.0,
+                0.0
+              ]
+            ]
+          },
+          "ROOT/S1/B": {
+            "occurrence_name": "B",
+            "occurrence_label": "0:1:1:3:1",
+            "referred_definition_label": "0:1:1:2",
+            "definition_name": "A",
+            "assembly": false,
+            "is_reference": true,
+            "local_matrix": [
+              [
+                1.0,
+                0.0,
+                0.0,
+                13.0
+              ],
+              [
+                0.0,
+                1.0,
+                0.0,
+                0.0
+              ],
+              [
+                0.0,
+                0.0,
+                1.0,
+                0.0
+              ]
+            ],
+            "world_matrix": [
+              [
+                1.110223024625e-16,
+                -1.0,
+                0.0,
+                40.0
+              ],
+              [
+                1.0,
+                1.110223024625e-16,
+                0.0,
+                23.0
+              ],
+              [
+                0.0,
+                0.0,
+                1.0,
+                0.0
+              ]
+            ]
+          },
+          "ROOT/S2": {
+            "occurrence_name": "S2",
+            "occurrence_label": "0:1:1:1:3",
+            "referred_definition_label": "0:1:1:4",
+            "definition_name": "S",
+            "assembly": true,
+            "is_reference": true,
+            "local_matrix": [
+              [
+                1.110223024625e-16,
+                1.0,
+                0.0,
+                80.0
+              ],
+              [
+                -1.0,
+                1.110223024625e-16,
+                0.0,
+                50.0
+              ],
+              [
+                0.0,
+                0.0,
+                1.0,
+                0.0
+              ]
+            ],
+            "world_matrix": [
+              [
+                1.110223024625e-16,
+                1.0,
+                0.0,
+                80.0
+              ],
+              [
+                -1.0,
+                1.110223024625e-16,
+                0.0,
+                50.0
+              ],
+              [
+                0.0,
+                0.0,
+                1.0,
+                0.0
+              ]
+            ]
+          },
+          "ROOT/S2/B": {
+            "occurrence_name": "B",
+            "occurrence_label": "0:1:1:4:1",
+            "referred_definition_label": "0:1:1:2",
+            "definition_name": "A",
+            "assembly": false,
+            "is_reference": true,
+            "local_matrix": [
+              [
+                1.0,
+                0.0,
+                0.0,
+                10.0
+              ],
+              [
+                0.0,
+                1.0,
+                0.0,
+                0.0
+              ],
+              [
+                0.0,
+                0.0,
+                1.0,
+                0.0
+              ]
+            ],
+            "world_matrix": [
+              [
+                1.110223024625e-16,
+                1.0,
+                0.0,
+                80.0
+              ],
+              [
+                -1.0,
+                1.110223024625e-16,
+                0.0,
+                40.0
+              ],
+              [
+                0.0,
+                0.0,
+                1.0,
+                0.0
+              ]
+            ]
+          }
+        },
+        "partition": [
+          [
+            "ROOT"
+          ],
+          [
+            "ROOT/A",
+            "ROOT/S1/B",
+            "ROOT/S2/B"
+          ],
+          [
+            "ROOT/S1"
+          ],
+          [
+            "ROOT/S2"
+          ]
+        ],
+        "reference_identity": {
+          "subassembly_definition_same": false,
+          "subassembly_occurrence_label_same": false,
+          "leaf_B_component_label_same": false,
+          "leaf_B_definition_same": true
+        },
+        "all_top_shape_labels": [
+          {
+            "label": "0:1:1:1",
+            "name": "ROOT",
+            "assembly": true,
+            "simple": false
+          },
+          {
+            "label": "0:1:1:2",
+            "name": "A",
+            "assembly": false,
+            "simple": true
+          },
+          {
+            "label": "0:1:1:3",
+            "name": "S-local",
+            "assembly": true,
+            "simple": false
+          },
+          {
+            "label": "0:1:1:4",
+            "name": "S",
+            "assembly": true,
+            "simple": false
+          }
+        ],
+        "leaf_bom": [
+          {
+            "paths": [
+              "ROOT/A",
+              "ROOT/S1/B",
+              "ROOT/S2/B"
+            ],
+            "quantity": 3
+          }
+        ]
+      },
+      "matrix_match": true,
+      "expected_authorized_partition": [
+        [
+          "ROOT"
+        ],
+        [
+          "ROOT/A",
+          "ROOT/S1/B",
+          "ROOT/S2/B"
+        ],
+        [
+          "ROOT/S1"
+        ],
+        [
+          "ROOT/S2"
+        ]
+      ],
+      "raw_partition_gate_pass": true,
+      "xde_only_partition_gate_pass": true
+    },
+    "leaf-copy": {
+      "sha256": "e09c4c776cc37469a1488690ecf48045a251f7d99fa2657d3d97e4ac3b1cb279",
+      "raw": {
+        "nodes": {
+          "ROOT": {
+            "definition_entity": 5,
+            "definition_name": "ROOT",
+            "shape_representation_entity": 10,
+            "assembly": true,
+            "local_matrix": [
+              [
+                1.0,
+                0.0,
+                0.0,
+                0.0
+              ],
+              [
+                0.0,
+                1.0,
+                0.0,
+                0.0
+              ],
+              [
+                0.0,
+                0.0,
+                1.0,
+                0.0
+              ]
+            ],
+            "world_matrix": [
+              [
+                1.0,
+                0.0,
+                0.0,
+                0.0
+              ],
+              [
+                0.0,
+                1.0,
+                0.0,
+                0.0
+              ],
+              [
+                0.0,
+                0.0,
+                1.0,
+                0.0
+              ]
+            ]
+          },
+          "ROOT/A": {
+            "definition_entity": 35,
+            "definition_name": "A",
+            "shape_representation_entity": 40,
+            "assembly": false,
+            "local_matrix": [
+              [
+                1.0,
+                -0.0,
+                0.0,
+                0.0
+              ],
+              [
+                0.0,
+                1.0,
+                0.0,
+                0.0
+              ],
+              [
+                -0.0,
+                0.0,
+                1.0,
+                0.0
+              ]
+            ],
+            "world_matrix": [
+              [
+                1.0,
+                0.0,
+                0.0,
+                0.0
+              ],
+              [
+                0.0,
+                1.0,
+                0.0,
+                0.0
+              ],
+              [
+                0.0,
+                0.0,
+                1.0,
+                0.0
+              ]
+            ]
+          },
+          "ROOT/S1": {
+            "definition_entity": 434,
+            "definition_name": "S-local",
+            "shape_representation_entity": 437,
+            "assembly": true,
+            "local_matrix": [
+              [
+                1.110223024625e-16,
+                -1.0,
+                0.0,
+                40.0
+              ],
+              [
+                1.0,
+                1.110223024625e-16,
+                -0.0,
+                10.0
+              ],
+              [
+                0.0,
+                0.0,
+                1.0,
+                0.0
+              ]
+            ],
+            "world_matrix": [
+              [
+                1.110223024625e-16,
+                -1.0,
+                0.0,
+                40.0
+              ],
+              [
+                1.0,
+                1.110223024625e-16,
+                0.0,
+                10.0
+              ],
+              [
+                0.0,
+                0.0,
+                1.0,
+                0.0
+              ]
+            ]
+          },
+          "ROOT/S1/B": {
+            "definition_entity": 446,
+            "definition_name": "A-copy",
+            "shape_representation_entity": 40,
+            "assembly": false,
+            "local_matrix": [
+              [
+                1.0,
+                -0.0,
+                0.0,
+                13.0
+              ],
+              [
+                0.0,
+                1.0,
+                0.0,
+                0.0
+              ],
+              [
+                -0.0,
+                0.0,
+                1.0,
+                0.0
+              ]
+            ],
+            "world_matrix": [
+              [
+                1.110223024625e-16,
+                -1.0,
+                0.0,
+                40.0
+              ],
+              [
+                1.0,
+                1.110223024625e-16,
+                0.0,
+                23.0
+              ],
+              [
+                0.0,
+                0.0,
+                1.0,
+                0.0
+              ]
+            ]
+          },
+          "ROOT/S2": {
+            "definition_entity": 384,
+            "definition_name": "S",
+            "shape_representation_entity": 389,
+            "assembly": true,
+            "local_matrix": [
+              [
+                1.110223024625e-16,
+                1.0,
+                -0.0,
+                80.0
+              ],
+              [
+                -1.0,
+                1.110223024625e-16,
+                0.0,
+                50.0
+              ],
+              [
+                0.0,
+                0.0,
+                1.0,
+                0.0
+              ]
+            ],
+            "world_matrix": [
+              [
+                1.110223024625e-16,
+                1.0,
+                0.0,
+                80.0
+              ],
+              [
+                -1.0,
+                1.110223024625e-16,
+                0.0,
+                50.0
+              ],
+              [
+                0.0,
+                0.0,
+                1.0,
+                0.0
+              ]
+            ]
+          },
+          "ROOT/S2/B": {
+            "definition_entity": 35,
+            "definition_name": "A",
+            "shape_representation_entity": 40,
+            "assembly": false,
+            "local_matrix": [
+              [
+                1.0,
+                -0.0,
+                0.0,
+                10.0
+              ],
+              [
+                0.0,
+                1.0,
+                0.0,
+                0.0
+              ],
+              [
+                -0.0,
+                0.0,
+                1.0,
+                0.0
+              ]
+            ],
+            "world_matrix": [
+              [
+                1.110223024625e-16,
+                1.0,
+                0.0,
+                80.0
+              ],
+              [
+                -1.0,
+                1.110223024625e-16,
+                0.0,
+                40.0
+              ],
+              [
+                0.0,
+                0.0,
+                1.0,
+                0.0
+              ]
+            ]
+          }
+        },
+        "partition": [
+          [
+            "ROOT"
+          ],
+          [
+            "ROOT/A",
+            "ROOT/S2/B"
+          ],
+          [
+            "ROOT/S1"
+          ],
+          [
+            "ROOT/S1/B"
+          ],
+          [
+            "ROOT/S2"
+          ]
+        ]
+      },
+      "xde": {
+        "nodes": {
+          "ROOT": {
+            "occurrence_name": "ROOT",
+            "occurrence_label": "0:1:1:1",
+            "referred_definition_label": "0:1:1:1",
+            "definition_name": "ROOT",
+            "assembly": true,
+            "is_reference": false,
+            "local_matrix": [
+              [
+                1.0,
+                0.0,
+                0.0,
+                0.0
+              ],
+              [
+                0.0,
+                1.0,
+                0.0,
+                0.0
+              ],
+              [
+                0.0,
+                0.0,
+                1.0,
+                0.0
+              ]
+            ],
+            "world_matrix": [
+              [
+                1.0,
+                0.0,
+                0.0,
+                0.0
+              ],
+              [
+                0.0,
+                1.0,
+                0.0,
+                0.0
+              ],
+              [
+                0.0,
+                0.0,
+                1.0,
+                0.0
+              ]
+            ]
+          },
+          "ROOT/A": {
+            "occurrence_name": "A",
+            "occurrence_label": "0:1:1:1:1",
+            "referred_definition_label": "0:1:1:2",
+            "definition_name": "A",
+            "assembly": false,
+            "is_reference": true,
+            "local_matrix": [
+              [
+                1.0,
+                0.0,
+                0.0,
+                0.0
+              ],
+              [
+                0.0,
+                1.0,
+                0.0,
+                0.0
+              ],
+              [
+                0.0,
+                0.0,
+                1.0,
+                0.0
+              ]
+            ],
+            "world_matrix": [
+              [
+                1.0,
+                0.0,
+                0.0,
+                0.0
+              ],
+              [
+                0.0,
+                1.0,
+                0.0,
+                0.0
+              ],
+              [
+                0.0,
+                0.0,
+                1.0,
+                0.0
+              ]
+            ]
+          },
+          "ROOT/S1": {
+            "occurrence_name": "S1",
+            "occurrence_label": "0:1:1:1:2",
+            "referred_definition_label": "0:1:1:3",
+            "definition_name": "S-local",
+            "assembly": true,
+            "is_reference": true,
+            "local_matrix": [
+              [
+                1.110223024625e-16,
+                -1.0,
+                0.0,
+                40.0
+              ],
+              [
+                1.0,
+                1.110223024625e-16,
+                0.0,
+                10.0
+              ],
+              [
+                0.0,
+                0.0,
+                1.0,
+                0.0
+              ]
+            ],
+            "world_matrix": [
+              [
+                1.110223024625e-16,
+                -1.0,
+                0.0,
+                40.0
+              ],
+              [
+                1.0,
+                1.110223024625e-16,
+                0.0,
+                10.0
+              ],
+              [
+                0.0,
+                0.0,
+                1.0,
+                0.0
+              ]
+            ]
+          },
+          "ROOT/S1/B": {
+            "occurrence_name": "B",
+            "occurrence_label": "0:1:1:3:1",
+            "referred_definition_label": "0:1:1:2",
+            "definition_name": "A",
+            "assembly": false,
+            "is_reference": true,
+            "local_matrix": [
+              [
+                1.0,
+                0.0,
+                0.0,
+                13.0
+              ],
+              [
+                0.0,
+                1.0,
+                0.0,
+                0.0
+              ],
+              [
+                0.0,
+                0.0,
+                1.0,
+                0.0
+              ]
+            ],
+            "world_matrix": [
+              [
+                1.110223024625e-16,
+                -1.0,
+                0.0,
+                40.0
+              ],
+              [
+                1.0,
+                1.110223024625e-16,
+                0.0,
+                23.0
+              ],
+              [
+                0.0,
+                0.0,
+                1.0,
+                0.0
+              ]
+            ]
+          },
+          "ROOT/S2": {
+            "occurrence_name": "S2",
+            "occurrence_label": "0:1:1:1:3",
+            "referred_definition_label": "0:1:1:4",
+            "definition_name": "S",
+            "assembly": true,
+            "is_reference": true,
+            "local_matrix": [
+              [
+                1.110223024625e-16,
+                1.0,
+                0.0,
+                80.0
+              ],
+              [
+                -1.0,
+                1.110223024625e-16,
+                0.0,
+                50.0
+              ],
+              [
+                0.0,
+                0.0,
+                1.0,
+                0.0
+              ]
+            ],
+            "world_matrix": [
+              [
+                1.110223024625e-16,
+                1.0,
+                0.0,
+                80.0
+              ],
+              [
+                -1.0,
+                1.110223024625e-16,
+                0.0,
+                50.0
+              ],
+              [
+                0.0,
+                0.0,
+                1.0,
+                0.0
+              ]
+            ]
+          },
+          "ROOT/S2/B": {
+            "occurrence_name": "B",
+            "occurrence_label": "0:1:1:4:1",
+            "referred_definition_label": "0:1:1:2",
+            "definition_name": "A",
+            "assembly": false,
+            "is_reference": true,
+            "local_matrix": [
+              [
+                1.0,
+                0.0,
+                0.0,
+                10.0
+              ],
+              [
+                0.0,
+                1.0,
+                0.0,
+                0.0
+              ],
+              [
+                0.0,
+                0.0,
+                1.0,
+                0.0
+              ]
+            ],
+            "world_matrix": [
+              [
+                1.110223024625e-16,
+                1.0,
+                0.0,
+                80.0
+              ],
+              [
+                -1.0,
+                1.110223024625e-16,
+                0.0,
+                40.0
+              ],
+              [
+                0.0,
+                0.0,
+                1.0,
+                0.0
+              ]
+            ]
+          }
+        },
+        "partition": [
+          [
+            "ROOT"
+          ],
+          [
+            "ROOT/A",
+            "ROOT/S1/B",
+            "ROOT/S2/B"
+          ],
+          [
+            "ROOT/S1"
+          ],
+          [
+            "ROOT/S2"
+          ]
+        ],
+        "reference_identity": {
+          "subassembly_definition_same": false,
+          "subassembly_occurrence_label_same": false,
+          "leaf_B_component_label_same": false,
+          "leaf_B_definition_same": true
+        },
+        "all_top_shape_labels": [
+          {
+            "label": "0:1:1:1",
+            "name": "ROOT",
+            "assembly": true,
+            "simple": false
+          },
+          {
+            "label": "0:1:1:2",
+            "name": "A",
+            "assembly": false,
+            "simple": true
+          },
+          {
+            "label": "0:1:1:3",
+            "name": "S-local",
+            "assembly": true,
+            "simple": false
+          },
+          {
+            "label": "0:1:1:4",
+            "name": "S",
+            "assembly": true,
+            "simple": false
+          }
+        ],
+        "leaf_bom": [
+          {
+            "paths": [
+              "ROOT/A",
+              "ROOT/S1/B",
+              "ROOT/S2/B"
+            ],
+            "quantity": 3
+          }
+        ]
+      },
+      "matrix_match": true,
+      "expected_authorized_partition": [
+        [
+          "ROOT"
+        ],
+        [
+          "ROOT/A",
+          "ROOT/S1/B",
+          "ROOT/S2/B"
+        ],
+        [
+          "ROOT/S1"
+        ],
+        [
+          "ROOT/S2"
+        ]
+      ],
+      "raw_partition_gate_pass": false,
+      "xde_only_partition_gate_pass": true
+    }
+  },
+  "assertions": {
+    "shared-authored-paths": true,
+    "shared-raw-partition": true,
+    "shared-xde-partition": true,
+    "shared-all-local-world-matrices": true,
+    "shared-independent-analytic-world-origins": true,
+    "shared-leaf-bom-xde-3": true,
+    "shared-source-unchanged": true,
+    "split-authored-paths": true,
+    "split-raw-partition": true,
+    "split-xde-partition": true,
+    "split-all-local-world-matrices": true,
+    "split-independent-analytic-world-origins": true,
+    "split-leaf-bom-xde-3": true,
+    "split-source-unchanged": true,
+    "leaf-copy-authored-paths": true,
+    "leaf-copy-raw-partition": true,
+    "leaf-copy-xde-partition": true,
+    "leaf-copy-all-local-world-matrices": true,
+    "leaf-copy-independent-analytic-world-origins": true,
+    "leaf-copy-leaf-bom-xde-3": true,
+    "leaf-copy-source-unchanged": true,
+    "shared-two-distinct-occurrence-labels-one-definition": true,
+    "split-distinct-definitions-unchanged-leaf-reference": true,
+    "leaf-copy-raw-product-def-distinct-same-representation": true,
+    "leaf-copy-XDE-collapses-reachable-definition-identity": true,
+    "negative-no-A-copy-top-shape-label": true,
+    "negative-false-accept-by-XDE-partition-only-but-raw-reject": true
+  },
+  "limits": "read-only bounded synthetic AP214; XDE label identity within one document, not persistent IDs; same OCCT family; no safe write/export, no generalized schema or other STEP files"
+}
