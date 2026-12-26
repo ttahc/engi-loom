@@ -1,0 +1,3107 @@
+{
+  "python": "3.12.16",
+  "ocp": "7.8.1.1",
+  "geometry_backend": "freecad",
+  "old_gate_scope": "unchanged historical full FreeCAD acceptance",
+  "cases": {
+    "original": {
+      "sha256": "c834f32a96efd1ee445eebe0fa2e7a0ffa67347d8337359dd0b82d7a02015c24",
+      "old_global_mm": true,
+      "old": {
+        "status": "PASS",
+        "checks": {
+          "paths": true,
+          "quantity": true,
+          "placement": true,
+          "geometry": true,
+          "exact_authorized_definition_partition": true,
+          "all_unchanged_node_placements": true,
+          "source_pre_partition": true,
+          "leaf_bom_unchanged": true
+        },
+        "sha256": "c834f32a96efd1ee445eebe0fa2e7a0ffa67347d8337359dd0b82d7a02015c24",
+        "strict_preserve_all_sharing": {
+          "pass": false,
+          "checks": {
+            "paths": true,
+            "sharing": false,
+            "quantity": true,
+            "placement": true,
+            "geometry": true
+          },
+          "expected_centers": {
+            "ROOT/A": [
+              5.0,
+              2.0,
+              1.0
+            ],
+            "ROOT/S1/B": [
+              38.0,
+              28.0,
+              1.0
+            ],
+            "ROOT/S2/B": [
+              82.0,
+              35.0,
+              1.0
+            ]
+          },
+          "actual_geometry": {
+            "freecad": [
+              "1",
+              "0",
+              "0",
+              "",
+              "https://code.launchpad.net/~vcs-imports/freecad/trunk",
+              "2026/08/25 11:49:11"
+            ],
+            "occt": "7.8.1",
+            "total": 240.00000000000006,
+            "solids": [
+              {
+                "center": [
+                  4.999999999999999,
+                  2.0,
+                  1.0
+                ],
+                "bounds": [
+                  0.0,
+                  0.0,
+                  0.0,
+                  10.0,
+                  4.0,
+                  2.0
+                ],
+                "volume": 79.99999999999999,
+                "valid": true
+              },
+              {
+                "center": [
+                  38.0,
+                  28.0,
+                  1.0000000000000002
+                ],
+                "bounds": [
+                  36.0,
+                  23.0,
+                  0.0,
+                  40.0,
+                  33.0,
+                  2.0
+                ],
+                "volume": 79.99999999999999,
+                "valid": true
+              },
+              {
+                "center": [
+                  82.0,
+                  35.0,
+                  1.0000000000000002
+                ],
+                "bounds": [
+                  80.0,
+                  30.0,
+                  0.0,
+                  84.0,
+                  40.0,
+                  2.0
+                ],
+                "volume": 79.99999999999999,
+                "valid": true
+              }
+            ]
+          },
+          "actual_origins": {
+            "ROOT/A": [
+              0.0,
+              0.0,
+              0.0
+            ],
+            "ROOT/S1/B": [
+              40.0,
+              23.0,
+              0.0
+            ],
+            "ROOT/S2/B": [
+              80.0,
+              40.0,
+              0.0
+            ]
+          }
+        },
+        "before_partition": [
+          [
+            "ROOT"
+          ],
+          [
+            "ROOT/A",
+            "ROOT/S1/B",
+            "ROOT/S2/B"
+          ],
+          [
+            "ROOT/S1",
+            "ROOT/S2"
+          ]
+        ],
+        "after_partition": [
+          [
+            "ROOT"
+          ],
+          [
+            "ROOT/A",
+            "ROOT/S1/B",
+            "ROOT/S2/B"
+          ],
+          [
+            "ROOT/S1"
+          ],
+          [
+            "ROOT/S2"
+          ]
+        ],
+        "before_leaf_bom": [
+          {
+            "paths": [
+              "ROOT/A",
+              "ROOT/S1/B",
+              "ROOT/S2/B"
+            ],
+            "quantity": 3
+          }
+        ],
+        "after_leaf_bom": [
+          {
+            "paths": [
+              "ROOT/A",
+              "ROOT/S1/B",
+              "ROOT/S2/B"
+            ],
+            "quantity": 3
+          }
+        ]
+      },
+      "geometry": {
+        "pass": true,
+        "backend": "freecad",
+        "environment": {
+          "freecad": [
+            "1",
+            "0",
+            "0",
+            "",
+            "https://code.launchpad.net/~vcs-imports/freecad/trunk",
+            "2026/08/25 11:49:11"
+          ],
+          "occt": "7.8.1"
+        },
+        "solids": [
+          {
+            "center": [
+              4.999999999999999,
+              2.0,
+              1.0
+            ],
+            "bounds": [
+              0.0,
+              0.0,
+              0.0,
+              10.0,
+              4.0,
+              2.0
+            ],
+            "volume": 79.99999999999999,
+            "valid": true
+          },
+          {
+            "center": [
+              38.0,
+              28.0,
+              1.0000000000000002
+            ],
+            "bounds": [
+              36.0,
+              23.0,
+              0.0,
+              40.0,
+              33.0,
+              2.0
+            ],
+            "volume": 79.99999999999999,
+            "valid": true
+          },
+          {
+            "center": [
+              82.0,
+              35.0,
+              1.0000000000000002
+            ],
+            "bounds": [
+              80.0,
+              30.0,
+              0.0,
+              84.0,
+              40.0,
+              2.0
+            ],
+            "volume": 79.99999999999999,
+            "valid": true
+          }
+        ],
+        "total": 240.00000000000006
+      },
+      "prior_product_gate": {
+        "status": "PASS",
+        "checks": {
+          "paths": true,
+          "quantity": true,
+          "placement": true,
+          "exact_authorized_definition_partition": true,
+          "source_pre_partition": true,
+          "leaf_bom_unchanged": true,
+          "geometry": true,
+          "leaf_product_id_preserved": true,
+          "leaf_product_display_name_within_contract": true
+        },
+        "source": {
+          "leaf_products": {
+            "ROOT/A": {
+              "id": "A",
+              "name": "A",
+              "context": 38,
+              "definition_entity": 35,
+              "formation_entity": 36,
+              "product_entity": 37
+            },
+            "ROOT/S1/B": {
+              "id": "A",
+              "name": "A",
+              "context": 38,
+              "definition_entity": 35,
+              "formation_entity": 36,
+              "product_entity": 37
+            },
+            "ROOT/S2/B": {
+              "id": "A",
+              "name": "A",
+              "context": 38,
+              "definition_entity": 35,
+              "formation_entity": 36,
+              "product_entity": 37
+            }
+          },
+          "all_products": {
+            "ROOT": {
+              "id": "ROOT",
+              "name": "ROOT",
+              "context": 8,
+              "definition_entity": 5,
+              "formation_entity": 6,
+              "product_entity": 7
+            },
+            "ROOT/A": {
+              "id": "A",
+              "name": "A",
+              "context": 38,
+              "definition_entity": 35,
+              "formation_entity": 36,
+              "product_entity": 37
+            },
+            "ROOT/S1": {
+              "id": "S",
+              "name": "S",
+              "context": 387,
+              "definition_entity": 384,
+              "formation_entity": 385,
+              "product_entity": 386
+            },
+            "ROOT/S1/B": {
+              "id": "A",
+              "name": "A",
+              "context": 38,
+              "definition_entity": 35,
+              "formation_entity": 36,
+              "product_entity": 37
+            },
+            "ROOT/S2": {
+              "id": "S",
+              "name": "S",
+              "context": 387,
+              "definition_entity": 384,
+              "formation_entity": 385,
+              "product_entity": 386
+            },
+            "ROOT/S2/B": {
+              "id": "A",
+              "name": "A",
+              "context": 38,
+              "definition_entity": 35,
+              "formation_entity": 36,
+              "product_entity": 37
+            }
+          },
+          "partition": [
+            [
+              "ROOT"
+            ],
+            [
+              "ROOT/A",
+              "ROOT/S1/B",
+              "ROOT/S2/B"
+            ],
+            [
+              "ROOT/S1",
+              "ROOT/S2"
+            ]
+          ],
+          "leaf_bom": [
+            {
+              "paths": [
+                "ROOT/A",
+                "ROOT/S1/B",
+                "ROOT/S2/B"
+              ],
+              "quantity": 3
+            }
+          ]
+        },
+        "destination": {
+          "leaf_products": {
+            "ROOT/A": {
+              "id": "A",
+              "name": "A",
+              "context": 38,
+              "definition_entity": 35,
+              "formation_entity": 36,
+              "product_entity": 37
+            },
+            "ROOT/S1/B": {
+              "id": "A",
+              "name": "A",
+              "context": 38,
+              "definition_entity": 35,
+              "formation_entity": 36,
+              "product_entity": 37
+            },
+            "ROOT/S2/B": {
+              "id": "A",
+              "name": "A",
+              "context": 38,
+              "definition_entity": 35,
+              "formation_entity": 36,
+              "product_entity": 37
+            }
+          },
+          "all_products": {
+            "ROOT": {
+              "id": "ROOT",
+              "name": "ROOT",
+              "context": 8,
+              "definition_entity": 5,
+              "formation_entity": 6,
+              "product_entity": 7
+            },
+            "ROOT/A": {
+              "id": "A",
+              "name": "A",
+              "context": 38,
+              "definition_entity": 35,
+              "formation_entity": 36,
+              "product_entity": 37
+            },
+            "ROOT/S1": {
+              "id": "S-local",
+              "name": "S-local",
+              "context": 387,
+              "definition_entity": 434,
+              "formation_entity": 435,
+              "product_entity": 436
+            },
+            "ROOT/S1/B": {
+              "id": "A",
+              "name": "A",
+              "context": 38,
+              "definition_entity": 35,
+              "formation_entity": 36,
+              "product_entity": 37
+            },
+            "ROOT/S2": {
+              "id": "S",
+              "name": "S",
+              "context": 387,
+              "definition_entity": 384,
+              "formation_entity": 385,
+              "product_entity": 386
+            },
+            "ROOT/S2/B": {
+              "id": "A",
+              "name": "A",
+              "context": 38,
+              "definition_entity": 35,
+              "formation_entity": 36,
+              "product_entity": 37
+            }
+          },
+          "partition": [
+            [
+              "ROOT"
+            ],
+            [
+              "ROOT/A",
+              "ROOT/S1/B",
+              "ROOT/S2/B"
+            ],
+            [
+              "ROOT/S1"
+            ],
+            [
+              "ROOT/S2"
+            ]
+          ],
+          "leaf_bom": [
+            {
+              "paths": [
+                "ROOT/A",
+                "ROOT/S1/B",
+                "ROOT/S2/B"
+              ],
+              "quantity": 3
+            }
+          ]
+        },
+        "id_before": {
+          "ROOT/A": "A",
+          "ROOT/S1/B": "A",
+          "ROOT/S2/B": "A"
+        },
+        "id_after": {
+          "ROOT/A": "A",
+          "ROOT/S1/B": "A",
+          "ROOT/S2/B": "A"
+        },
+        "display_name_changes": {},
+        "explicit_display_permission": {}
+      },
+      "context_gate": {
+        "status": "PASS",
+        "representations": [
+          {
+            "representation_entity": 10,
+            "author_paths": [
+              "ROOT"
+            ],
+            "status": "PASS",
+            "context_entity": 27,
+            "context_record": "( GEOMETRIC_REPRESENTATION_CONTEXT(3) GLOBAL_UNCERTAINTY_ASSIGNED_CONTEXT((#31)) GLOBAL_UNIT_ASSIGNED_CONTEXT( (#28,#29,#30)) REPRESENTATION_CONTEXT('Context #1', '3D Context with UNIT and UNCERTAINTY') )",
+            "dimension": 3,
+            "unit_entities": [
+              28,
+              29,
+              30
+            ],
+            "unit_kinds": [
+              "length-mm",
+              "plane-radian",
+              "solid-steradian"
+            ],
+            "length_unit_entity": 28
+          },
+          {
+            "representation_entity": 40,
+            "author_paths": [
+              "ROOT/A",
+              "ROOT/S1/B",
+              "ROOT/S2/B"
+            ],
+            "status": "PASS",
+            "context_entity": 371,
+            "context_record": "( GEOMETRIC_REPRESENTATION_CONTEXT(3) GLOBAL_UNCERTAINTY_ASSIGNED_CONTEXT((#375)) GLOBAL_UNIT_ASSIGNED_CONTEXT ((#372,#373,#374)) REPRESENTATION_CONTEXT('Context #1', '3D Context with UNIT and UNCERTAINTY') )",
+            "dimension": 3,
+            "unit_entities": [
+              372,
+              373,
+              374
+            ],
+            "unit_kinds": [
+              "length-mm",
+              "plane-radian",
+              "solid-steradian"
+            ],
+            "length_unit_entity": 372
+          },
+          {
+            "representation_entity": 389,
+            "author_paths": [
+              "ROOT/S2"
+            ],
+            "status": "PASS",
+            "context_entity": 394,
+            "context_record": "( GEOMETRIC_REPRESENTATION_CONTEXT(3) GLOBAL_UNCERTAINTY_ASSIGNED_CONTEXT((#398)) GLOBAL_UNIT_ASSIGNED_CONTEXT ((#395,#396,#397)) REPRESENTATION_CONTEXT('Context #1', '3D Context with UNIT and UNCERTAINTY') )",
+            "dimension": 3,
+            "unit_entities": [
+              395,
+              396,
+              397
+            ],
+            "unit_kinds": [
+              "length-mm",
+              "plane-radian",
+              "solid-steradian"
+            ],
+            "length_unit_entity": 395
+          },
+          {
+            "representation_entity": 437,
+            "author_paths": [
+              "ROOT/S1"
+            ],
+            "status": "PASS",
+            "context_entity": 394,
+            "context_record": "( GEOMETRIC_REPRESENTATION_CONTEXT(3) GLOBAL_UNCERTAINTY_ASSIGNED_CONTEXT((#398)) GLOBAL_UNIT_ASSIGNED_CONTEXT ((#395,#396,#397)) REPRESENTATION_CONTEXT('Context #1', '3D Context with UNIT and UNCERTAINTY') )",
+            "dimension": 3,
+            "unit_entities": [
+              395,
+              396,
+              397
+            ],
+            "unit_kinds": [
+              "length-mm",
+              "plane-radian",
+              "solid-steradian"
+            ],
+            "length_unit_entity": 395
+          }
+        ]
+      },
+      "native_load_diagnostics": {
+        "read_status": "IFSelect_ReturnStatus.IFSelect_RetDone",
+        "read_done": true,
+        "fails_only": "",
+        "all_diagnostics": "",
+        "confirmed_representation_context_type_error": false,
+        "unclassified_failure_diagnostics": false
+      },
+      "new_status": "PASS"
+    },
+    "leaf-copy-negative": {
+      "sha256": "e09c4c776cc37469a1488690ecf48045a251f7d99fa2657d3d97e4ac3b1cb279",
+      "old_global_mm": true,
+      "old": {
+        "status": "FAIL",
+        "checks": {
+          "paths": true,
+          "quantity": true,
+          "placement": true,
+          "geometry": true,
+          "exact_authorized_definition_partition": false,
+          "all_unchanged_node_placements": true,
+          "source_pre_partition": true,
+          "leaf_bom_unchanged": false
+        },
+        "sha256": "e09c4c776cc37469a1488690ecf48045a251f7d99fa2657d3d97e4ac3b1cb279",
+        "strict_preserve_all_sharing": {
+          "pass": false,
+          "checks": {
+            "paths": true,
+            "sharing": false,
+            "quantity": true,
+            "placement": true,
+            "geometry": true
+          },
+          "expected_centers": {
+            "ROOT/A": [
+              5.0,
+              2.0,
+              1.0
+            ],
+            "ROOT/S1/B": [
+              38.0,
+              28.0,
+              1.0
+            ],
+            "ROOT/S2/B": [
+              82.0,
+              35.0,
+              1.0
+            ]
+          },
+          "actual_geometry": {
+            "freecad": [
+              "1",
+              "0",
+              "0",
+              "",
+              "https://code.launchpad.net/~vcs-imports/freecad/trunk",
+              "2026/08/25 11:49:11"
+            ],
+            "occt": "7.8.1",
+            "total": 240.00000000000006,
+            "solids": [
+              {
+                "center": [
+                  4.999999999999999,
+                  2.0,
+                  1.0
+                ],
+                "bounds": [
+                  0.0,
+                  0.0,
+                  0.0,
+                  10.0,
+                  4.0,
+                  2.0
+                ],
+                "volume": 79.99999999999999,
+                "valid": true
+              },
+              {
+                "center": [
+                  38.0,
+                  28.0,
+                  1.0000000000000002
+                ],
+                "bounds": [
+                  36.0,
+                  23.0,
+                  0.0,
+                  40.0,
+                  33.0,
+                  2.0
+                ],
+                "volume": 79.99999999999999,
+                "valid": true
+              },
+              {
+                "center": [
+                  82.0,
+                  35.0,
+                  1.0000000000000002
+                ],
+                "bounds": [
+                  80.0,
+                  30.0,
+                  0.0,
+                  84.0,
+                  40.0,
+                  2.0
+                ],
+                "volume": 79.99999999999999,
+                "valid": true
+              }
+            ]
+          },
+          "actual_origins": {
+            "ROOT/A": [
+              0.0,
+              0.0,
+              0.0
+            ],
+            "ROOT/S1/B": [
+              40.0,
+              23.0,
+              0.0
+            ],
+            "ROOT/S2/B": [
+              80.0,
+              40.0,
+              0.0
+            ]
+          }
+        },
+        "before_partition": [
+          [
+            "ROOT"
+          ],
+          [
+            "ROOT/A",
+            "ROOT/S1/B",
+            "ROOT/S2/B"
+          ],
+          [
+            "ROOT/S1",
+            "ROOT/S2"
+          ]
+        ],
+        "after_partition": [
+          [
+            "ROOT"
+          ],
+          [
+            "ROOT/A",
+            "ROOT/S2/B"
+          ],
+          [
+            "ROOT/S1"
+          ],
+          [
+            "ROOT/S1/B"
+          ],
+          [
+            "ROOT/S2"
+          ]
+        ],
+        "before_leaf_bom": [
+          {
+            "paths": [
+              "ROOT/A",
+              "ROOT/S1/B",
+              "ROOT/S2/B"
+            ],
+            "quantity": 3
+          }
+        ],
+        "after_leaf_bom": [
+          {
+            "paths": [
+              "ROOT/A",
+              "ROOT/S2/B"
+            ],
+            "quantity": 2
+          },
+          {
+            "paths": [
+              "ROOT/S1/B"
+            ],
+            "quantity": 1
+          }
+        ]
+      },
+      "geometry": {
+        "pass": true,
+        "backend": "freecad",
+        "environment": {
+          "freecad": [
+            "1",
+            "0",
+            "0",
+            "",
+            "https://code.launchpad.net/~vcs-imports/freecad/trunk",
+            "2026/08/25 11:49:11"
+          ],
+          "occt": "7.8.1"
+        },
+        "solids": [
+          {
+            "center": [
+              4.999999999999999,
+              2.0,
+              1.0
+            ],
+            "bounds": [
+              0.0,
+              0.0,
+              0.0,
+              10.0,
+              4.0,
+              2.0
+            ],
+            "volume": 79.99999999999999,
+            "valid": true
+          },
+          {
+            "center": [
+              38.0,
+              28.0,
+              1.0000000000000002
+            ],
+            "bounds": [
+              36.0,
+              23.0,
+              0.0,
+              40.0,
+              33.0,
+              2.0
+            ],
+            "volume": 79.99999999999999,
+            "valid": true
+          },
+          {
+            "center": [
+              82.0,
+              35.0,
+              1.0000000000000002
+            ],
+            "bounds": [
+              80.0,
+              30.0,
+              0.0,
+              84.0,
+              40.0,
+              2.0
+            ],
+            "volume": 79.99999999999999,
+            "valid": true
+          }
+        ],
+        "total": 240.00000000000006
+      },
+      "prior_product_gate": {
+        "status": "FAIL",
+        "checks": {
+          "paths": true,
+          "quantity": true,
+          "placement": true,
+          "exact_authorized_definition_partition": false,
+          "source_pre_partition": true,
+          "leaf_bom_unchanged": false,
+          "geometry": true,
+          "leaf_product_id_preserved": false,
+          "leaf_product_display_name_within_contract": false
+        },
+        "source": {
+          "leaf_products": {
+            "ROOT/A": {
+              "id": "A",
+              "name": "A",
+              "context": 38,
+              "definition_entity": 35,
+              "formation_entity": 36,
+              "product_entity": 37
+            },
+            "ROOT/S1/B": {
+              "id": "A",
+              "name": "A",
+              "context": 38,
+              "definition_entity": 35,
+              "formation_entity": 36,
+              "product_entity": 37
+            },
+            "ROOT/S2/B": {
+              "id": "A",
+              "name": "A",
+              "context": 38,
+              "definition_entity": 35,
+              "formation_entity": 36,
+              "product_entity": 37
+            }
+          },
+          "all_products": {
+            "ROOT": {
+              "id": "ROOT",
+              "name": "ROOT",
+              "context": 8,
+              "definition_entity": 5,
+              "formation_entity": 6,
+              "product_entity": 7
+            },
+            "ROOT/A": {
+              "id": "A",
+              "name": "A",
+              "context": 38,
+              "definition_entity": 35,
+              "formation_entity": 36,
+              "product_entity": 37
+            },
+            "ROOT/S1": {
+              "id": "S",
+              "name": "S",
+              "context": 387,
+              "definition_entity": 384,
+              "formation_entity": 385,
+              "product_entity": 386
+            },
+            "ROOT/S1/B": {
+              "id": "A",
+              "name": "A",
+              "context": 38,
+              "definition_entity": 35,
+              "formation_entity": 36,
+              "product_entity": 37
+            },
+            "ROOT/S2": {
+              "id": "S",
+              "name": "S",
+              "context": 387,
+              "definition_entity": 384,
+              "formation_entity": 385,
+              "product_entity": 386
+            },
+            "ROOT/S2/B": {
+              "id": "A",
+              "name": "A",
+              "context": 38,
+              "definition_entity": 35,
+              "formation_entity": 36,
+              "product_entity": 37
+            }
+          },
+          "partition": [
+            [
+              "ROOT"
+            ],
+            [
+              "ROOT/A",
+              "ROOT/S1/B",
+              "ROOT/S2/B"
+            ],
+            [
+              "ROOT/S1",
+              "ROOT/S2"
+            ]
+          ],
+          "leaf_bom": [
+            {
+              "paths": [
+                "ROOT/A",
+                "ROOT/S1/B",
+                "ROOT/S2/B"
+              ],
+              "quantity": 3
+            }
+          ]
+        },
+        "destination": {
+          "leaf_products": {
+            "ROOT/A": {
+              "id": "A",
+              "name": "A",
+              "context": 38,
+              "definition_entity": 35,
+              "formation_entity": 36,
+              "product_entity": 37
+            },
+            "ROOT/S1/B": {
+              "id": "A-copy",
+              "name": "A-copy",
+              "context": 38,
+              "definition_entity": 446,
+              "formation_entity": 447,
+              "product_entity": 448
+            },
+            "ROOT/S2/B": {
+              "id": "A",
+              "name": "A",
+              "context": 38,
+              "definition_entity": 35,
+              "formation_entity": 36,
+              "product_entity": 37
+            }
+          },
+          "all_products": {
+            "ROOT": {
+              "id": "ROOT",
+              "name": "ROOT",
+              "context": 8,
+              "definition_entity": 5,
+              "formation_entity": 6,
+              "product_entity": 7
+            },
+            "ROOT/A": {
+              "id": "A",
+              "name": "A",
+              "context": 38,
+              "definition_entity": 35,
+              "formation_entity": 36,
+              "product_entity": 37
+            },
+            "ROOT/S1": {
+              "id": "S-local",
+              "name": "S-local",
+              "context": 387,
+              "definition_entity": 434,
+              "formation_entity": 435,
+              "product_entity": 436
+            },
+            "ROOT/S1/B": {
+              "id": "A-copy",
+              "name": "A-copy",
+              "context": 38,
+              "definition_entity": 446,
+              "formation_entity": 447,
+              "product_entity": 448
+            },
+            "ROOT/S2": {
+              "id": "S",
+              "name": "S",
+              "context": 387,
+              "definition_entity": 384,
+              "formation_entity": 385,
+              "product_entity": 386
+            },
+            "ROOT/S2/B": {
+              "id": "A",
+              "name": "A",
+              "context": 38,
+              "definition_entity": 35,
+              "formation_entity": 36,
+              "product_entity": 37
+            }
+          },
+          "partition": [
+            [
+              "ROOT"
+            ],
+            [
+              "ROOT/A",
+              "ROOT/S2/B"
+            ],
+            [
+              "ROOT/S1"
+            ],
+            [
+              "ROOT/S1/B"
+            ],
+            [
+              "ROOT/S2"
+            ]
+          ],
+          "leaf_bom": [
+            {
+              "paths": [
+                "ROOT/A",
+                "ROOT/S2/B"
+              ],
+              "quantity": 2
+            },
+            {
+              "paths": [
+                "ROOT/S1/B"
+              ],
+              "quantity": 1
+            }
+          ]
+        },
+        "id_before": {
+          "ROOT/A": "A",
+          "ROOT/S1/B": "A",
+          "ROOT/S2/B": "A"
+        },
+        "id_after": {
+          "ROOT/A": "A",
+          "ROOT/S1/B": "A-copy",
+          "ROOT/S2/B": "A"
+        },
+        "display_name_changes": {
+          "ROOT/S1/B": "A-copy"
+        },
+        "explicit_display_permission": {}
+      },
+      "context_gate": {
+        "status": "PASS",
+        "representations": [
+          {
+            "representation_entity": 10,
+            "author_paths": [
+              "ROOT"
+            ],
+            "status": "PASS",
+            "context_entity": 27,
+            "context_record": "( GEOMETRIC_REPRESENTATION_CONTEXT(3) GLOBAL_UNCERTAINTY_ASSIGNED_CONTEXT((#31)) GLOBAL_UNIT_ASSIGNED_CONTEXT( (#28,#29,#30)) REPRESENTATION_CONTEXT('Context #1', '3D Context with UNIT and UNCERTAINTY') )",
+            "dimension": 3,
+            "unit_entities": [
+              28,
+              29,
+              30
+            ],
+            "unit_kinds": [
+              "length-mm",
+              "plane-radian",
+              "solid-steradian"
+            ],
+            "length_unit_entity": 28
+          },
+          {
+            "representation_entity": 40,
+            "author_paths": [
+              "ROOT/A",
+              "ROOT/S1/B",
+              "ROOT/S2/B"
+            ],
+            "status": "PASS",
+            "context_entity": 371,
+            "context_record": "( GEOMETRIC_REPRESENTATION_CONTEXT(3) GLOBAL_UNCERTAINTY_ASSIGNED_CONTEXT((#375)) GLOBAL_UNIT_ASSIGNED_CONTEXT ((#372,#373,#374)) REPRESENTATION_CONTEXT('Context #1', '3D Context with UNIT and UNCERTAINTY') )",
+            "dimension": 3,
+            "unit_entities": [
+              372,
+              373,
+              374
+            ],
+            "unit_kinds": [
+              "length-mm",
+              "plane-radian",
+              "solid-steradian"
+            ],
+            "length_unit_entity": 372
+          },
+          {
+            "representation_entity": 389,
+            "author_paths": [
+              "ROOT/S2"
+            ],
+            "status": "PASS",
+            "context_entity": 394,
+            "context_record": "( GEOMETRIC_REPRESENTATION_CONTEXT(3) GLOBAL_UNCERTAINTY_ASSIGNED_CONTEXT((#398)) GLOBAL_UNIT_ASSIGNED_CONTEXT ((#395,#396,#397)) REPRESENTATION_CONTEXT('Context #1', '3D Context with UNIT and UNCERTAINTY') )",
+            "dimension": 3,
+            "unit_entities": [
+              395,
+              396,
+              397
+            ],
+            "unit_kinds": [
+              "length-mm",
+              "plane-radian",
+              "solid-steradian"
+            ],
+            "length_unit_entity": 395
+          },
+          {
+            "representation_entity": 437,
+            "author_paths": [
+              "ROOT/S1"
+            ],
+            "status": "PASS",
+            "context_entity": 394,
+            "context_record": "( GEOMETRIC_REPRESENTATION_CONTEXT(3) GLOBAL_UNCERTAINTY_ASSIGNED_CONTEXT((#398)) GLOBAL_UNIT_ASSIGNED_CONTEXT ((#395,#396,#397)) REPRESENTATION_CONTEXT('Context #1', '3D Context with UNIT and UNCERTAINTY') )",
+            "dimension": 3,
+            "unit_entities": [
+              395,
+              396,
+              397
+            ],
+            "unit_kinds": [
+              "length-mm",
+              "plane-radian",
+              "solid-steradian"
+            ],
+            "length_unit_entity": 395
+          }
+        ]
+      },
+      "native_load_diagnostics": {
+        "read_status": "IFSelect_ReturnStatus.IFSelect_RetDone",
+        "read_done": true,
+        "fails_only": "",
+        "all_diagnostics": "",
+        "confirmed_representation_context_type_error": false,
+        "unclassified_failure_diagnostics": false
+      },
+      "new_status": "FAIL"
+    },
+    "product-id-negative": {
+      "sha256": "7d6ae31b1363729789c65cd66b3512d1ea53e93f83b54e254ece91c2b53952e7",
+      "old_global_mm": true,
+      "old": {
+        "status": "PASS",
+        "checks": {
+          "paths": true,
+          "quantity": true,
+          "placement": true,
+          "geometry": true,
+          "exact_authorized_definition_partition": true,
+          "all_unchanged_node_placements": true,
+          "source_pre_partition": true,
+          "leaf_bom_unchanged": true
+        },
+        "sha256": "7d6ae31b1363729789c65cd66b3512d1ea53e93f83b54e254ece91c2b53952e7",
+        "strict_preserve_all_sharing": {
+          "pass": false,
+          "checks": {
+            "paths": true,
+            "sharing": false,
+            "quantity": true,
+            "placement": true,
+            "geometry": true
+          },
+          "expected_centers": {
+            "ROOT/A": [
+              5.0,
+              2.0,
+              1.0
+            ],
+            "ROOT/S1/B": [
+              38.0,
+              28.0,
+              1.0
+            ],
+            "ROOT/S2/B": [
+              82.0,
+              35.0,
+              1.0
+            ]
+          },
+          "actual_geometry": {
+            "freecad": [
+              "1",
+              "0",
+              "0",
+              "",
+              "https://code.launchpad.net/~vcs-imports/freecad/trunk",
+              "2026/08/25 11:49:11"
+            ],
+            "occt": "7.8.1",
+            "total": 240.00000000000006,
+            "solids": [
+              {
+                "center": [
+                  4.999999999999999,
+                  2.0,
+                  1.0
+                ],
+                "bounds": [
+                  0.0,
+                  0.0,
+                  0.0,
+                  10.0,
+                  4.0,
+                  2.0
+                ],
+                "volume": 79.99999999999999,
+                "valid": true
+              },
+              {
+                "center": [
+                  38.0,
+                  28.0,
+                  1.0000000000000002
+                ],
+                "bounds": [
+                  36.0,
+                  23.0,
+                  0.0,
+                  40.0,
+                  33.0,
+                  2.0
+                ],
+                "volume": 79.99999999999999,
+                "valid": true
+              },
+              {
+                "center": [
+                  82.0,
+                  35.0,
+                  1.0000000000000002
+                ],
+                "bounds": [
+                  80.0,
+                  30.0,
+                  0.0,
+                  84.0,
+                  40.0,
+                  2.0
+                ],
+                "volume": 79.99999999999999,
+                "valid": true
+              }
+            ]
+          },
+          "actual_origins": {
+            "ROOT/A": [
+              0.0,
+              0.0,
+              0.0
+            ],
+            "ROOT/S1/B": [
+              40.0,
+              23.0,
+              0.0
+            ],
+            "ROOT/S2/B": [
+              80.0,
+              40.0,
+              0.0
+            ]
+          }
+        },
+        "before_partition": [
+          [
+            "ROOT"
+          ],
+          [
+            "ROOT/A",
+            "ROOT/S1/B",
+            "ROOT/S2/B"
+          ],
+          [
+            "ROOT/S1",
+            "ROOT/S2"
+          ]
+        ],
+        "after_partition": [
+          [
+            "ROOT"
+          ],
+          [
+            "ROOT/A",
+            "ROOT/S1/B",
+            "ROOT/S2/B"
+          ],
+          [
+            "ROOT/S1"
+          ],
+          [
+            "ROOT/S2"
+          ]
+        ],
+        "before_leaf_bom": [
+          {
+            "paths": [
+              "ROOT/A",
+              "ROOT/S1/B",
+              "ROOT/S2/B"
+            ],
+            "quantity": 3
+          }
+        ],
+        "after_leaf_bom": [
+          {
+            "paths": [
+              "ROOT/A",
+              "ROOT/S1/B",
+              "ROOT/S2/B"
+            ],
+            "quantity": 3
+          }
+        ]
+      },
+      "geometry": {
+        "pass": true,
+        "backend": "freecad",
+        "environment": {
+          "freecad": [
+            "1",
+            "0",
+            "0",
+            "",
+            "https://code.launchpad.net/~vcs-imports/freecad/trunk",
+            "2026/08/25 11:49:11"
+          ],
+          "occt": "7.8.1"
+        },
+        "solids": [
+          {
+            "center": [
+              4.999999999999999,
+              2.0,
+              1.0
+            ],
+            "bounds": [
+              0.0,
+              0.0,
+              0.0,
+              10.0,
+              4.0,
+              2.0
+            ],
+            "volume": 79.99999999999999,
+            "valid": true
+          },
+          {
+            "center": [
+              38.0,
+              28.0,
+              1.0000000000000002
+            ],
+            "bounds": [
+              36.0,
+              23.0,
+              0.0,
+              40.0,
+              33.0,
+              2.0
+            ],
+            "volume": 79.99999999999999,
+            "valid": true
+          },
+          {
+            "center": [
+              82.0,
+              35.0,
+              1.0000000000000002
+            ],
+            "bounds": [
+              80.0,
+              30.0,
+              0.0,
+              84.0,
+              40.0,
+              2.0
+            ],
+            "volume": 79.99999999999999,
+            "valid": true
+          }
+        ],
+        "total": 240.00000000000006
+      },
+      "prior_product_gate": {
+        "status": "FAIL",
+        "checks": {
+          "paths": true,
+          "quantity": true,
+          "placement": true,
+          "exact_authorized_definition_partition": true,
+          "source_pre_partition": true,
+          "leaf_bom_unchanged": true,
+          "geometry": true,
+          "leaf_product_id_preserved": false,
+          "leaf_product_display_name_within_contract": false
+        },
+        "source": {
+          "leaf_products": {
+            "ROOT/A": {
+              "id": "A",
+              "name": "A",
+              "context": 38,
+              "definition_entity": 35,
+              "formation_entity": 36,
+              "product_entity": 37
+            },
+            "ROOT/S1/B": {
+              "id": "A",
+              "name": "A",
+              "context": 38,
+              "definition_entity": 35,
+              "formation_entity": 36,
+              "product_entity": 37
+            },
+            "ROOT/S2/B": {
+              "id": "A",
+              "name": "A",
+              "context": 38,
+              "definition_entity": 35,
+              "formation_entity": 36,
+              "product_entity": 37
+            }
+          },
+          "all_products": {
+            "ROOT": {
+              "id": "ROOT",
+              "name": "ROOT",
+              "context": 8,
+              "definition_entity": 5,
+              "formation_entity": 6,
+              "product_entity": 7
+            },
+            "ROOT/A": {
+              "id": "A",
+              "name": "A",
+              "context": 38,
+              "definition_entity": 35,
+              "formation_entity": 36,
+              "product_entity": 37
+            },
+            "ROOT/S1": {
+              "id": "S",
+              "name": "S",
+              "context": 387,
+              "definition_entity": 384,
+              "formation_entity": 385,
+              "product_entity": 386
+            },
+            "ROOT/S1/B": {
+              "id": "A",
+              "name": "A",
+              "context": 38,
+              "definition_entity": 35,
+              "formation_entity": 36,
+              "product_entity": 37
+            },
+            "ROOT/S2": {
+              "id": "S",
+              "name": "S",
+              "context": 387,
+              "definition_entity": 384,
+              "formation_entity": 385,
+              "product_entity": 386
+            },
+            "ROOT/S2/B": {
+              "id": "A",
+              "name": "A",
+              "context": 38,
+              "definition_entity": 35,
+              "formation_entity": 36,
+              "product_entity": 37
+            }
+          },
+          "partition": [
+            [
+              "ROOT"
+            ],
+            [
+              "ROOT/A",
+              "ROOT/S1/B",
+              "ROOT/S2/B"
+            ],
+            [
+              "ROOT/S1",
+              "ROOT/S2"
+            ]
+          ],
+          "leaf_bom": [
+            {
+              "paths": [
+                "ROOT/A",
+                "ROOT/S1/B",
+                "ROOT/S2/B"
+              ],
+              "quantity": 3
+            }
+          ]
+        },
+        "destination": {
+          "leaf_products": {
+            "ROOT/A": {
+              "id": "A-ALT",
+              "name": "A-ALT",
+              "context": 38,
+              "definition_entity": 35,
+              "formation_entity": 36,
+              "product_entity": 37
+            },
+            "ROOT/S1/B": {
+              "id": "A-ALT",
+              "name": "A-ALT",
+              "context": 38,
+              "definition_entity": 35,
+              "formation_entity": 36,
+              "product_entity": 37
+            },
+            "ROOT/S2/B": {
+              "id": "A-ALT",
+              "name": "A-ALT",
+              "context": 38,
+              "definition_entity": 35,
+              "formation_entity": 36,
+              "product_entity": 37
+            }
+          },
+          "all_products": {
+            "ROOT": {
+              "id": "ROOT",
+              "name": "ROOT",
+              "context": 8,
+              "definition_entity": 5,
+              "formation_entity": 6,
+              "product_entity": 7
+            },
+            "ROOT/A": {
+              "id": "A-ALT",
+              "name": "A-ALT",
+              "context": 38,
+              "definition_entity": 35,
+              "formation_entity": 36,
+              "product_entity": 37
+            },
+            "ROOT/S1": {
+              "id": "S-local",
+              "name": "S-local",
+              "context": 387,
+              "definition_entity": 434,
+              "formation_entity": 435,
+              "product_entity": 436
+            },
+            "ROOT/S1/B": {
+              "id": "A-ALT",
+              "name": "A-ALT",
+              "context": 38,
+              "definition_entity": 35,
+              "formation_entity": 36,
+              "product_entity": 37
+            },
+            "ROOT/S2": {
+              "id": "S",
+              "name": "S",
+              "context": 387,
+              "definition_entity": 384,
+              "formation_entity": 385,
+              "product_entity": 386
+            },
+            "ROOT/S2/B": {
+              "id": "A-ALT",
+              "name": "A-ALT",
+              "context": 38,
+              "definition_entity": 35,
+              "formation_entity": 36,
+              "product_entity": 37
+            }
+          },
+          "partition": [
+            [
+              "ROOT"
+            ],
+            [
+              "ROOT/A",
+              "ROOT/S1/B",
+              "ROOT/S2/B"
+            ],
+            [
+              "ROOT/S1"
+            ],
+            [
+              "ROOT/S2"
+            ]
+          ],
+          "leaf_bom": [
+            {
+              "paths": [
+                "ROOT/A",
+                "ROOT/S1/B",
+                "ROOT/S2/B"
+              ],
+              "quantity": 3
+            }
+          ]
+        },
+        "id_before": {
+          "ROOT/A": "A",
+          "ROOT/S1/B": "A",
+          "ROOT/S2/B": "A"
+        },
+        "id_after": {
+          "ROOT/A": "A-ALT",
+          "ROOT/S1/B": "A-ALT",
+          "ROOT/S2/B": "A-ALT"
+        },
+        "display_name_changes": {
+          "ROOT/A": "A-ALT",
+          "ROOT/S1/B": "A-ALT",
+          "ROOT/S2/B": "A-ALT"
+        },
+        "explicit_display_permission": {}
+      },
+      "context_gate": {
+        "status": "PASS",
+        "representations": [
+          {
+            "representation_entity": 10,
+            "author_paths": [
+              "ROOT"
+            ],
+            "status": "PASS",
+            "context_entity": 27,
+            "context_record": "( GEOMETRIC_REPRESENTATION_CONTEXT(3) GLOBAL_UNCERTAINTY_ASSIGNED_CONTEXT((#31)) GLOBAL_UNIT_ASSIGNED_CONTEXT( (#28,#29,#30)) REPRESENTATION_CONTEXT('Context #1', '3D Context with UNIT and UNCERTAINTY') )",
+            "dimension": 3,
+            "unit_entities": [
+              28,
+              29,
+              30
+            ],
+            "unit_kinds": [
+              "length-mm",
+              "plane-radian",
+              "solid-steradian"
+            ],
+            "length_unit_entity": 28
+          },
+          {
+            "representation_entity": 40,
+            "author_paths": [
+              "ROOT/A",
+              "ROOT/S1/B",
+              "ROOT/S2/B"
+            ],
+            "status": "PASS",
+            "context_entity": 371,
+            "context_record": "( GEOMETRIC_REPRESENTATION_CONTEXT(3) GLOBAL_UNCERTAINTY_ASSIGNED_CONTEXT((#375)) GLOBAL_UNIT_ASSIGNED_CONTEXT ((#372,#373,#374)) REPRESENTATION_CONTEXT('Context #1', '3D Context with UNIT and UNCERTAINTY') )",
+            "dimension": 3,
+            "unit_entities": [
+              372,
+              373,
+              374
+            ],
+            "unit_kinds": [
+              "length-mm",
+              "plane-radian",
+              "solid-steradian"
+            ],
+            "length_unit_entity": 372
+          },
+          {
+            "representation_entity": 389,
+            "author_paths": [
+              "ROOT/S2"
+            ],
+            "status": "PASS",
+            "context_entity": 394,
+            "context_record": "( GEOMETRIC_REPRESENTATION_CONTEXT(3) GLOBAL_UNCERTAINTY_ASSIGNED_CONTEXT((#398)) GLOBAL_UNIT_ASSIGNED_CONTEXT ((#395,#396,#397)) REPRESENTATION_CONTEXT('Context #1', '3D Context with UNIT and UNCERTAINTY') )",
+            "dimension": 3,
+            "unit_entities": [
+              395,
+              396,
+              397
+            ],
+            "unit_kinds": [
+              "length-mm",
+              "plane-radian",
+              "solid-steradian"
+            ],
+            "length_unit_entity": 395
+          },
+          {
+            "representation_entity": 437,
+            "author_paths": [
+              "ROOT/S1"
+            ],
+            "status": "PASS",
+            "context_entity": 394,
+            "context_record": "( GEOMETRIC_REPRESENTATION_CONTEXT(3) GLOBAL_UNCERTAINTY_ASSIGNED_CONTEXT((#398)) GLOBAL_UNIT_ASSIGNED_CONTEXT ((#395,#396,#397)) REPRESENTATION_CONTEXT('Context #1', '3D Context with UNIT and UNCERTAINTY') )",
+            "dimension": 3,
+            "unit_entities": [
+              395,
+              396,
+              397
+            ],
+            "unit_kinds": [
+              "length-mm",
+              "plane-radian",
+              "solid-steradian"
+            ],
+            "length_unit_entity": 395
+          }
+        ]
+      },
+      "native_load_diagnostics": {
+        "read_status": "IFSelect_ReturnStatus.IFSelect_RetDone",
+        "read_done": true,
+        "fails_only": "",
+        "all_diagnostics": "",
+        "confirmed_representation_context_type_error": false,
+        "unclassified_failure_diagnostics": false
+      },
+      "new_status": "FAIL"
+    },
+    "valid-alternate-context": {
+      "sha256": "1c03b6d72309edb2df6ad4fc8ee8272582d076784e245e6969adf5b1b4b490bc",
+      "old_global_mm": true,
+      "old": {
+        "status": "PASS",
+        "checks": {
+          "paths": true,
+          "quantity": true,
+          "placement": true,
+          "geometry": true,
+          "exact_authorized_definition_partition": true,
+          "all_unchanged_node_placements": true,
+          "source_pre_partition": true,
+          "leaf_bom_unchanged": true
+        },
+        "sha256": "1c03b6d72309edb2df6ad4fc8ee8272582d076784e245e6969adf5b1b4b490bc",
+        "strict_preserve_all_sharing": {
+          "pass": false,
+          "checks": {
+            "paths": true,
+            "sharing": false,
+            "quantity": true,
+            "placement": true,
+            "geometry": true
+          },
+          "expected_centers": {
+            "ROOT/A": [
+              5.0,
+              2.0,
+              1.0
+            ],
+            "ROOT/S1/B": [
+              38.0,
+              28.0,
+              1.0
+            ],
+            "ROOT/S2/B": [
+              82.0,
+              35.0,
+              1.0
+            ]
+          },
+          "actual_geometry": {
+            "freecad": [
+              "1",
+              "0",
+              "0",
+              "",
+              "https://code.launchpad.net/~vcs-imports/freecad/trunk",
+              "2026/08/25 11:49:11"
+            ],
+            "occt": "7.8.1",
+            "total": 240.00000000000006,
+            "solids": [
+              {
+                "center": [
+                  4.999999999999999,
+                  2.0,
+                  1.0
+                ],
+                "bounds": [
+                  0.0,
+                  0.0,
+                  0.0,
+                  10.0,
+                  4.0,
+                  2.0
+                ],
+                "volume": 79.99999999999999,
+                "valid": true
+              },
+              {
+                "center": [
+                  38.0,
+                  28.0,
+                  1.0000000000000002
+                ],
+                "bounds": [
+                  36.0,
+                  23.0,
+                  0.0,
+                  40.0,
+                  33.0,
+                  2.0
+                ],
+                "volume": 79.99999999999999,
+                "valid": true
+              },
+              {
+                "center": [
+                  82.0,
+                  35.0,
+                  1.0000000000000002
+                ],
+                "bounds": [
+                  80.0,
+                  30.0,
+                  0.0,
+                  84.0,
+                  40.0,
+                  2.0
+                ],
+                "volume": 79.99999999999999,
+                "valid": true
+              }
+            ]
+          },
+          "actual_origins": {
+            "ROOT/A": [
+              0.0,
+              0.0,
+              0.0
+            ],
+            "ROOT/S1/B": [
+              40.0,
+              23.0,
+              0.0
+            ],
+            "ROOT/S2/B": [
+              80.0,
+              40.0,
+              0.0
+            ]
+          }
+        },
+        "before_partition": [
+          [
+            "ROOT"
+          ],
+          [
+            "ROOT/A",
+            "ROOT/S1/B",
+            "ROOT/S2/B"
+          ],
+          [
+            "ROOT/S1",
+            "ROOT/S2"
+          ]
+        ],
+        "after_partition": [
+          [
+            "ROOT"
+          ],
+          [
+            "ROOT/A",
+            "ROOT/S1/B",
+            "ROOT/S2/B"
+          ],
+          [
+            "ROOT/S1"
+          ],
+          [
+            "ROOT/S2"
+          ]
+        ],
+        "before_leaf_bom": [
+          {
+            "paths": [
+              "ROOT/A",
+              "ROOT/S1/B",
+              "ROOT/S2/B"
+            ],
+            "quantity": 3
+          }
+        ],
+        "after_leaf_bom": [
+          {
+            "paths": [
+              "ROOT/A",
+              "ROOT/S1/B",
+              "ROOT/S2/B"
+            ],
+            "quantity": 3
+          }
+        ]
+      },
+      "geometry": {
+        "pass": true,
+        "backend": "freecad",
+        "environment": {
+          "freecad": [
+            "1",
+            "0",
+            "0",
+            "",
+            "https://code.launchpad.net/~vcs-imports/freecad/trunk",
+            "2026/08/25 11:49:11"
+          ],
+          "occt": "7.8.1"
+        },
+        "solids": [
+          {
+            "center": [
+              4.999999999999999,
+              2.0,
+              1.0
+            ],
+            "bounds": [
+              0.0,
+              0.0,
+              0.0,
+              10.0,
+              4.0,
+              2.0
+            ],
+            "volume": 79.99999999999999,
+            "valid": true
+          },
+          {
+            "center": [
+              38.0,
+              28.0,
+              1.0000000000000002
+            ],
+            "bounds": [
+              36.0,
+              23.0,
+              0.0,
+              40.0,
+              33.0,
+              2.0
+            ],
+            "volume": 79.99999999999999,
+            "valid": true
+          },
+          {
+            "center": [
+              82.0,
+              35.0,
+              1.0000000000000002
+            ],
+            "bounds": [
+              80.0,
+              30.0,
+              0.0,
+              84.0,
+              40.0,
+              2.0
+            ],
+            "volume": 79.99999999999999,
+            "valid": true
+          }
+        ],
+        "total": 240.00000000000006
+      },
+      "prior_product_gate": {
+        "status": "PASS",
+        "checks": {
+          "paths": true,
+          "quantity": true,
+          "placement": true,
+          "exact_authorized_definition_partition": true,
+          "source_pre_partition": true,
+          "leaf_bom_unchanged": true,
+          "geometry": true,
+          "leaf_product_id_preserved": true,
+          "leaf_product_display_name_within_contract": true
+        },
+        "source": {
+          "leaf_products": {
+            "ROOT/A": {
+              "id": "A",
+              "name": "A",
+              "context": 38,
+              "definition_entity": 35,
+              "formation_entity": 36,
+              "product_entity": 37
+            },
+            "ROOT/S1/B": {
+              "id": "A",
+              "name": "A",
+              "context": 38,
+              "definition_entity": 35,
+              "formation_entity": 36,
+              "product_entity": 37
+            },
+            "ROOT/S2/B": {
+              "id": "A",
+              "name": "A",
+              "context": 38,
+              "definition_entity": 35,
+              "formation_entity": 36,
+              "product_entity": 37
+            }
+          },
+          "all_products": {
+            "ROOT": {
+              "id": "ROOT",
+              "name": "ROOT",
+              "context": 8,
+              "definition_entity": 5,
+              "formation_entity": 6,
+              "product_entity": 7
+            },
+            "ROOT/A": {
+              "id": "A",
+              "name": "A",
+              "context": 38,
+              "definition_entity": 35,
+              "formation_entity": 36,
+              "product_entity": 37
+            },
+            "ROOT/S1": {
+              "id": "S",
+              "name": "S",
+              "context": 387,
+              "definition_entity": 384,
+              "formation_entity": 385,
+              "product_entity": 386
+            },
+            "ROOT/S1/B": {
+              "id": "A",
+              "name": "A",
+              "context": 38,
+              "definition_entity": 35,
+              "formation_entity": 36,
+              "product_entity": 37
+            },
+            "ROOT/S2": {
+              "id": "S",
+              "name": "S",
+              "context": 387,
+              "definition_entity": 384,
+              "formation_entity": 385,
+              "product_entity": 386
+            },
+            "ROOT/S2/B": {
+              "id": "A",
+              "name": "A",
+              "context": 38,
+              "definition_entity": 35,
+              "formation_entity": 36,
+              "product_entity": 37
+            }
+          },
+          "partition": [
+            [
+              "ROOT"
+            ],
+            [
+              "ROOT/A",
+              "ROOT/S1/B",
+              "ROOT/S2/B"
+            ],
+            [
+              "ROOT/S1",
+              "ROOT/S2"
+            ]
+          ],
+          "leaf_bom": [
+            {
+              "paths": [
+                "ROOT/A",
+                "ROOT/S1/B",
+                "ROOT/S2/B"
+              ],
+              "quantity": 3
+            }
+          ]
+        },
+        "destination": {
+          "leaf_products": {
+            "ROOT/A": {
+              "id": "A",
+              "name": "A",
+              "context": 38,
+              "definition_entity": 35,
+              "formation_entity": 36,
+              "product_entity": 37
+            },
+            "ROOT/S1/B": {
+              "id": "A",
+              "name": "A",
+              "context": 38,
+              "definition_entity": 35,
+              "formation_entity": 36,
+              "product_entity": 37
+            },
+            "ROOT/S2/B": {
+              "id": "A",
+              "name": "A",
+              "context": 38,
+              "definition_entity": 35,
+              "formation_entity": 36,
+              "product_entity": 37
+            }
+          },
+          "all_products": {
+            "ROOT": {
+              "id": "ROOT",
+              "name": "ROOT",
+              "context": 8,
+              "definition_entity": 5,
+              "formation_entity": 6,
+              "product_entity": 7
+            },
+            "ROOT/A": {
+              "id": "A",
+              "name": "A",
+              "context": 38,
+              "definition_entity": 35,
+              "formation_entity": 36,
+              "product_entity": 37
+            },
+            "ROOT/S1": {
+              "id": "S-local",
+              "name": "S-local",
+              "context": 387,
+              "definition_entity": 434,
+              "formation_entity": 435,
+              "product_entity": 436
+            },
+            "ROOT/S1/B": {
+              "id": "A",
+              "name": "A",
+              "context": 38,
+              "definition_entity": 35,
+              "formation_entity": 36,
+              "product_entity": 37
+            },
+            "ROOT/S2": {
+              "id": "S",
+              "name": "S",
+              "context": 387,
+              "definition_entity": 384,
+              "formation_entity": 385,
+              "product_entity": 386
+            },
+            "ROOT/S2/B": {
+              "id": "A",
+              "name": "A",
+              "context": 38,
+              "definition_entity": 35,
+              "formation_entity": 36,
+              "product_entity": 37
+            }
+          },
+          "partition": [
+            [
+              "ROOT"
+            ],
+            [
+              "ROOT/A",
+              "ROOT/S1/B",
+              "ROOT/S2/B"
+            ],
+            [
+              "ROOT/S1"
+            ],
+            [
+              "ROOT/S2"
+            ]
+          ],
+          "leaf_bom": [
+            {
+              "paths": [
+                "ROOT/A",
+                "ROOT/S1/B",
+                "ROOT/S2/B"
+              ],
+              "quantity": 3
+            }
+          ]
+        },
+        "id_before": {
+          "ROOT/A": "A",
+          "ROOT/S1/B": "A",
+          "ROOT/S2/B": "A"
+        },
+        "id_after": {
+          "ROOT/A": "A",
+          "ROOT/S1/B": "A",
+          "ROOT/S2/B": "A"
+        },
+        "display_name_changes": {},
+        "explicit_display_permission": {}
+      },
+      "context_gate": {
+        "status": "PASS",
+        "representations": [
+          {
+            "representation_entity": 10,
+            "author_paths": [
+              "ROOT"
+            ],
+            "status": "PASS",
+            "context_entity": 27,
+            "context_record": "( GEOMETRIC_REPRESENTATION_CONTEXT(3) GLOBAL_UNCERTAINTY_ASSIGNED_CONTEXT((#31)) GLOBAL_UNIT_ASSIGNED_CONTEXT( (#28,#29,#30)) REPRESENTATION_CONTEXT('Context #1', '3D Context with UNIT and UNCERTAINTY') )",
+            "dimension": 3,
+            "unit_entities": [
+              28,
+              29,
+              30
+            ],
+            "unit_kinds": [
+              "length-mm",
+              "plane-radian",
+              "solid-steradian"
+            ],
+            "length_unit_entity": 28
+          },
+          {
+            "representation_entity": 40,
+            "author_paths": [
+              "ROOT/A",
+              "ROOT/S1/B",
+              "ROOT/S2/B"
+            ],
+            "status": "PASS",
+            "context_entity": 371,
+            "context_record": "( GEOMETRIC_REPRESENTATION_CONTEXT(3) GLOBAL_UNCERTAINTY_ASSIGNED_CONTEXT((#375)) GLOBAL_UNIT_ASSIGNED_CONTEXT ((#372,#373,#374)) REPRESENTATION_CONTEXT('Context #1', '3D Context with UNIT and UNCERTAINTY') )",
+            "dimension": 3,
+            "unit_entities": [
+              372,
+              373,
+              374
+            ],
+            "unit_kinds": [
+              "length-mm",
+              "plane-radian",
+              "solid-steradian"
+            ],
+            "length_unit_entity": 372
+          },
+          {
+            "representation_entity": 389,
+            "author_paths": [
+              "ROOT/S2"
+            ],
+            "status": "PASS",
+            "context_entity": 394,
+            "context_record": "( GEOMETRIC_REPRESENTATION_CONTEXT(3) GLOBAL_UNCERTAINTY_ASSIGNED_CONTEXT((#398)) GLOBAL_UNIT_ASSIGNED_CONTEXT ((#395,#396,#397)) REPRESENTATION_CONTEXT('Context #1', '3D Context with UNIT and UNCERTAINTY') )",
+            "dimension": 3,
+            "unit_entities": [
+              395,
+              396,
+              397
+            ],
+            "unit_kinds": [
+              "length-mm",
+              "plane-radian",
+              "solid-steradian"
+            ],
+            "length_unit_entity": 395
+          },
+          {
+            "representation_entity": 437,
+            "author_paths": [
+              "ROOT/S1"
+            ],
+            "status": "PASS",
+            "context_entity": 27,
+            "context_record": "( GEOMETRIC_REPRESENTATION_CONTEXT(3) GLOBAL_UNCERTAINTY_ASSIGNED_CONTEXT((#31)) GLOBAL_UNIT_ASSIGNED_CONTEXT( (#28,#29,#30)) REPRESENTATION_CONTEXT('Context #1', '3D Context with UNIT and UNCERTAINTY') )",
+            "dimension": 3,
+            "unit_entities": [
+              28,
+              29,
+              30
+            ],
+            "unit_kinds": [
+              "length-mm",
+              "plane-radian",
+              "solid-steradian"
+            ],
+            "length_unit_entity": 28
+          }
+        ]
+      },
+      "native_load_diagnostics": {
+        "read_status": "IFSelect_ReturnStatus.IFSelect_RetDone",
+        "read_done": true,
+        "fails_only": "",
+        "all_diagnostics": "",
+        "confirmed_representation_context_type_error": false,
+        "unclassified_failure_diagnostics": false
+      },
+      "new_status": "PASS"
+    },
+    "invalid-length-unit-as-context": {
+      "sha256": "374aa906edc008439208d61d2c14260f7e54cfb9442ba55866432da3a930945f",
+      "old_global_mm": true,
+      "old": {
+        "status": "PASS",
+        "checks": {
+          "paths": true,
+          "quantity": true,
+          "placement": true,
+          "geometry": true,
+          "exact_authorized_definition_partition": true,
+          "all_unchanged_node_placements": true,
+          "source_pre_partition": true,
+          "leaf_bom_unchanged": true
+        },
+        "sha256": "374aa906edc008439208d61d2c14260f7e54cfb9442ba55866432da3a930945f",
+        "strict_preserve_all_sharing": {
+          "pass": false,
+          "checks": {
+            "paths": true,
+            "sharing": false,
+            "quantity": true,
+            "placement": true,
+            "geometry": true
+          },
+          "expected_centers": {
+            "ROOT/A": [
+              5.0,
+              2.0,
+              1.0
+            ],
+            "ROOT/S1/B": [
+              38.0,
+              28.0,
+              1.0
+            ],
+            "ROOT/S2/B": [
+              82.0,
+              35.0,
+              1.0
+            ]
+          },
+          "actual_geometry": {
+            "freecad": [
+              "1",
+              "0",
+              "0",
+              "",
+              "https://code.launchpad.net/~vcs-imports/freecad/trunk",
+              "2026/08/25 11:49:11"
+            ],
+            "occt": "7.8.1",
+            "total": 240.00000000000006,
+            "solids": [
+              {
+                "center": [
+                  4.999999999999999,
+                  2.0,
+                  1.0
+                ],
+                "bounds": [
+                  0.0,
+                  0.0,
+                  0.0,
+                  10.0,
+                  4.0,
+                  2.0
+                ],
+                "volume": 79.99999999999999,
+                "valid": true
+              },
+              {
+                "center": [
+                  38.0,
+                  28.0,
+                  1.0000000000000002
+                ],
+                "bounds": [
+                  36.0,
+                  23.0,
+                  0.0,
+                  40.0,
+                  33.0,
+                  2.0
+                ],
+                "volume": 79.99999999999999,
+                "valid": true
+              },
+              {
+                "center": [
+                  82.0,
+                  35.0,
+                  1.0000000000000002
+                ],
+                "bounds": [
+                  80.0,
+                  30.0,
+                  0.0,
+                  84.0,
+                  40.0,
+                  2.0
+                ],
+                "volume": 79.99999999999999,
+                "valid": true
+              }
+            ]
+          },
+          "actual_origins": {
+            "ROOT/A": [
+              0.0,
+              0.0,
+              0.0
+            ],
+            "ROOT/S1/B": [
+              40.0,
+              23.0,
+              0.0
+            ],
+            "ROOT/S2/B": [
+              80.0,
+              40.0,
+              0.0
+            ]
+          }
+        },
+        "before_partition": [
+          [
+            "ROOT"
+          ],
+          [
+            "ROOT/A",
+            "ROOT/S1/B",
+            "ROOT/S2/B"
+          ],
+          [
+            "ROOT/S1",
+            "ROOT/S2"
+          ]
+        ],
+        "after_partition": [
+          [
+            "ROOT"
+          ],
+          [
+            "ROOT/A",
+            "ROOT/S1/B",
+            "ROOT/S2/B"
+          ],
+          [
+            "ROOT/S1"
+          ],
+          [
+            "ROOT/S2"
+          ]
+        ],
+        "before_leaf_bom": [
+          {
+            "paths": [
+              "ROOT/A",
+              "ROOT/S1/B",
+              "ROOT/S2/B"
+            ],
+            "quantity": 3
+          }
+        ],
+        "after_leaf_bom": [
+          {
+            "paths": [
+              "ROOT/A",
+              "ROOT/S1/B",
+              "ROOT/S2/B"
+            ],
+            "quantity": 3
+          }
+        ]
+      },
+      "geometry": {
+        "pass": true,
+        "backend": "freecad",
+        "environment": {
+          "freecad": [
+            "1",
+            "0",
+            "0",
+            "",
+            "https://code.launchpad.net/~vcs-imports/freecad/trunk",
+            "2026/08/25 11:49:11"
+          ],
+          "occt": "7.8.1"
+        },
+        "solids": [
+          {
+            "center": [
+              4.999999999999999,
+              2.0,
+              1.0
+            ],
+            "bounds": [
+              0.0,
+              0.0,
+              0.0,
+              10.0,
+              4.0,
+              2.0
+            ],
+            "volume": 79.99999999999999,
+            "valid": true
+          },
+          {
+            "center": [
+              38.0,
+              28.0,
+              1.0000000000000002
+            ],
+            "bounds": [
+              36.0,
+              23.0,
+              0.0,
+              40.0,
+              33.0,
+              2.0
+            ],
+            "volume": 79.99999999999999,
+            "valid": true
+          },
+          {
+            "center": [
+              82.0,
+              35.0,
+              1.0000000000000002
+            ],
+            "bounds": [
+              80.0,
+              30.0,
+              0.0,
+              84.0,
+              40.0,
+              2.0
+            ],
+            "volume": 79.99999999999999,
+            "valid": true
+          }
+        ],
+        "total": 240.00000000000006
+      },
+      "prior_product_gate": {
+        "status": "PASS",
+        "checks": {
+          "paths": true,
+          "quantity": true,
+          "placement": true,
+          "exact_authorized_definition_partition": true,
+          "source_pre_partition": true,
+          "leaf_bom_unchanged": true,
+          "geometry": true,
+          "leaf_product_id_preserved": true,
+          "leaf_product_display_name_within_contract": true
+        },
+        "source": {
+          "leaf_products": {
+            "ROOT/A": {
+              "id": "A",
+              "name": "A",
+              "context": 38,
+              "definition_entity": 35,
+              "formation_entity": 36,
+              "product_entity": 37
+            },
+            "ROOT/S1/B": {
+              "id": "A",
+              "name": "A",
+              "context": 38,
+              "definition_entity": 35,
+              "formation_entity": 36,
+              "product_entity": 37
+            },
+            "ROOT/S2/B": {
+              "id": "A",
+              "name": "A",
+              "context": 38,
+              "definition_entity": 35,
+              "formation_entity": 36,
+              "product_entity": 37
+            }
+          },
+          "all_products": {
+            "ROOT": {
+              "id": "ROOT",
+              "name": "ROOT",
+              "context": 8,
+              "definition_entity": 5,
+              "formation_entity": 6,
+              "product_entity": 7
+            },
+            "ROOT/A": {
+              "id": "A",
+              "name": "A",
+              "context": 38,
+              "definition_entity": 35,
+              "formation_entity": 36,
+              "product_entity": 37
+            },
+            "ROOT/S1": {
+              "id": "S",
+              "name": "S",
+              "context": 387,
+              "definition_entity": 384,
+              "formation_entity": 385,
+              "product_entity": 386
+            },
+            "ROOT/S1/B": {
+              "id": "A",
+              "name": "A",
+              "context": 38,
+              "definition_entity": 35,
+              "formation_entity": 36,
+              "product_entity": 37
+            },
+            "ROOT/S2": {
+              "id": "S",
+              "name": "S",
+              "context": 387,
+              "definition_entity": 384,
+              "formation_entity": 385,
+              "product_entity": 386
+            },
+            "ROOT/S2/B": {
+              "id": "A",
+              "name": "A",
+              "context": 38,
+              "definition_entity": 35,
+              "formation_entity": 36,
+              "product_entity": 37
+            }
+          },
+          "partition": [
+            [
+              "ROOT"
+            ],
+            [
+              "ROOT/A",
+              "ROOT/S1/B",
+              "ROOT/S2/B"
+            ],
+            [
+              "ROOT/S1",
+              "ROOT/S2"
+            ]
+          ],
+          "leaf_bom": [
+            {
+              "paths": [
+                "ROOT/A",
+                "ROOT/S1/B",
+                "ROOT/S2/B"
+              ],
+              "quantity": 3
+            }
+          ]
+        },
+        "destination": {
+          "leaf_products": {
+            "ROOT/A": {
+              "id": "A",
+              "name": "A",
+              "context": 38,
+              "definition_entity": 35,
+              "formation_entity": 36,
+              "product_entity": 37
+            },
+            "ROOT/S1/B": {
+              "id": "A",
+              "name": "A",
+              "context": 38,
+              "definition_entity": 35,
+              "formation_entity": 36,
+              "product_entity": 37
+            },
+            "ROOT/S2/B": {
+              "id": "A",
+              "name": "A",
+              "context": 38,
+              "definition_entity": 35,
+              "formation_entity": 36,
+              "product_entity": 37
+            }
+          },
+          "all_products": {
+            "ROOT": {
+              "id": "ROOT",
+              "name": "ROOT",
+              "context": 8,
+              "definition_entity": 5,
+              "formation_entity": 6,
+              "product_entity": 7
+            },
+            "ROOT/A": {
+              "id": "A",
+              "name": "A",
+              "context": 38,
+              "definition_entity": 35,
+              "formation_entity": 36,
+              "product_entity": 37
+            },
+            "ROOT/S1": {
+              "id": "S-local",
+              "name": "S-local",
+              "context": 387,
+              "definition_entity": 434,
+              "formation_entity": 435,
+              "product_entity": 436
+            },
+            "ROOT/S1/B": {
+              "id": "A",
+              "name": "A",
+              "context": 38,
+              "definition_entity": 35,
+              "formation_entity": 36,
+              "product_entity": 37
+            },
+            "ROOT/S2": {
+              "id": "S",
+              "name": "S",
+              "context": 387,
+              "definition_entity": 384,
+              "formation_entity": 385,
+              "product_entity": 386
+            },
+            "ROOT/S2/B": {
+              "id": "A",
+              "name": "A",
+              "context": 38,
+              "definition_entity": 35,
+              "formation_entity": 36,
+              "product_entity": 37
+            }
+          },
+          "partition": [
+            [
+              "ROOT"
+            ],
+            [
+              "ROOT/A",
+              "ROOT/S1/B",
+              "ROOT/S2/B"
+            ],
+            [
+              "ROOT/S1"
+            ],
+            [
+              "ROOT/S2"
+            ]
+          ],
+          "leaf_bom": [
+            {
+              "paths": [
+                "ROOT/A",
+                "ROOT/S1/B",
+                "ROOT/S2/B"
+              ],
+              "quantity": 3
+            }
+          ]
+        },
+        "id_before": {
+          "ROOT/A": "A",
+          "ROOT/S1/B": "A",
+          "ROOT/S2/B": "A"
+        },
+        "id_after": {
+          "ROOT/A": "A",
+          "ROOT/S1/B": "A",
+          "ROOT/S2/B": "A"
+        },
+        "display_name_changes": {},
+        "explicit_display_permission": {}
+      },
+      "context_gate": {
+        "status": "FAIL",
+        "representations": [
+          {
+            "representation_entity": 10,
+            "author_paths": [
+              "ROOT"
+            ],
+            "status": "PASS",
+            "context_entity": 27,
+            "context_record": "( GEOMETRIC_REPRESENTATION_CONTEXT(3) GLOBAL_UNCERTAINTY_ASSIGNED_CONTEXT((#31)) GLOBAL_UNIT_ASSIGNED_CONTEXT( (#28,#29,#30)) REPRESENTATION_CONTEXT('Context #1', '3D Context with UNIT and UNCERTAINTY') )",
+            "dimension": 3,
+            "unit_entities": [
+              28,
+              29,
+              30
+            ],
+            "unit_kinds": [
+              "length-mm",
+              "plane-radian",
+              "solid-steradian"
+            ],
+            "length_unit_entity": 28
+          },
+          {
+            "representation_entity": 40,
+            "author_paths": [
+              "ROOT/A",
+              "ROOT/S1/B",
+              "ROOT/S2/B"
+            ],
+            "status": "PASS",
+            "context_entity": 371,
+            "context_record": "( GEOMETRIC_REPRESENTATION_CONTEXT(3) GLOBAL_UNCERTAINTY_ASSIGNED_CONTEXT((#375)) GLOBAL_UNIT_ASSIGNED_CONTEXT ((#372,#373,#374)) REPRESENTATION_CONTEXT('Context #1', '3D Context with UNIT and UNCERTAINTY') )",
+            "dimension": 3,
+            "unit_entities": [
+              372,
+              373,
+              374
+            ],
+            "unit_kinds": [
+              "length-mm",
+              "plane-radian",
+              "solid-steradian"
+            ],
+            "length_unit_entity": 372
+          },
+          {
+            "representation_entity": 389,
+            "author_paths": [
+              "ROOT/S2"
+            ],
+            "status": "PASS",
+            "context_entity": 394,
+            "context_record": "( GEOMETRIC_REPRESENTATION_CONTEXT(3) GLOBAL_UNCERTAINTY_ASSIGNED_CONTEXT((#398)) GLOBAL_UNIT_ASSIGNED_CONTEXT ((#395,#396,#397)) REPRESENTATION_CONTEXT('Context #1', '3D Context with UNIT and UNCERTAINTY') )",
+            "dimension": 3,
+            "unit_entities": [
+              395,
+              396,
+              397
+            ],
+            "unit_kinds": [
+              "length-mm",
+              "plane-radian",
+              "solid-steradian"
+            ],
+            "length_unit_entity": 395
+          },
+          {
+            "representation_entity": 437,
+            "author_paths": [
+              "ROOT/S1"
+            ],
+            "status": "FAIL",
+            "context_entity": 395,
+            "context_record": "( LENGTH_UNIT() NAMED_UNIT(*) SI_UNIT(.MILLI.,.METRE.) )",
+            "reason": "referenced entity lacks geometric representation context type"
+          }
+        ]
+      },
+      "native_load_diagnostics": {
+        "read_status": "IFSelect_ReturnStatus.IFSelect_RetDone",
+        "read_done": true,
+        "fails_only": " **  Model Complete Check List  **\nCheck:1 -- Entity (n0:id) 420:#437   Type:SHAPE_REPRESENTATION\nParameter n0.3 (context_of_items) : Entity has illegal type\n",
+        "all_diagnostics": " **  Model Complete Check List  **\nCheck:1 -- Entity (n0:id) 420:#437   Type:SHAPE_REPRESENTATION\nParameter n0.3 (context_of_items) : Entity has illegal type\n",
+        "confirmed_representation_context_type_error": true,
+        "unclassified_failure_diagnostics": false
+      },
+      "new_status": "FAIL"
+    }
+  },
+  "text_only_additional_controls": {
+    "two-mm-length-units": {
+      "status": "FAIL",
+      "representations": [
+        {
+          "representation_entity": 10,
+          "author_paths": [
+            "ROOT"
+          ],
+          "status": "PASS",
+          "context_entity": 27,
+          "context_record": "( GEOMETRIC_REPRESENTATION_CONTEXT(3) GLOBAL_UNCERTAINTY_ASSIGNED_CONTEXT((#31)) GLOBAL_UNIT_ASSIGNED_CONTEXT( (#28,#29,#30)) REPRESENTATION_CONTEXT('Context #1', '3D Context with UNIT and UNCERTAINTY') )",
+          "dimension": 3,
+          "unit_entities": [
+            28,
+            29,
+            30
+          ],
+          "unit_kinds": [
+            "length-mm",
+            "plane-radian",
+            "solid-steradian"
+          ],
+          "length_unit_entity": 28
+        },
+        {
+          "representation_entity": 40,
+          "author_paths": [
+            "ROOT/A",
+            "ROOT/S1/B",
+            "ROOT/S2/B"
+          ],
+          "status": "PASS",
+          "context_entity": 371,
+          "context_record": "( GEOMETRIC_REPRESENTATION_CONTEXT(3) GLOBAL_UNCERTAINTY_ASSIGNED_CONTEXT((#375)) GLOBAL_UNIT_ASSIGNED_CONTEXT ((#372,#373,#374)) REPRESENTATION_CONTEXT('Context #1', '3D Context with UNIT and UNCERTAINTY') )",
+          "dimension": 3,
+          "unit_entities": [
+            372,
+            373,
+            374
+          ],
+          "unit_kinds": [
+            "length-mm",
+            "plane-radian",
+            "solid-steradian"
+          ],
+          "length_unit_entity": 372
+        },
+        {
+          "representation_entity": 389,
+          "author_paths": [
+            "ROOT/S2"
+          ],
+          "status": "FAIL",
+          "context_entity": 394,
+          "context_record": "( GEOMETRIC_REPRESENTATION_CONTEXT(3) GLOBAL_UNCERTAINTY_ASSIGNED_CONTEXT((#398)) GLOBAL_UNIT_ASSIGNED_CONTEXT ((#395,#28,#396,#397)) REPRESENTATION_CONTEXT('Context #1', '3D Context with UNIT and UNCERTAINTY') )",
+          "dimension": 3,
+          "unit_entities": [
+            395,
+            28,
+            396,
+            397
+          ],
+          "unit_kinds": [
+            "length-mm",
+            "length-mm",
+            "plane-radian",
+            "solid-steradian"
+          ],
+          "reason": "expected one assigned millimetre length unit"
+        },
+        {
+          "representation_entity": 437,
+          "author_paths": [
+            "ROOT/S1"
+          ],
+          "status": "FAIL",
+          "context_entity": 394,
+          "context_record": "( GEOMETRIC_REPRESENTATION_CONTEXT(3) GLOBAL_UNCERTAINTY_ASSIGNED_CONTEXT((#398)) GLOBAL_UNIT_ASSIGNED_CONTEXT ((#395,#28,#396,#397)) REPRESENTATION_CONTEXT('Context #1', '3D Context with UNIT and UNCERTAINTY') )",
+          "dimension": 3,
+          "unit_entities": [
+            395,
+            28,
+            396,
+            397
+          ],
+          "unit_kinds": [
+            "length-mm",
+            "length-mm",
+            "plane-radian",
+            "solid-steradian"
+          ],
+          "reason": "expected one assigned millimetre length unit"
+        }
+      ]
+    },
+    "missing-length-unit": {
+      "status": "FAIL",
+      "representations": [
+        {
+          "representation_entity": 10,
+          "author_paths": [
+            "ROOT"
+          ],
+          "status": "PASS",
+          "context_entity": 27,
+          "context_record": "( GEOMETRIC_REPRESENTATION_CONTEXT(3) GLOBAL_UNCERTAINTY_ASSIGNED_CONTEXT((#31)) GLOBAL_UNIT_ASSIGNED_CONTEXT( (#28,#29,#30)) REPRESENTATION_CONTEXT('Context #1', '3D Context with UNIT and UNCERTAINTY') )",
+          "dimension": 3,
+          "unit_entities": [
+            28,
+            29,
+            30
+          ],
+          "unit_kinds": [
+            "length-mm",
+            "plane-radian",
+            "solid-steradian"
+          ],
+          "length_unit_entity": 28
+        },
+        {
+          "representation_entity": 40,
+          "author_paths": [
+            "ROOT/A",
+            "ROOT/S1/B",
+            "ROOT/S2/B"
+          ],
+          "status": "PASS",
+          "context_entity": 371,
+          "context_record": "( GEOMETRIC_REPRESENTATION_CONTEXT(3) GLOBAL_UNCERTAINTY_ASSIGNED_CONTEXT((#375)) GLOBAL_UNIT_ASSIGNED_CONTEXT ((#372,#373,#374)) REPRESENTATION_CONTEXT('Context #1', '3D Context with UNIT and UNCERTAINTY') )",
+          "dimension": 3,
+          "unit_entities": [
+            372,
+            373,
+            374
+          ],
+          "unit_kinds": [
+            "length-mm",
+            "plane-radian",
+            "solid-steradian"
+          ],
+          "length_unit_entity": 372
+        },
+        {
+          "representation_entity": 389,
+          "author_paths": [
+            "ROOT/S2"
+          ],
+          "status": "FAIL",
+          "context_entity": 394,
+          "context_record": "( GEOMETRIC_REPRESENTATION_CONTEXT(3) GLOBAL_UNCERTAINTY_ASSIGNED_CONTEXT((#398)) GLOBAL_UNIT_ASSIGNED_CONTEXT ((#396,#397)) REPRESENTATION_CONTEXT('Context #1', '3D Context with UNIT and UNCERTAINTY') )",
+          "dimension": 3,
+          "unit_entities": [
+            396,
+            397
+          ],
+          "unit_kinds": [
+            "plane-radian",
+            "solid-steradian"
+          ],
+          "reason": "expected one assigned millimetre length unit"
+        },
+        {
+          "representation_entity": 437,
+          "author_paths": [
+            "ROOT/S1"
+          ],
+          "status": "FAIL",
+          "context_entity": 394,
+          "context_record": "( GEOMETRIC_REPRESENTATION_CONTEXT(3) GLOBAL_UNCERTAINTY_ASSIGNED_CONTEXT((#398)) GLOBAL_UNIT_ASSIGNED_CONTEXT ((#396,#397)) REPRESENTATION_CONTEXT('Context #1', '3D Context with UNIT and UNCERTAINTY') )",
+          "dimension": 3,
+          "unit_entities": [
+            396,
+            397
+          ],
+          "unit_kinds": [
+            "plane-radian",
+            "solid-steradian"
+          ],
+          "reason": "expected one assigned millimetre length unit"
+        }
+      ]
+    }
+  },
+  "assertions": {
+    "original-old-and-new-pass": true,
+    "valid-context-reuse-pass": true,
+    "all_three_old_global_mm_predicate_pass": true,
+    "old_context_type_negative_false_accept": true,
+    "all_three_real_geometry_readbacks_pass": true,
+    "native_retdone_does_not_imply_clean_load": true,
+    "legal_controls_no_targeted_native_error": true,
+    "context_gate_rejects_wrong_entity_type": true,
+    "valid_context_gate_traces_assigned_mm": true,
+    "text_controls_require_unique_length_assignment": true,
+    "old_leaf_copy_negative_retained": true,
+    "old_product_identity_negative_retained": true,
+    "source_and_existing_positive_negative_unchanged": true
+  },
+  "limits": "only active shape representations of fixed ASCII AP214 fixture, 3D SI mm/radian/steradian; no general schema, conversion, unknown diagnostic severity or native safe edit claims"
+}
