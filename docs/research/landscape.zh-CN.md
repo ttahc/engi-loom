@@ -94,3 +94,7 @@ P0 = 先做可重复实验；P1 = 纳入研究地图并扩展评估；P2 = 保�
 ### 2026-12-24 第一次实际机械实验（已完成）
 
 [DXF 同契约实测报告与复现代码](../../experiments/dxf-matched-contract/README.md)：三次独立合成件运行，A 结构化 DXF 与 H FreeCAD 原生单圆导出后回填均通过；B FreeCAD 整图导入三次失败，不能判定可用。七类错误控制全部拒绝，顺序旧状态覆盖风险检出、拒绝及重放通过；同一目标已变更则拒绝。完整原生应用重新打开、QCAD CE、实际并发未验证，未证明通用性/性能/创新性。下一轮补真正原生固定路线与独立回读，再研究关联标注和多方法选择。
+
+### 2026-12-26 STEP 装配实例/BOM 同契约验证（已完成）
+
+[研究报告、代码与产物](../../experiments/step-assembly-matched-contract/README.md)：AP214 同一初始合成装配，直接文件编辑与 CadQuery 装配 API 均完成同一局部修改；FreeCAD 独立进程几何读回（共同 OCCT 家族）和独立有界实体检查，两次 9/9 预期断言。几何完全保留的扁平化、共享定义分裂、B/C 实例互换仍不合格；错误世界坐标移动也被拒绝。参照 [Conway #353](https://github.com/bldrs-ai/conway/pull/353) 与 [CAx-IF GVP 4.6 §7](https://www.mbx-if.org/home/wp-content/uploads/2024/05/rec_prac_gvp_v46.pdf#page=33)，实例身份和验证属性已有先例；不宣称本轮首创。下一步：将这些适用前提、语义承诺、实测验收结果形成最小能力接口与选择机制；不把限定试件结果扩展为任意 STEP/参数模型能力。
