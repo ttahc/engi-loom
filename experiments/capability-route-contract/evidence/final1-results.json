@@ -1,0 +1,1126 @@
+{
+  "python": "3.12.16",
+  "cadquery": "2.7.0",
+  "ocp": "7.8.1.1",
+  "ezdxf": "1.4.5",
+  "routes": {
+    "dxf-direct": {
+      "schema": "AC1015",
+      "operation": {
+        "kind": "set_circle_radius_mm",
+        "before": 3,
+        "after": 4
+      },
+      "requires": [
+        "exact fixture gate",
+        "unique author circle",
+        "source revision"
+      ],
+      "semantics": [
+        "author_circle",
+        "block_origin",
+        "format_version",
+        "geometry",
+        "layers",
+        "title_attributes",
+        "units",
+        "wcs_normal"
+      ]
+    },
+    "dxf-hybrid": {
+      "schema": "AC1015",
+      "operation": {
+        "kind": "set_circle_radius_mm",
+        "before": 3,
+        "after": 4
+      },
+      "requires": [
+        "exact fixture gate",
+        "unique author circle",
+        "native curve receipt",
+        "source revision"
+      ],
+      "semantics": [
+        "author_circle",
+        "block_origin",
+        "format_version",
+        "geometry",
+        "layers",
+        "native_circle_computation",
+        "title_attributes",
+        "units",
+        "wcs_normal"
+      ]
+    },
+    "step-direct": {
+      "schema": "AP214",
+      "operation": {
+        "kind": "set_B_local_x_mm",
+        "before": 10,
+        "after": 13
+      },
+      "requires": [
+        "bounded graph",
+        "authored leaf",
+        "exact affected root paths",
+        "source revision",
+        "exclusive point and placement"
+      ],
+      "semantics": [
+        "bom_quantity",
+        "definition_sharing",
+        "geometry",
+        "local_placement",
+        "root_path",
+        "source_immutable"
+      ]
+    }
+  },
+  "fixture": {
+    "raw_export_sha256": "9515423d8cec16197ad89d2ef440f4412ef6e173b5ac115f867ba71d3b85efb8",
+    "raw_export_subassembly_definitions": 2,
+    "shared_subassembly_definitions": 1,
+    "shared_definition": 384,
+    "fixture_construction": "merge only the synthetic duplicate subassembly definition; Graph rechecks all references and representation anchors",
+    "pre_state": {
+      "pass": true,
+      "checks": {
+        "paths": true,
+        "sharing": true,
+        "quantity": true,
+        "placement": true,
+        "geometry": true
+      },
+      "expected_centers": {
+        "ROOT/A": [
+          5.0,
+          2.0,
+          1.0
+        ],
+        "ROOT/S1/B": [
+          38.0,
+          25.0,
+          1.0
+        ],
+        "ROOT/S2/B": [
+          82.0,
+          35.0,
+          1.0
+        ]
+      },
+      "actual_geometry": {
+        "freecad": [
+          "1",
+          "0",
+          "0",
+          "",
+          "https://code.launchpad.net/~vcs-imports/freecad/trunk",
+          "2026/08/25 11:49:11"
+        ],
+        "occt": "7.8.1",
+        "total": 240.00000000000003,
+        "solids": [
+          {
+            "center": [
+              4.999999999999999,
+              2.0,
+              1.0
+            ],
+            "bounds": [
+              0.0,
+              0.0,
+              0.0,
+              10.0,
+              4.0,
+              2.0
+            ],
+            "volume": 79.99999999999999,
+            "valid": true
+          },
+          {
+            "center": [
+              38.0,
+              25.0,
+              1.0000000000000002
+            ],
+            "bounds": [
+              36.0,
+              20.0,
+              0.0,
+              40.0,
+              30.0,
+              2.0
+            ],
+            "volume": 79.99999999999999,
+            "valid": true
+          },
+          {
+            "center": [
+              82.0,
+              35.0,
+              1.0000000000000002
+            ],
+            "bounds": [
+              80.0,
+              30.0,
+              0.0,
+              84.0,
+              40.0,
+              2.0
+            ],
+            "volume": 79.99999999999999,
+            "valid": true
+          }
+        ]
+      },
+      "actual_origins": {
+        "ROOT/A": [
+          0.0,
+          0.0,
+          0.0
+        ],
+        "ROOT/S1/B": [
+          40.0,
+          20.0,
+          0.0
+        ],
+        "ROOT/S2/B": [
+          80.0,
+          40.0,
+          0.0
+        ]
+      }
+    }
+  },
+  "cases": {
+    "dxf-direct": {
+      "request": {
+        "schema": "AC1015",
+        "operation": {
+          "kind": "set_circle_radius_mm",
+          "before": 3,
+          "after": 4
+        },
+        "target": "HOLES/(10,10,0)",
+        "sha256": "e84b815a0f342f04adab8678b55d797334bffd4f1cb3dfaa921bbb83e65a5b23",
+        "allowed_paths": [
+          "HOLES/(10,10,0)"
+        ],
+        "required": [
+          "author_circle",
+          "block_origin",
+          "format_version",
+          "geometry",
+          "layers",
+          "title_attributes",
+          "units",
+          "wcs_normal"
+        ]
+      },
+      "status": "ACCEPTED_STAGED_ARTIFACT",
+      "route": "dxf-direct",
+      "reason": null,
+      "output": "direct.dxf",
+      "acceptance": {
+        "old_pass": true,
+        "old_mismatch": [],
+        "additive_pass": true,
+        "combined_pass": true,
+        "extra": {
+          "pass": true,
+          "checks": {
+            "version": true,
+            "circle_wcs_and_normal": true,
+            "title_base_and_world_line": true
+          },
+          "version": "AC1015",
+          "circles": [
+            {
+              "ocs": [
+                10.0,
+                10.0,
+                0.0
+              ],
+              "normal": [
+                0.0,
+                0.0,
+                1.0
+              ],
+              "wcs": [
+                10.0,
+                10.0,
+                0.0
+              ]
+            },
+            {
+              "ocs": [
+                50.0,
+                10.0,
+                0.0
+              ],
+              "normal": [
+                0.0,
+                0.0,
+                1.0
+              ],
+              "wcs": [
+                50.0,
+                10.0,
+                0.0
+              ]
+            },
+            {
+              "ocs": [
+                50.0,
+                30.0,
+                0.0
+              ],
+              "normal": [
+                0.0,
+                0.0,
+                1.0
+              ],
+              "wcs": [
+                50.0,
+                30.0,
+                0.0
+              ]
+            },
+            {
+              "ocs": [
+                10.0,
+                30.0,
+                0.0
+              ],
+              "normal": [
+                0.0,
+                0.0,
+                1.0
+              ],
+              "wcs": [
+                10.0,
+                30.0,
+                0.0
+              ]
+            }
+          ],
+          "title_base": [
+            0.0,
+            0.0,
+            0.0
+          ],
+          "title_world_line": [
+            [
+              0.0,
+              -10.0,
+              0.0
+            ],
+            [
+              15.0,
+              -10.0,
+              0.0
+            ]
+          ]
+        },
+        "sha256": "48df69369b587fa4049c83dfe01e5f10e374b59233b9de303558a1373ec64640"
+      },
+      "sha256": "48df69369b587fa4049c83dfe01e5f10e374b59233b9de303558a1373ec64640",
+      "source_unchanged": true
+    },
+    "dxf-hybrid": {
+      "request": {
+        "schema": "AC1015",
+        "operation": {
+          "kind": "set_circle_radius_mm",
+          "before": 3,
+          "after": 4
+        },
+        "target": "HOLES/(10,10,0)",
+        "sha256": "e84b815a0f342f04adab8678b55d797334bffd4f1cb3dfaa921bbb83e65a5b23",
+        "allowed_paths": [
+          "HOLES/(10,10,0)"
+        ],
+        "required": [
+          "author_circle",
+          "block_origin",
+          "format_version",
+          "geometry",
+          "layers",
+          "native_circle_computation",
+          "title_attributes",
+          "units",
+          "wcs_normal"
+        ]
+      },
+      "status": "ACCEPTED_STAGED_ARTIFACT",
+      "route": "dxf-hybrid",
+      "reason": null,
+      "output": "hybrid.dxf",
+      "native_receipt": {
+        "mode": "circle",
+        "status": "ok",
+        "version": [
+          "1",
+          "0",
+          "0",
+          "",
+          "https://code.launchpad.net/~vcs-imports/freecad/trunk",
+          "2026/08/25 11:49:11"
+        ],
+        "gui_up": false,
+        "native_curve": {
+          "radius": 4.0,
+          "center": [
+            10.0,
+            10.0,
+            0.0
+          ],
+          "length": 25.132741228718345
+        }
+      },
+      "native_returncode": 0,
+      "acceptance": {
+        "old_pass": true,
+        "old_mismatch": [],
+        "additive_pass": true,
+        "combined_pass": true,
+        "extra": {
+          "pass": true,
+          "checks": {
+            "version": true,
+            "circle_wcs_and_normal": true,
+            "title_base_and_world_line": true
+          },
+          "version": "AC1015",
+          "circles": [
+            {
+              "ocs": [
+                10.0,
+                10.0,
+                0.0
+              ],
+              "normal": [
+                0.0,
+                0.0,
+                1.0
+              ],
+              "wcs": [
+                10.0,
+                10.0,
+                0.0
+              ]
+            },
+            {
+              "ocs": [
+                50.0,
+                10.0,
+                0.0
+              ],
+              "normal": [
+                0.0,
+                0.0,
+                1.0
+              ],
+              "wcs": [
+                50.0,
+                10.0,
+                0.0
+              ]
+            },
+            {
+              "ocs": [
+                50.0,
+                30.0,
+                0.0
+              ],
+              "normal": [
+                0.0,
+                0.0,
+                1.0
+              ],
+              "wcs": [
+                50.0,
+                30.0,
+                0.0
+              ]
+            },
+            {
+              "ocs": [
+                10.0,
+                30.0,
+                0.0
+              ],
+              "normal": [
+                0.0,
+                0.0,
+                1.0
+              ],
+              "wcs": [
+                10.0,
+                30.0,
+                0.0
+              ]
+            }
+          ],
+          "title_base": [
+            0.0,
+            0.0,
+            0.0
+          ],
+          "title_world_line": [
+            [
+              0.0,
+              -10.0,
+              0.0
+            ],
+            [
+              15.0,
+              -10.0,
+              0.0
+            ]
+          ]
+        },
+        "sha256": "cc162c081a34982c926521f25048fa6e9a95c0f1d3cae0e9410932d340ea70b6"
+      },
+      "sha256": "cc162c081a34982c926521f25048fa6e9a95c0f1d3cae0e9410932d340ea70b6",
+      "source_unchanged": true
+    },
+    "dxf-unproven-history": {
+      "request": {
+        "schema": "AC1015",
+        "operation": {
+          "kind": "set_circle_radius_mm",
+          "before": 3,
+          "after": 4
+        },
+        "target": "HOLES/(10,10,0)",
+        "sha256": "e84b815a0f342f04adab8678b55d797334bffd4f1cb3dfaa921bbb83e65a5b23",
+        "allowed_paths": [
+          "HOLES/(10,10,0)"
+        ],
+        "required": [
+          "author_circle",
+          "block_origin",
+          "format_version",
+          "geometry",
+          "layers",
+          "parametric_history",
+          "title_attributes",
+          "units",
+          "wcs_normal"
+        ]
+      },
+      "status": "REJECTED",
+      "route": null,
+      "reason": "UNPROVEN_CAPABILITY",
+      "output": null
+    },
+    "dxf-unproven-operation": {
+      "request": {
+        "schema": "AC1015",
+        "operation": {
+          "kind": "set_circle_radius_mm",
+          "before": 3,
+          "after": 7
+        },
+        "target": "HOLES/(10,10,0)",
+        "sha256": "e84b815a0f342f04adab8678b55d797334bffd4f1cb3dfaa921bbb83e65a5b23",
+        "allowed_paths": [
+          "HOLES/(10,10,0)"
+        ],
+        "required": [
+          "author_circle",
+          "block_origin",
+          "format_version",
+          "geometry",
+          "layers",
+          "title_attributes",
+          "units",
+          "wcs_normal"
+        ]
+      },
+      "status": "REJECTED",
+      "route": null,
+      "reason": "UNPROVEN_CAPABILITY",
+      "output": null
+    },
+    "dxf-stale": {
+      "request": {
+        "schema": "AC1015",
+        "operation": {
+          "kind": "set_circle_radius_mm",
+          "before": 3,
+          "after": 4
+        },
+        "target": "HOLES/(10,10,0)",
+        "sha256": "0000000000000000000000000000000000000000000000000000000000000000",
+        "allowed_paths": [
+          "HOLES/(10,10,0)"
+        ],
+        "required": [
+          "author_circle",
+          "block_origin",
+          "format_version",
+          "geometry",
+          "layers",
+          "title_attributes",
+          "units",
+          "wcs_normal"
+        ]
+      },
+      "status": "REJECTED",
+      "route": null,
+      "reason": "STALE_SOURCE",
+      "output": null
+    },
+    "dxf-fixed-whole": {
+      "returncode": 2,
+      "receipt": {
+        "mode": "whole",
+        "status": "error",
+        "version": [
+          "1",
+          "0",
+          "0",
+          "",
+          "https://code.launchpad.net/~vcs-imports/freecad/trunk",
+          "2026/08/25 11:49:11"
+        ],
+        "gui_up": false,
+        "stage": "native_import",
+        "partial_objects": [
+          {
+            "name": "Layer",
+            "type": "App::FeaturePython"
+          },
+          {
+            "name": "LayerContainer",
+            "type": "App::DocumentObjectGroupPython"
+          }
+        ],
+        "error_type": "RuntimeError",
+        "error": "<function _import at 0x7f3de9a6cfe0> returned a result with an exception set"
+      },
+      "acceptance": null
+    },
+    "step-single": {
+      "request": {
+        "schema": "AP214",
+        "operation": {
+          "kind": "set_B_local_x_mm",
+          "before": 10,
+          "after": 13
+        },
+        "target": "ROOT/S/B",
+        "sha256": "d0c11608931e71fae980ecd1f940f3c82c3abd094827a1a197b0805cf577793f",
+        "allowed_paths": [
+          "ROOT/S/B"
+        ],
+        "required": [
+          "bom_quantity",
+          "definition_sharing",
+          "geometry",
+          "local_placement",
+          "root_path",
+          "source_immutable"
+        ]
+      },
+      "status": "ACCEPTED_STAGED_ARTIFACT",
+      "route": "step-direct",
+      "reason": null,
+      "output": "single-direct.step",
+      "affected_paths": [
+        "ROOT/S/B"
+      ],
+      "acceptance": {
+        "pass": true,
+        "checks": {
+          "paths": true,
+          "sharing": true,
+          "quantity": true,
+          "placement": true,
+          "geometry": true
+        },
+        "expected_centers": {
+          "ROOT/A": [
+            5.0,
+            2.0,
+            1.0
+          ],
+          "ROOT/S/B": [
+            38.0,
+            28.0,
+            1.0
+          ]
+        },
+        "actual_geometry": {
+          "freecad": [
+            "1",
+            "0",
+            "0",
+            "",
+            "https://code.launchpad.net/~vcs-imports/freecad/trunk",
+            "2026/08/25 11:49:11"
+          ],
+          "occt": "7.8.1",
+          "total": 160.0,
+          "solids": [
+            {
+              "center": [
+                4.999999999999999,
+                2.0,
+                1.0
+              ],
+              "bounds": [
+                0.0,
+                0.0,
+                0.0,
+                10.0,
+                4.0,
+                2.0
+              ],
+              "volume": 79.99999999999999,
+              "valid": true
+            },
+            {
+              "center": [
+                38.0,
+                28.0,
+                1.0000000000000002
+              ],
+              "bounds": [
+                36.0,
+                23.0,
+                0.0,
+                40.0,
+                33.0,
+                2.0
+              ],
+              "volume": 79.99999999999999,
+              "valid": true
+            }
+          ]
+        },
+        "actual_origins": {
+          "ROOT/A": [
+            0.0,
+            0.0,
+            0.0
+          ],
+          "ROOT/S/B": [
+            40.0,
+            23.0,
+            0.0
+          ]
+        }
+      },
+      "sha256": "8c3fd4e1988ff4a60dc3bbf4f5f0aa16703e695196fdf9be4b4ad821f8934883",
+      "source_unchanged": true
+    },
+    "step-shared-single": {
+      "request": {
+        "schema": "AP214",
+        "operation": {
+          "kind": "set_B_local_x_mm",
+          "before": 10,
+          "after": 13
+        },
+        "target": "ROOT/S1/B",
+        "sha256": "d7bb3b88a602a6fd655b3d2b5f0baec2da4c8442d6ba7e67572d163c8c5ce7f0",
+        "allowed_paths": [
+          "ROOT/S1/B"
+        ],
+        "required": [
+          "bom_quantity",
+          "definition_sharing",
+          "geometry",
+          "local_placement",
+          "root_path",
+          "source_immutable"
+        ]
+      },
+      "status": "REJECTED",
+      "route": null,
+      "reason": "EDIT_SCOPE_MISMATCH",
+      "output": null,
+      "affected_paths": [
+        "ROOT/S1/B",
+        "ROOT/S2/B"
+      ]
+    },
+    "step-shared-both": {
+      "request": {
+        "schema": "AP214",
+        "operation": {
+          "kind": "set_B_local_x_mm",
+          "before": 10,
+          "after": 13
+        },
+        "target": "ROOT/S1/B",
+        "sha256": "d7bb3b88a602a6fd655b3d2b5f0baec2da4c8442d6ba7e67572d163c8c5ce7f0",
+        "allowed_paths": [
+          "ROOT/S1/B",
+          "ROOT/S2/B"
+        ],
+        "required": [
+          "bom_quantity",
+          "definition_sharing",
+          "geometry",
+          "local_placement",
+          "root_path",
+          "source_immutable"
+        ]
+      },
+      "status": "ACCEPTED_STAGED_ARTIFACT",
+      "route": "step-direct",
+      "reason": null,
+      "output": "shared-both.step",
+      "affected_paths": [
+        "ROOT/S1/B",
+        "ROOT/S2/B"
+      ],
+      "acceptance": {
+        "pass": true,
+        "checks": {
+          "paths": true,
+          "sharing": true,
+          "quantity": true,
+          "placement": true,
+          "geometry": true
+        },
+        "expected_centers": {
+          "ROOT/A": [
+            5.0,
+            2.0,
+            1.0
+          ],
+          "ROOT/S1/B": [
+            38.0,
+            28.0,
+            1.0
+          ],
+          "ROOT/S2/B": [
+            82.0,
+            32.0,
+            1.0
+          ]
+        },
+        "actual_geometry": {
+          "freecad": [
+            "1",
+            "0",
+            "0",
+            "",
+            "https://code.launchpad.net/~vcs-imports/freecad/trunk",
+            "2026/08/25 11:49:11"
+          ],
+          "occt": "7.8.1",
+          "total": 240.00000000000003,
+          "solids": [
+            {
+              "center": [
+                4.999999999999999,
+                2.0,
+                1.0
+              ],
+              "bounds": [
+                0.0,
+                0.0,
+                0.0,
+                10.0,
+                4.0,
+                2.0
+              ],
+              "volume": 79.99999999999999,
+              "valid": true
+            },
+            {
+              "center": [
+                38.0,
+                28.0,
+                1.0000000000000002
+              ],
+              "bounds": [
+                36.0,
+                23.0,
+                0.0,
+                40.0,
+                33.0,
+                2.0
+              ],
+              "volume": 79.99999999999999,
+              "valid": true
+            },
+            {
+              "center": [
+                82.0,
+                32.0,
+                1.0000000000000002
+              ],
+              "bounds": [
+                80.0,
+                27.0,
+                0.0,
+                84.0,
+                37.0,
+                2.0
+              ],
+              "volume": 79.99999999999999,
+              "valid": true
+            }
+          ]
+        },
+        "actual_origins": {
+          "ROOT/A": [
+            0.0,
+            0.0,
+            0.0
+          ],
+          "ROOT/S1/B": [
+            40.0,
+            23.0,
+            0.0
+          ],
+          "ROOT/S2/B": [
+            80.0,
+            37.0,
+            0.0
+          ]
+        }
+      },
+      "sha256": "39fd66aad5c02566bfc7cff4f78698c6d460a6f23eb5cdcb001dcda1714a520e",
+      "source_unchanged": true
+    },
+    "step-unsafe-fixed": {
+      "point": 391,
+      "point_refs": 1,
+      "placement_refs": 2,
+      "acceptance": {
+        "pass": false,
+        "checks": {
+          "paths": true,
+          "sharing": true,
+          "quantity": true,
+          "placement": false,
+          "geometry": false
+        },
+        "expected_centers": {
+          "ROOT/A": [
+            5.0,
+            2.0,
+            1.0
+          ],
+          "ROOT/S1/B": [
+            38.0,
+            28.0,
+            1.0
+          ],
+          "ROOT/S2/B": [
+            82.0,
+            35.0,
+            1.0
+          ]
+        },
+        "actual_geometry": {
+          "freecad": [
+            "1",
+            "0",
+            "0",
+            "",
+            "https://code.launchpad.net/~vcs-imports/freecad/trunk",
+            "2026/08/25 11:49:11"
+          ],
+          "occt": "7.8.1",
+          "total": 240.00000000000003,
+          "solids": [
+            {
+              "center": [
+                4.999999999999999,
+                2.0,
+                1.0
+              ],
+              "bounds": [
+                0.0,
+                0.0,
+                0.0,
+                10.0,
+                4.0,
+                2.0
+              ],
+              "volume": 79.99999999999999,
+              "valid": true
+            },
+            {
+              "center": [
+                38.0,
+                28.0,
+                1.0000000000000002
+              ],
+              "bounds": [
+                36.0,
+                23.0,
+                0.0,
+                40.0,
+                33.0,
+                2.0
+              ],
+              "volume": 79.99999999999999,
+              "valid": true
+            },
+            {
+              "center": [
+                82.0,
+                32.0,
+                1.0000000000000002
+              ],
+              "bounds": [
+                80.0,
+                27.0,
+                0.0,
+                84.0,
+                37.0,
+                2.0
+              ],
+              "volume": 79.99999999999999,
+              "valid": true
+            }
+          ]
+        },
+        "actual_origins": {
+          "ROOT/A": [
+            0.0,
+            0.0,
+            0.0
+          ],
+          "ROOT/S1/B": [
+            40.0,
+            23.0,
+            0.0
+          ],
+          "ROOT/S2/B": [
+            80.0,
+            37.0,
+            0.0
+          ]
+        }
+      }
+    },
+    "step-unproven-history": {
+      "request": {
+        "schema": "AP214",
+        "operation": {
+          "kind": "set_B_local_x_mm",
+          "before": 10,
+          "after": 13
+        },
+        "target": "ROOT/S1/B",
+        "sha256": "d7bb3b88a602a6fd655b3d2b5f0baec2da4c8442d6ba7e67572d163c8c5ce7f0",
+        "allowed_paths": [
+          "ROOT/S1/B"
+        ],
+        "required": [
+          "bom_quantity",
+          "definition_sharing",
+          "geometry",
+          "local_placement",
+          "parametric_history",
+          "root_path",
+          "source_immutable"
+        ]
+      },
+      "status": "REJECTED",
+      "route": null,
+      "reason": "UNPROVEN_CAPABILITY",
+      "output": null
+    },
+    "step-unproven-operation": {
+      "request": {
+        "schema": "AP214",
+        "operation": {
+          "kind": "set_B_local_x_mm",
+          "before": 10,
+          "after": 14
+        },
+        "target": "ROOT/S1/B",
+        "sha256": "d7bb3b88a602a6fd655b3d2b5f0baec2da4c8442d6ba7e67572d163c8c5ce7f0",
+        "allowed_paths": [
+          "ROOT/S1/B"
+        ],
+        "required": [
+          "bom_quantity",
+          "definition_sharing",
+          "geometry",
+          "local_placement",
+          "root_path",
+          "source_immutable"
+        ]
+      },
+      "status": "REJECTED",
+      "route": null,
+      "reason": "UNPROVEN_CAPABILITY",
+      "output": null
+    },
+    "step-stale": {
+      "request": {
+        "schema": "AP214",
+        "operation": {
+          "kind": "set_B_local_x_mm",
+          "before": 10,
+          "after": 13
+        },
+        "target": "ROOT/S1/B",
+        "sha256": "0000000000000000000000000000000000000000000000000000000000000000",
+        "allowed_paths": [
+          "ROOT/S1/B"
+        ],
+        "required": [
+          "bom_quantity",
+          "definition_sharing",
+          "geometry",
+          "local_placement",
+          "root_path",
+          "source_immutable"
+        ]
+      },
+      "status": "REJECTED",
+      "route": null,
+      "reason": "STALE_SOURCE",
+      "output": null
+    }
+  },
+  "assertions": {
+    "dxf_both_verified": true,
+    "dxf_whole_not_accepted": true,
+    "dxf_unknown_refused": true,
+    "dxf_unknown_operation_refused": true,
+    "dxf_stale_refused": true,
+    "step_single_pass": true,
+    "step_shared_baseline_pass": true,
+    "independent_analytic_centers": true,
+    "step_guard_rejects_shared_single": true,
+    "step_shared_both_pass": true,
+    "old_guard_false_allows": true,
+    "step_unknown_refused": true,
+    "step_unknown_operation_refused": true,
+    "step_stale_refused": true,
+    "all_source_bytes_unchanged": true
+  },
+  "source_hashes": {
+    "base.dxf": "e84b815a0f342f04adab8678b55d797334bffd4f1cb3dfaa921bbb83e65a5b23",
+    "single.step": "d0c11608931e71fae980ecd1f940f3c82c3abd094827a1a197b0805cf577793f",
+    "shared.step": "d7bb3b88a602a6fd655b3d2b5f0baec2da4c8442d6ba7e67572d163c8c5ce7f0"
+  },
+  "artifact_hashes": {
+    "base.dxf": "e84b815a0f342f04adab8678b55d797334bffd4f1cb3dfaa921bbb83e65a5b23",
+    "circle-native.dxf": "2dab2bf278e70641147941b1688a80e726baff065d06d0894198e8904855b336",
+    "direct.dxf": "48df69369b587fa4049c83dfe01e5f10e374b59233b9de303558a1373ec64640",
+    "duplicate-subassembly.step": "9515423d8cec16197ad89d2ef440f4412ef6e173b5ac115f867ba71d3b85efb8",
+    "hybrid.dxf": "cc162c081a34982c926521f25048fa6e9a95c0f1d3cae0e9410932d340ea70b6",
+    "shared-both.step": "39fd66aad5c02566bfc7cff4f78698c6d460a6f23eb5cdcb001dcda1714a520e",
+    "shared.step": "d7bb3b88a602a6fd655b3d2b5f0baec2da4c8442d6ba7e67572d163c8c5ce7f0",
+    "single-direct.step": "8c3fd4e1988ff4a60dc3bbf4f5f0aa16703e695196fdf9be4b4ad821f8934883",
+    "single.step": "d0c11608931e71fae980ecd1f940f3c82c3abd094827a1a197b0805cf577793f",
+    "unsafe-single.step": "39fd66aad5c02566bfc7cff4f78698c6d460a6f23eb5cdcb001dcda1714a520e"
+  },
+  "limits": "synthetic fixtures only; not arbitrary file compatibility, no native CAD history, no production route runner, no concurrent publishing, no independent geometric kernels, no general STEP schema validator"
+}
