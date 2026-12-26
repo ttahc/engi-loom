@@ -28,6 +28,8 @@ Python 3.12，合成 DXF 快速验证，不需要原生 CAD、模型 API 或历�
 
 - [第四轮 最小能力契约与路线选择](experiments/capability-route-contract/README.md)：DXF/STEP 可执行路线选择，实测共享子装配会放大修改范围；新路径门拒绝越界，两次 15/15 断言。
 
+- [第五轮 STEP 共享单实例授权分离](experiments/step-authorized-separation/README.md)：原生 API 实际失败或丢失路径；显式授权仅分离目标子装配，叶 BOM 仍 qty3，两次 15/15 断言。
+
 The project uses synthetic or appropriately licensed public test artifacts. Closed-source vendor files and interfaces are considered only through authorized, documented access. No third-party code or data is incorporated merely because it is publicly viewable.
 
 ## License / 许可证
