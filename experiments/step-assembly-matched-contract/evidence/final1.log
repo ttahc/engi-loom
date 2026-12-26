@@ -1,0 +1,9 @@
+base PASS {'geometry': True, 'structure': True, 'sharing': True, 'bom_quantity': True, 'occurrence_placement': True}
+direct PASS {'geometry': True, 'structure': True, 'sharing': True, 'bom_quantity': True, 'occurrence_placement': True}
+api PASS {'geometry': True, 'structure': True, 'sharing': True, 'bom_quantity': True, 'occurrence_placement': True}
+flat FAIL {'geometry': True, 'structure': False, 'sharing': False, 'bom_quantity': True, 'occurrence_placement': None}
+split_definition FAIL {'geometry': True, 'structure': True, 'sharing': False, 'bom_quantity': True, 'occurrence_placement': True}
+wrong_world FAIL {'geometry': False, 'structure': True, 'sharing': True, 'bom_quantity': True, 'occurrence_placement': False}
+extended PASS {'geometry': True, 'structure': True, 'sharing': True, 'bom_quantity': True, 'occurrence_placement': True}
+swapped_identity FAIL {'geometry': True, 'structure': True, 'sharing': True, 'bom_quantity': True, 'occurrence_placement': False}
+assertions 9 / 9
