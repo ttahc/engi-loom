@@ -1,0 +1,38 @@
+name: Published capability evidence
+on:
+  push:
+    branches: [research/capability-repro-ci-v01]
+    paths:
+      - 'scripts/check_research.py'
+      - 'scripts/check_capability_evidence.py'
+      - 'requirements-research.txt'
+      - 'experiments/**'
+      - '.github/workflows/capability-evidence.yml'
+permissions:
+  contents: read
+jobs:
+  evidence-replay:
+    runs-on: ubuntu-24.04
+    timeout-minutes: 10
+    env:
+      PYTHONDONTWRITEBYTECODE: '1'
+      PIP_DISABLE_PIP_VERSION_CHECK: '1'
+    steps:
+      - uses: actions/checkout@de0fac2e4500dabe0009e67214ff5f5447ce83dd # v6.0.2
+        with:
+          persist-credentials: false
+      - uses: actions/setup-python@a309ff8b426b58ec0e2a45f0f869d46889d02405 # v6.2.0
+        with:
+          python-version: '3.12.16'
+          architecture: x64
+      - name: Structural and exact-byte evidence replay (no CAD)
+        run: python -B scripts/check_capability_evidence.py --mode structural
+      - name: Install pinned public research releases (binary wheels only)
+        run: |
+          python -m pip install --only-binary=:all: -r requirements-research.txt -r experiments/step-assembly-matched-contract/requirements-step.txt
+          python -m pip check
+          python -m pip freeze
+      - name: Existing DXF portable smoke
+        run: python -B scripts/check_research.py
+      - name: Real pinned CadQuery and OCP STEP geometry readback (not FreeCAD)
+        run: python -B scripts/check_capability_evidence.py --mode native
