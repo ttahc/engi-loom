@@ -1,0 +1,45 @@
+name: XDE product reference evidence
+on:
+  push:
+    branches: [research/xde-reference-probe-v01]
+    paths:
+      - 'experiments/xde-reference-identity/probe_xde.py'
+      - 'experiments/capability-route-contract/evidence/shared.step'
+      - 'experiments/step-authorized-separation/evidence/*.step'
+      - 'experiments/step-assembly-matched-contract/step_graph.py'
+      - '.github/workflows/xde-reference.yml'
+permissions:
+  contents: read
+jobs:
+  xde-reference-readback:
+    runs-on: ubuntu-24.04
+    timeout-minutes: 5
+    env:
+      PYTHONDONTWRITEBYTECODE: '1'
+      PIP_DISABLE_PIP_VERSION_CHECK: '1'
+    steps:
+      - uses: actions/checkout@de0fac2e4500dabe0009e67214ff5f5447ce83dd # v6.0.2
+        with:
+          persist-credentials: false
+      - uses: actions/setup-python@a309ff8b426b58ec0e2a45f0f869d46889d02405 # v6.2.0
+        with:
+          python-version: '3.12.16'
+          architecture: x64
+      - name: Install previously verified OCP release
+        run: |
+          python -m pip install --only-binary=:all: cadquery-ocp==7.8.1.1.post1
+          python -m pip check
+          python -m pip freeze
+      - name: Native XDE read-only reference and placement replay
+        run: |
+          status=0
+          python -B experiments/xde-reference-identity/probe_xde.py \
+            --shared experiments/capability-route-contract/evidence/shared.step \
+            --split experiments/step-authorized-separation/evidence/split.step \
+            --leaf-copy experiments/step-authorized-separation/evidence/leaf-copy.step \
+            --graph experiments/step-assembly-matched-contract/step_graph.py \
+            --out "$RUNNER_TEMP/xde-result.json" || status=$?
+          if test -f "$RUNNER_TEMP/xde-result.json"; then
+            cat "$RUNNER_TEMP/xde-result.json"
+          fi
+          exit "$status"
