@@ -74,6 +74,6 @@ python -B probe_units.py \
   --out new-run --geometry ocp
 ```
 
-有原 FreeCAD1.0.0 环境可改 `--geometry freecad` 重跑旧完整门。输入 SHA 与前轮验收器 Git blob 固定；生成副本，不写原件。GitHub CI 只该独立分支 push，标准 Ubuntu24.04、contents:read、5分钟上限、固定 Actions 版本，重生成实际两个字段控制并比对原字节，不安装 FreeCAD。创建工作流并不证明已成功，以实际 run/log 验证。
+有原 FreeCAD1.0.0 环境可改 `--geometry freecad` 重跑旧完整门。输入 SHA 与前轮验收器 Git blob 固定；生成副本，不写原件。GitHub CI 只该独立分支 push，标准 Ubuntu24.04、contents:read、5分钟上限、固定 Actions 版本，重生成实际两个字段控制并比对原字节，不安装 FreeCAD。**独立 GitHub CI 已实际成功**：[run #52022387826](https://github.com/ttahc/engi-loom/actions/runs/52022387826)（[job #160849510234](https://github.com/ttahc/engi-loom/actions/runs/52022387826/job/160849510234)，workflow commit `ffd83cdd853cf743a2bcd2d55649be702eac5001`）。标准 runner Ubuntu24.04、contents:read、pip check 无 broken requirements，全部实际步骤 completed/success。OCP 模式 13/13；合法与非法两个 STEP 副本均与已归档原字节 cmp 一致，完整新生 OCP JSON 与本地归档 cmp 一致（blob `eb77df7e8fe8506e0cc21777f93e46a2ae192b2b`）；日志再次给出非法 #437 的确切 context_of_items 非法类型诊断。CI 未重执行 FreeCAD 原完整门。
 
 限定固定 ASCII AP214 与合成 3D mm 试件；不是完整 EXPRESS/schema 解析器、通用上下文/单位换算器、无害诊断鉴定工具、其他格式或生产验证。同一 OCCT 家族，不宣称跨内核独立。无私有 CATIA 或 Work/Codex/收费 API。
