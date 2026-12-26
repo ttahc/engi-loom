@@ -1,0 +1,1078 @@
+{
+  "python": "3.12.16",
+  "cadquery": "2.7.0",
+  "ocp": "7.8.1.1",
+  "schema": "AP214 AUTOMOTIVE_DESIGN",
+  "cases": {
+    "base": {
+      "sha256": "9ea7d8ae708b9a53ec38d09307b8d7297388579b1c40359c38b54c4f8b0f576b",
+      "bytes": 18944,
+      "geometry": {
+        "freecad": [
+          "1",
+          "0",
+          "0",
+          "",
+          "https://code.launchpad.net/~vcs-imports/freecad/trunk",
+          "2026/08/25 11:49:11"
+        ],
+        "occt": "7.8.1",
+        "total": 160.00000000000006,
+        "solids": [
+          {
+            "center": [
+              4.999999999999999,
+              2.0,
+              1.0
+            ],
+            "bounds": [
+              0.0,
+              0.0,
+              0.0,
+              10.0,
+              4.0,
+              2.0
+            ],
+            "volume": 79.99999999999999,
+            "valid": true
+          },
+          {
+            "center": [
+              38.0,
+              25.0,
+              1.0000000000000002
+            ],
+            "bounds": [
+              36.0,
+              20.0,
+              0.0,
+              40.0,
+              30.0,
+              2.0
+            ],
+            "volume": 79.99999999999999,
+            "valid": true
+          }
+        ]
+      },
+      "checks": {
+        "geometry": true,
+        "structure": true,
+        "sharing": true,
+        "bom_quantity": true,
+        "occurrence_placement": true
+      },
+      "graph": {
+        "leaves": [
+          {
+            "path": "ROOT/A",
+            "definition_entity": 31,
+            "origin": [
+              0.0,
+              0.0,
+              0.0
+            ],
+            "rotation": [
+              [
+                1.0,
+                0.0,
+                0.0
+              ],
+              [
+                0.0,
+                1.0,
+                0.0
+              ],
+              [
+                0.0,
+                0.0,
+                1.0
+              ]
+            ],
+            "authored_leaf_name": true
+          },
+          {
+            "path": "ROOT/S/B",
+            "definition_entity": 31,
+            "origin": [
+              40.0,
+              20.0,
+              0.0
+            ],
+            "rotation": [
+              [
+                1.110223024625e-16,
+                -1.0,
+                0.0
+              ],
+              [
+                1.0,
+                1.110223024625e-16,
+                0.0
+              ],
+              [
+                0.0,
+                0.0,
+                1.0
+              ]
+            ],
+            "authored_leaf_name": true
+          }
+        ],
+        "unique_leaf_definitions": 1,
+        "leaf_quantity": 2
+      },
+      "status": "PASS"
+    },
+    "direct": {
+      "sha256": "ea8b122d8aecda64792d1b2643e3ecefd2338e80bf1956850695a5f663f65019",
+      "bytes": 18944,
+      "geometry": {
+        "freecad": [
+          "1",
+          "0",
+          "0",
+          "",
+          "https://code.launchpad.net/~vcs-imports/freecad/trunk",
+          "2026/08/25 11:49:11"
+        ],
+        "occt": "7.8.1",
+        "total": 160.0,
+        "solids": [
+          {
+            "center": [
+              4.999999999999999,
+              2.0,
+              1.0
+            ],
+            "bounds": [
+              0.0,
+              0.0,
+              0.0,
+              10.0,
+              4.0,
+              2.0
+            ],
+            "volume": 79.99999999999999,
+            "valid": true
+          },
+          {
+            "center": [
+              38.0,
+              28.0,
+              1.0000000000000002
+            ],
+            "bounds": [
+              36.0,
+              23.0,
+              0.0,
+              40.0,
+              33.0,
+              2.0
+            ],
+            "volume": 79.99999999999999,
+            "valid": true
+          }
+        ]
+      },
+      "checks": {
+        "geometry": true,
+        "structure": true,
+        "sharing": true,
+        "bom_quantity": true,
+        "occurrence_placement": true
+      },
+      "graph": {
+        "leaves": [
+          {
+            "path": "ROOT/A",
+            "definition_entity": 31,
+            "origin": [
+              0.0,
+              0.0,
+              0.0
+            ],
+            "rotation": [
+              [
+                1.0,
+                0.0,
+                0.0
+              ],
+              [
+                0.0,
+                1.0,
+                0.0
+              ],
+              [
+                0.0,
+                0.0,
+                1.0
+              ]
+            ],
+            "authored_leaf_name": true
+          },
+          {
+            "path": "ROOT/S/B",
+            "definition_entity": 31,
+            "origin": [
+              40.0,
+              23.0,
+              0.0
+            ],
+            "rotation": [
+              [
+                1.110223024625e-16,
+                -1.0,
+                0.0
+              ],
+              [
+                1.0,
+                1.110223024625e-16,
+                0.0
+              ],
+              [
+                0.0,
+                0.0,
+                1.0
+              ]
+            ],
+            "authored_leaf_name": true
+          }
+        ],
+        "unique_leaf_definitions": 1,
+        "leaf_quantity": 2
+      },
+      "status": "PASS"
+    },
+    "api": {
+      "sha256": "f82cdbaa2e0eaa864fea80d437c7473bd9380302f10e1265ad805daf1219d935",
+      "bytes": 18947,
+      "geometry": {
+        "freecad": [
+          "1",
+          "0",
+          "0",
+          "",
+          "https://code.launchpad.net/~vcs-imports/freecad/trunk",
+          "2026/08/25 11:49:11"
+        ],
+        "occt": "7.8.1",
+        "total": 160.0,
+        "solids": [
+          {
+            "center": [
+              4.999999999999999,
+              2.0,
+              1.0
+            ],
+            "bounds": [
+              0.0,
+              0.0,
+              0.0,
+              10.0,
+              4.0,
+              2.0
+            ],
+            "volume": 79.99999999999999,
+            "valid": true
+          },
+          {
+            "center": [
+              38.0,
+              28.0,
+              1.0000000000000002
+            ],
+            "bounds": [
+              36.0,
+              23.0,
+              0.0,
+              40.0,
+              33.0,
+              2.0
+            ],
+            "volume": 79.99999999999999,
+            "valid": true
+          }
+        ]
+      },
+      "checks": {
+        "geometry": true,
+        "structure": true,
+        "sharing": true,
+        "bom_quantity": true,
+        "occurrence_placement": true
+      },
+      "graph": {
+        "leaves": [
+          {
+            "path": "ROOT/A",
+            "definition_entity": 31,
+            "origin": [
+              0.0,
+              0.0,
+              0.0
+            ],
+            "rotation": [
+              [
+                1.0,
+                0.0,
+                0.0
+              ],
+              [
+                0.0,
+                1.0,
+                0.0
+              ],
+              [
+                0.0,
+                0.0,
+                1.0
+              ]
+            ],
+            "authored_leaf_name": true
+          },
+          {
+            "path": "ROOT/S/B",
+            "definition_entity": 31,
+            "origin": [
+              40.0,
+              23.0,
+              0.0
+            ],
+            "rotation": [
+              [
+                1.110223024625e-16,
+                -1.0,
+                0.0
+              ],
+              [
+                1.0,
+                1.110223024625e-16,
+                0.0
+              ],
+              [
+                0.0,
+                0.0,
+                1.0
+              ]
+            ],
+            "authored_leaf_name": true
+          }
+        ],
+        "unique_leaf_definitions": 1,
+        "leaf_quantity": 2
+      },
+      "status": "PASS"
+    },
+    "flat": {
+      "sha256": "c19775d9c2b837d9be6569957f25c68122b6235f979270368fb4bdbca462c95a",
+      "bytes": 32510,
+      "geometry": {
+        "freecad": [
+          "1",
+          "0",
+          "0",
+          "",
+          "https://code.launchpad.net/~vcs-imports/freecad/trunk",
+          "2026/08/25 11:49:11"
+        ],
+        "occt": "7.8.1",
+        "total": 160.0,
+        "solids": [
+          {
+            "center": [
+              4.999999999999999,
+              2.0,
+              1.0
+            ],
+            "bounds": [
+              0.0,
+              0.0,
+              0.0,
+              10.0,
+              4.0,
+              2.0
+            ],
+            "volume": 79.99999999999999,
+            "valid": true
+          },
+          {
+            "center": [
+              38.0,
+              28.0,
+              1.0000000000000002
+            ],
+            "bounds": [
+              36.0,
+              23.0,
+              0.0,
+              40.0,
+              33.0,
+              2.0
+            ],
+            "volume": 79.99999999999999,
+            "valid": true
+          }
+        ]
+      },
+      "checks": {
+        "geometry": true,
+        "structure": false,
+        "sharing": false,
+        "bom_quantity": true,
+        "occurrence_placement": null
+      },
+      "graph": {
+        "leaves": [
+          {
+            "path": "Open CASCADE STEP translator 7.8 3/Open CASCADE STEP translator 7.8 3.1",
+            "definition_entity": 31,
+            "origin": [
+              0.0,
+              0.0,
+              0.0
+            ],
+            "rotation": [
+              [
+                1.0,
+                0.0,
+                0.0
+              ],
+              [
+                0.0,
+                1.0,
+                0.0
+              ],
+              [
+                0.0,
+                0.0,
+                1.0
+              ]
+            ],
+            "authored_leaf_name": false
+          },
+          {
+            "path": "Open CASCADE STEP translator 7.8 3/Open CASCADE STEP translator 7.8 3.2",
+            "definition_entity": 380,
+            "origin": [
+              40.0,
+              10.0,
+              0.0
+            ],
+            "rotation": [
+              [
+                1.110223024625e-16,
+                -1.0,
+                0.0
+              ],
+              [
+                1.0,
+                1.110223024625e-16,
+                0.0
+              ],
+              [
+                0.0,
+                0.0,
+                1.0
+              ]
+            ],
+            "authored_leaf_name": false
+          }
+        ],
+        "unique_leaf_definitions": 2,
+        "leaf_quantity": 2
+      },
+      "status": "FAIL"
+    },
+    "split_definition": {
+      "sha256": "4ca351ecc13cbf853395fe921ec2be4c35334eb7aa4f90cf8df51a5f5aa72e80",
+      "bytes": 33821,
+      "geometry": {
+        "freecad": [
+          "1",
+          "0",
+          "0",
+          "",
+          "https://code.launchpad.net/~vcs-imports/freecad/trunk",
+          "2026/08/25 11:49:11"
+        ],
+        "occt": "7.8.1",
+        "total": 160.0,
+        "solids": [
+          {
+            "center": [
+              4.999999999999999,
+              2.0,
+              1.0
+            ],
+            "bounds": [
+              0.0,
+              0.0,
+              0.0,
+              10.0,
+              4.0,
+              2.0
+            ],
+            "volume": 79.99999999999999,
+            "valid": true
+          },
+          {
+            "center": [
+              38.0,
+              28.0,
+              1.0000000000000002
+            ],
+            "bounds": [
+              36.0,
+              23.0,
+              0.0,
+              40.0,
+              33.0,
+              2.0
+            ],
+            "volume": 79.99999999999999,
+            "valid": true
+          }
+        ]
+      },
+      "checks": {
+        "geometry": true,
+        "structure": true,
+        "sharing": false,
+        "bom_quantity": true,
+        "occurrence_placement": true
+      },
+      "graph": {
+        "leaves": [
+          {
+            "path": "ROOT/A",
+            "definition_entity": 31,
+            "origin": [
+              0.0,
+              0.0,
+              0.0
+            ],
+            "rotation": [
+              [
+                1.0,
+                0.0,
+                0.0
+              ],
+              [
+                0.0,
+                1.0,
+                0.0
+              ],
+              [
+                0.0,
+                0.0,
+                1.0
+              ]
+            ],
+            "authored_leaf_name": true
+          },
+          {
+            "path": "ROOT/S/B",
+            "definition_entity": 403,
+            "origin": [
+              40.0,
+              23.0,
+              0.0
+            ],
+            "rotation": [
+              [
+                1.110223024625e-16,
+                -1.0,
+                0.0
+              ],
+              [
+                1.0,
+                1.110223024625e-16,
+                0.0
+              ],
+              [
+                0.0,
+                0.0,
+                1.0
+              ]
+            ],
+            "authored_leaf_name": true
+          }
+        ],
+        "unique_leaf_definitions": 2,
+        "leaf_quantity": 2
+      },
+      "status": "FAIL"
+    },
+    "wrong_world": {
+      "sha256": "65c3eddecf724bc1fda1666b29645e28b0665d4e0cbfbfd217073e9f0ac65c0d",
+      "bytes": 18948,
+      "geometry": {
+        "freecad": [
+          "1",
+          "0",
+          "0",
+          "",
+          "https://code.launchpad.net/~vcs-imports/freecad/trunk",
+          "2026/08/25 11:49:11"
+        ],
+        "occt": "7.8.1",
+        "total": 160.00000000000006,
+        "solids": [
+          {
+            "center": [
+              4.999999999999999,
+              2.0,
+              1.0
+            ],
+            "bounds": [
+              0.0,
+              0.0,
+              0.0,
+              10.0,
+              4.0,
+              2.0
+            ],
+            "volume": 79.99999999999999,
+            "valid": true
+          },
+          {
+            "center": [
+              41.0,
+              25.0,
+              1.0000000000000002
+            ],
+            "bounds": [
+              39.0,
+              20.0,
+              0.0,
+              43.0,
+              30.0,
+              2.0
+            ],
+            "volume": 79.99999999999999,
+            "valid": true
+          }
+        ]
+      },
+      "checks": {
+        "geometry": false,
+        "structure": true,
+        "sharing": true,
+        "bom_quantity": true,
+        "occurrence_placement": false
+      },
+      "graph": {
+        "leaves": [
+          {
+            "path": "ROOT/A",
+            "definition_entity": 31,
+            "origin": [
+              0.0,
+              0.0,
+              0.0
+            ],
+            "rotation": [
+              [
+                1.0,
+                0.0,
+                0.0
+              ],
+              [
+                0.0,
+                1.0,
+                0.0
+              ],
+              [
+                0.0,
+                0.0,
+                1.0
+              ]
+            ],
+            "authored_leaf_name": true
+          },
+          {
+            "path": "ROOT/S/B",
+            "definition_entity": 31,
+            "origin": [
+              43.0,
+              20.0,
+              0.0
+            ],
+            "rotation": [
+              [
+                1.110223024625e-16,
+                -1.0,
+                0.0
+              ],
+              [
+                1.0,
+                1.110223024625e-16,
+                0.0
+              ],
+              [
+                0.0,
+                0.0,
+                1.0
+              ]
+            ],
+            "authored_leaf_name": true
+          }
+        ],
+        "unique_leaf_definitions": 1,
+        "leaf_quantity": 2
+      },
+      "status": "FAIL"
+    },
+    "extended": {
+      "sha256": "98b42fb7780f23ea14f8dd3180c171ca8e0e29b0a5f6fc31870e2df639ef30f2",
+      "bytes": 19503,
+      "geometry": {
+        "freecad": [
+          "1",
+          "0",
+          "0",
+          "",
+          "https://code.launchpad.net/~vcs-imports/freecad/trunk",
+          "2026/08/25 11:49:11"
+        ],
+        "occt": "7.8.1",
+        "total": 240.0,
+        "solids": [
+          {
+            "center": [
+              4.999999999999999,
+              2.0,
+              1.0
+            ],
+            "bounds": [
+              0.0,
+              0.0,
+              0.0,
+              10.0,
+              4.0,
+              2.0
+            ],
+            "volume": 79.99999999999999,
+            "valid": true
+          },
+          {
+            "center": [
+              38.0,
+              28.0,
+              1.0000000000000002
+            ],
+            "bounds": [
+              36.0,
+              23.0,
+              0.0,
+              40.0,
+              33.0,
+              2.0
+            ],
+            "volume": 79.99999999999999,
+            "valid": true
+          },
+          {
+            "center": [
+              38.0,
+              42.0,
+              1.0000000000000002
+            ],
+            "bounds": [
+              36.0,
+              37.0,
+              0.0,
+              40.0,
+              47.0,
+              2.0
+            ],
+            "volume": 79.99999999999999,
+            "valid": true
+          }
+        ]
+      },
+      "checks": {
+        "geometry": true,
+        "structure": true,
+        "sharing": true,
+        "bom_quantity": true,
+        "occurrence_placement": true
+      },
+      "graph": {
+        "leaves": [
+          {
+            "path": "ROOT/A",
+            "definition_entity": 31,
+            "origin": [
+              0.0,
+              0.0,
+              0.0
+            ],
+            "rotation": [
+              [
+                1.0,
+                0.0,
+                0.0
+              ],
+              [
+                0.0,
+                1.0,
+                0.0
+              ],
+              [
+                0.0,
+                0.0,
+                1.0
+              ]
+            ],
+            "authored_leaf_name": true
+          },
+          {
+            "path": "ROOT/S/B",
+            "definition_entity": 31,
+            "origin": [
+              40.0,
+              23.0,
+              0.0
+            ],
+            "rotation": [
+              [
+                1.110223024625e-16,
+                -1.0,
+                0.0
+              ],
+              [
+                1.0,
+                1.110223024625e-16,
+                0.0
+              ],
+              [
+                0.0,
+                0.0,
+                1.0
+              ]
+            ],
+            "authored_leaf_name": true
+          },
+          {
+            "path": "ROOT/S/C",
+            "definition_entity": 31,
+            "origin": [
+              40.0,
+              37.0,
+              0.0
+            ],
+            "rotation": [
+              [
+                1.110223024625e-16,
+                -1.0,
+                0.0
+              ],
+              [
+                1.0,
+                1.110223024625e-16,
+                0.0
+              ],
+              [
+                0.0,
+                0.0,
+                1.0
+              ]
+            ],
+            "authored_leaf_name": true
+          }
+        ],
+        "unique_leaf_definitions": 1,
+        "leaf_quantity": 3
+      },
+      "status": "PASS"
+    },
+    "swapped_identity": {
+      "sha256": "6982abe2690570b82dd70680692b64e16db499bdec2f5b42e53e30f2d8833586",
+      "bytes": 19503,
+      "geometry": {
+        "freecad": [
+          "1",
+          "0",
+          "0",
+          "",
+          "https://code.launchpad.net/~vcs-imports/freecad/trunk",
+          "2026/08/25 11:49:11"
+        ],
+        "occt": "7.8.1",
+        "total": 240.0,
+        "solids": [
+          {
+            "center": [
+              4.999999999999999,
+              2.0,
+              1.0
+            ],
+            "bounds": [
+              0.0,
+              0.0,
+              0.0,
+              10.0,
+              4.0,
+              2.0
+            ],
+            "volume": 79.99999999999999,
+            "valid": true
+          },
+          {
+            "center": [
+              38.0,
+              42.0,
+              1.0000000000000002
+            ],
+            "bounds": [
+              36.0,
+              37.0,
+              0.0,
+              40.0,
+              47.0,
+              2.0
+            ],
+            "volume": 79.99999999999999,
+            "valid": true
+          },
+          {
+            "center": [
+              38.0,
+              28.0,
+              1.0000000000000002
+            ],
+            "bounds": [
+              36.0,
+              23.0,
+              0.0,
+              40.0,
+              33.0,
+              2.0
+            ],
+            "volume": 79.99999999999999,
+            "valid": true
+          }
+        ]
+      },
+      "checks": {
+        "geometry": true,
+        "structure": true,
+        "sharing": true,
+        "bom_quantity": true,
+        "occurrence_placement": false
+      },
+      "graph": {
+        "leaves": [
+          {
+            "path": "ROOT/A",
+            "definition_entity": 31,
+            "origin": [
+              0.0,
+              0.0,
+              0.0
+            ],
+            "rotation": [
+              [
+                1.0,
+                0.0,
+                0.0
+              ],
+              [
+                0.0,
+                1.0,
+                0.0
+              ],
+              [
+                0.0,
+                0.0,
+                1.0
+              ]
+            ],
+            "authored_leaf_name": true
+          },
+          {
+            "path": "ROOT/S/B",
+            "definition_entity": 31,
+            "origin": [
+              40.0,
+              37.0,
+              0.0
+            ],
+            "rotation": [
+              [
+                1.110223024625e-16,
+                -1.0,
+                0.0
+              ],
+              [
+                1.0,
+                1.110223024625e-16,
+                0.0
+              ],
+              [
+                0.0,
+                0.0,
+                1.0
+              ]
+            ],
+            "authored_leaf_name": true
+          },
+          {
+            "path": "ROOT/S/C",
+            "definition_entity": 31,
+            "origin": [
+              40.0,
+              23.0,
+              0.0
+            ],
+            "rotation": [
+              [
+                1.110223024625e-16,
+                -1.0,
+                0.0
+              ],
+              [
+                1.0,
+                1.110223024625e-16,
+                0.0
+              ],
+              [
+                0.0,
+                0.0,
+                1.0
+              ]
+            ],
+            "authored_leaf_name": true
+          }
+        ],
+        "unique_leaf_definitions": 1,
+        "leaf_quantity": 3
+      },
+      "status": "FAIL"
+    }
+  },
+  "assertions": {
+    "base_pass": true,
+    "direct_pass": true,
+    "api_pass": true,
+    "extended_pass": true,
+    "flatten_geometry_not_structure": true,
+    "split_sharing_only": true,
+    "wrong_world_detected": true,
+    "swap_identity_only": true,
+    "source_untouched": true
+  },
+  "production_seconds": {
+    "base": 0.055291,
+    "direct": 0.009698,
+    "api": 0.038297,
+    "flat": 0.008268,
+    "split_definition": 0.011352,
+    "wrong_world": 0.010241,
+    "extended": 0.012979,
+    "swapped_identity": 0.116853
+  },
+  "limits": "synthetic fixture, no CAD history, no generic schema validation or performance benchmark"
+}
