@@ -1,0 +1,1500 @@
+{
+  "source_sha256": "d7bb3b88a602a6fd655b3d2b5f0baec2da4c8442d6ba7e67572d163c8c5ce7f0",
+  "python": "3.12.16",
+  "cadquery": "2.7.0",
+  "ocp": "7.8.1.1",
+  "policy": {
+    "definition_change": "split_only_ROOT/S1_subassembly_definition",
+    "target": "ROOT/S1/B",
+    "allowed_definition_partition": [
+      [
+        "ROOT"
+      ],
+      [
+        "ROOT/A",
+        "ROOT/S1/B",
+        "ROOT/S2/B"
+      ],
+      [
+        "ROOT/S1"
+      ],
+      [
+        "ROOT/S2"
+      ]
+    ],
+    "allowed_geometry_paths": [
+      "ROOT/S1/B"
+    ],
+    "operation": {
+      "kind": "set_B_local_x_mm",
+      "before": 10,
+      "after": 13
+    }
+  },
+  "cases": {
+    "cadquery-native": {
+      "version": "2.7.0",
+      "stage": "load",
+      "error_type": "ValueError",
+      "reason": "Unique name is required. S is already in the assembly"
+    },
+    "freecad-native-diagnostic": {
+      "version": [
+        "1",
+        "0",
+        "0",
+        "",
+        "https://code.launchpad.net/~vcs-imports/freecad/trunk",
+        "2026/08/25 11:49:11"
+      ],
+      "gui_up": false,
+      "stage": "exported",
+      "imported_objects": [
+        {
+          "name": "Part__Feature",
+          "label": "A",
+          "type": "Part::Feature",
+          "group": [],
+          "linked": null,
+          "placement_mm": [
+            0.0,
+            0.0,
+            0.0
+          ]
+        },
+        {
+          "name": "Part__Feature001",
+          "label": "A001",
+          "type": "Part::Feature",
+          "group": [],
+          "linked": null,
+          "placement_mm": [
+            10.0,
+            0.0,
+            0.0
+          ]
+        },
+        {
+          "name": "S",
+          "label": "S",
+          "type": "App::Part",
+          "group": [
+            "Part__Feature001"
+          ],
+          "linked": null,
+          "placement_mm": [
+            40.0,
+            10.0,
+            0.0
+          ]
+        },
+        {
+          "name": "Part__Feature002",
+          "label": "A002",
+          "type": "Part::Feature",
+          "group": [],
+          "linked": null,
+          "placement_mm": [
+            10.0,
+            0.0,
+            0.0
+          ]
+        },
+        {
+          "name": "S001",
+          "label": "S001",
+          "type": "App::Part",
+          "group": [
+            "Part__Feature002"
+          ],
+          "linked": null,
+          "placement_mm": [
+            80.0,
+            50.0,
+            0.0
+          ]
+        },
+        {
+          "name": "ROOT",
+          "label": "ROOT",
+          "type": "App::Part",
+          "group": [
+            "Part__Feature",
+            "S",
+            "S001"
+          ],
+          "linked": null,
+          "placement_mm": [
+            0.0,
+            0.0,
+            0.0
+          ]
+        }
+      ],
+      "edited_internal_object": {
+        "name": "Part__Feature001",
+        "label": "A001",
+        "type": "Part::Feature",
+        "group": [],
+        "linked": null,
+        "placement_mm": [
+          13.0,
+          0.0,
+          0.0
+        ]
+      },
+      "returncode": 0,
+      "acceptance_without_split_authorization": {
+        "status": "FAIL",
+        "checks": {
+          "paths": false,
+          "quantity": true,
+          "placement": false,
+          "geometry": false,
+          "exact_authorized_definition_partition": false,
+          "all_unchanged_node_placements": false,
+          "source_pre_partition": true,
+          "leaf_bom_unchanged": false
+        },
+        "sha256": "9c26fd410453bebdf20ba1243c1e50640aa5e5de41672b3614bf62b83bf8385c",
+        "strict_preserve_all_sharing": {
+          "pass": false,
+          "checks": {
+            "paths": false,
+            "sharing": false,
+            "quantity": true,
+            "placement": false,
+            "geometry": false
+          },
+          "expected_centers": {},
+          "actual_geometry": {
+            "freecad": [
+              "1",
+              "0",
+              "0",
+              "",
+              "https://code.launchpad.net/~vcs-imports/freecad/trunk",
+              "2026/08/25 11:49:11"
+            ],
+            "occt": "7.8.1",
+            "total": 240.00000000000003,
+            "solids": [
+              {
+                "center": [
+                  4.999999999999999,
+                  2.0,
+                  1.0
+                ],
+                "bounds": [
+                  0.0,
+                  0.0,
+                  0.0,
+                  10.0,
+                  4.0,
+                  2.0
+                ],
+                "volume": 79.99999999999999,
+                "valid": true
+              },
+              {
+                "center": [
+                  38.0,
+                  28.0,
+                  1.0000000000000002
+                ],
+                "bounds": [
+                  36.0,
+                  23.0,
+                  0.0,
+                  40.0,
+                  33.0,
+                  2.0
+                ],
+                "volume": 79.99999999999999,
+                "valid": true
+              },
+              {
+                "center": [
+                  82.0,
+                  35.0,
+                  1.0000000000000002
+                ],
+                "bounds": [
+                  80.0,
+                  30.0,
+                  0.0,
+                  84.0,
+                  40.0,
+                  2.0
+                ],
+                "volume": 79.99999999999999,
+                "valid": true
+              }
+            ]
+          },
+          "actual_origins": {
+            "ROOT/A": [
+              0.0,
+              0.0,
+              0.0
+            ],
+            "ROOT/S/A001": [
+              40.0,
+              23.0,
+              0.0
+            ],
+            "ROOT/S001/A002": [
+              80.0,
+              40.0,
+              0.0
+            ]
+          }
+        },
+        "before_partition": [
+          [
+            "ROOT"
+          ],
+          [
+            "ROOT/A",
+            "ROOT/S1/B",
+            "ROOT/S2/B"
+          ],
+          [
+            "ROOT/S1",
+            "ROOT/S2"
+          ]
+        ],
+        "after_partition": [
+          [
+            "ROOT"
+          ],
+          [
+            "ROOT/A",
+            "ROOT/S/A001",
+            "ROOT/S001/A002"
+          ],
+          [
+            "ROOT/S"
+          ],
+          [
+            "ROOT/S001"
+          ]
+        ],
+        "before_leaf_bom": [
+          {
+            "paths": [
+              "ROOT/A",
+              "ROOT/S1/B",
+              "ROOT/S2/B"
+            ],
+            "quantity": 3
+          }
+        ],
+        "after_leaf_bom": [
+          {
+            "paths": [
+              "ROOT/A",
+              "ROOT/S/A001",
+              "ROOT/S001/A002"
+            ],
+            "quantity": 3
+          }
+        ]
+      },
+      "acceptance_with_split_authorization": {
+        "status": "FAIL",
+        "checks": {
+          "paths": false,
+          "quantity": true,
+          "placement": false,
+          "geometry": false,
+          "exact_authorized_definition_partition": false,
+          "all_unchanged_node_placements": false,
+          "source_pre_partition": true,
+          "leaf_bom_unchanged": false
+        },
+        "sha256": "9c26fd410453bebdf20ba1243c1e50640aa5e5de41672b3614bf62b83bf8385c",
+        "strict_preserve_all_sharing": {
+          "pass": false,
+          "checks": {
+            "paths": false,
+            "sharing": false,
+            "quantity": true,
+            "placement": false,
+            "geometry": false
+          },
+          "expected_centers": {},
+          "actual_geometry": {
+            "freecad": [
+              "1",
+              "0",
+              "0",
+              "",
+              "https://code.launchpad.net/~vcs-imports/freecad/trunk",
+              "2026/08/25 11:49:11"
+            ],
+            "occt": "7.8.1",
+            "total": 240.00000000000003,
+            "solids": [
+              {
+                "center": [
+                  4.999999999999999,
+                  2.0,
+                  1.0
+                ],
+                "bounds": [
+                  0.0,
+                  0.0,
+                  0.0,
+                  10.0,
+                  4.0,
+                  2.0
+                ],
+                "volume": 79.99999999999999,
+                "valid": true
+              },
+              {
+                "center": [
+                  38.0,
+                  28.0,
+                  1.0000000000000002
+                ],
+                "bounds": [
+                  36.0,
+                  23.0,
+                  0.0,
+                  40.0,
+                  33.0,
+                  2.0
+                ],
+                "volume": 79.99999999999999,
+                "valid": true
+              },
+              {
+                "center": [
+                  82.0,
+                  35.0,
+                  1.0000000000000002
+                ],
+                "bounds": [
+                  80.0,
+                  30.0,
+                  0.0,
+                  84.0,
+                  40.0,
+                  2.0
+                ],
+                "volume": 79.99999999999999,
+                "valid": true
+              }
+            ]
+          },
+          "actual_origins": {
+            "ROOT/A": [
+              0.0,
+              0.0,
+              0.0
+            ],
+            "ROOT/S/A001": [
+              40.0,
+              23.0,
+              0.0
+            ],
+            "ROOT/S001/A002": [
+              80.0,
+              40.0,
+              0.0
+            ]
+          }
+        },
+        "before_partition": [
+          [
+            "ROOT"
+          ],
+          [
+            "ROOT/A",
+            "ROOT/S1/B",
+            "ROOT/S2/B"
+          ],
+          [
+            "ROOT/S1",
+            "ROOT/S2"
+          ]
+        ],
+        "after_partition": [
+          [
+            "ROOT"
+          ],
+          [
+            "ROOT/A",
+            "ROOT/S/A001",
+            "ROOT/S001/A002"
+          ],
+          [
+            "ROOT/S"
+          ],
+          [
+            "ROOT/S001"
+          ]
+        ],
+        "before_leaf_bom": [
+          {
+            "paths": [
+              "ROOT/A",
+              "ROOT/S1/B",
+              "ROOT/S2/B"
+            ],
+            "quantity": 3
+          }
+        ],
+        "after_leaf_bom": [
+          {
+            "paths": [
+              "ROOT/A",
+              "ROOT/S/A001",
+              "ROOT/S001/A002"
+            ],
+            "quantity": 3
+          }
+        ]
+      },
+      "geometry_only": {
+        "freecad": [
+          "1",
+          "0",
+          "0",
+          "",
+          "https://code.launchpad.net/~vcs-imports/freecad/trunk",
+          "2026/08/25 11:49:11"
+        ],
+        "occt": "7.8.1",
+        "total": 240.00000000000003,
+        "solids": [
+          {
+            "center": [
+              4.999999999999999,
+              2.0,
+              1.0
+            ],
+            "bounds": [
+              0.0,
+              0.0,
+              0.0,
+              10.0,
+              4.0,
+              2.0
+            ],
+            "volume": 79.99999999999999,
+            "valid": true
+          },
+          {
+            "center": [
+              38.0,
+              28.0,
+              1.0000000000000002
+            ],
+            "bounds": [
+              36.0,
+              23.0,
+              0.0,
+              40.0,
+              33.0,
+              2.0
+            ],
+            "volume": 79.99999999999999,
+            "valid": true
+          },
+          {
+            "center": [
+              82.0,
+              35.0,
+              1.0000000000000002
+            ],
+            "bounds": [
+              80.0,
+              30.0,
+              0.0,
+              84.0,
+              40.0,
+              2.0
+            ],
+            "volume": 79.99999999999999,
+            "valid": true
+          }
+        ]
+      },
+      "unordered_geometry_matches_analytic": true
+    },
+    "prior-unapproved-route": {
+      "request": {
+        "schema": "AP214",
+        "operation": {
+          "kind": "set_B_local_x_mm",
+          "before": 10,
+          "after": 13
+        },
+        "target": "ROOT/S1/B",
+        "sha256": "d7bb3b88a602a6fd655b3d2b5f0baec2da4c8442d6ba7e67572d163c8c5ce7f0",
+        "allowed_paths": [
+          "ROOT/S1/B"
+        ],
+        "required": [
+          "bom_quantity",
+          "definition_sharing",
+          "geometry",
+          "local_placement",
+          "root_path",
+          "source_immutable"
+        ]
+      },
+      "status": "REJECTED",
+      "route": null,
+      "reason": "EDIT_SCOPE_MISMATCH",
+      "output": null,
+      "affected_paths": [
+        "ROOT/S1/B",
+        "ROOT/S2/B"
+      ]
+    },
+    "no-explicit-permission": {
+      "status": "REJECTED",
+      "reason": "EXPLICIT_DEFINITION_CHANGE_AUTHORIZATION_REQUIRED",
+      "output": null
+    },
+    "wrong-permission": {
+      "status": "REJECTED",
+      "reason": "EXPLICIT_DEFINITION_CHANGE_AUTHORIZATION_REQUIRED",
+      "output": null
+    },
+    "stale-request": {
+      "status": "REJECTED",
+      "reason": "STALE_SOURCE",
+      "output": null
+    },
+    "authorized-split": {
+      "status": "ACCEPTED_STAGED_ARTIFACT",
+      "reason": null,
+      "output": "split.step",
+      "construction": {
+        "changed_original_record_ids": [
+          400,
+          403
+        ],
+        "added_record_ids": [
+          432,
+          433,
+          434,
+          435,
+          436,
+          437,
+          438,
+          439,
+          440,
+          441,
+          442,
+          443,
+          444,
+          445
+        ],
+        "cloned_leaf_definition": false,
+        "target_subassembly_old": 384,
+        "target_subassembly_new": 434
+      },
+      "acceptance": {
+        "status": "PASS",
+        "checks": {
+          "paths": true,
+          "quantity": true,
+          "placement": true,
+          "geometry": true,
+          "exact_authorized_definition_partition": true,
+          "all_unchanged_node_placements": true,
+          "source_pre_partition": true,
+          "leaf_bom_unchanged": true
+        },
+        "sha256": "c834f32a96efd1ee445eebe0fa2e7a0ffa67347d8337359dd0b82d7a02015c24",
+        "strict_preserve_all_sharing": {
+          "pass": false,
+          "checks": {
+            "paths": true,
+            "sharing": false,
+            "quantity": true,
+            "placement": true,
+            "geometry": true
+          },
+          "expected_centers": {
+            "ROOT/A": [
+              5.0,
+              2.0,
+              1.0
+            ],
+            "ROOT/S1/B": [
+              38.0,
+              28.0,
+              1.0
+            ],
+            "ROOT/S2/B": [
+              82.0,
+              35.0,
+              1.0
+            ]
+          },
+          "actual_geometry": {
+            "freecad": [
+              "1",
+              "0",
+              "0",
+              "",
+              "https://code.launchpad.net/~vcs-imports/freecad/trunk",
+              "2026/08/25 11:49:11"
+            ],
+            "occt": "7.8.1",
+            "total": 240.00000000000006,
+            "solids": [
+              {
+                "center": [
+                  4.999999999999999,
+                  2.0,
+                  1.0
+                ],
+                "bounds": [
+                  0.0,
+                  0.0,
+                  0.0,
+                  10.0,
+                  4.0,
+                  2.0
+                ],
+                "volume": 79.99999999999999,
+                "valid": true
+              },
+              {
+                "center": [
+                  38.0,
+                  28.0,
+                  1.0000000000000002
+                ],
+                "bounds": [
+                  36.0,
+                  23.0,
+                  0.0,
+                  40.0,
+                  33.0,
+                  2.0
+                ],
+                "volume": 79.99999999999999,
+                "valid": true
+              },
+              {
+                "center": [
+                  82.0,
+                  35.0,
+                  1.0000000000000002
+                ],
+                "bounds": [
+                  80.0,
+                  30.0,
+                  0.0,
+                  84.0,
+                  40.0,
+                  2.0
+                ],
+                "volume": 79.99999999999999,
+                "valid": true
+              }
+            ]
+          },
+          "actual_origins": {
+            "ROOT/A": [
+              0.0,
+              0.0,
+              0.0
+            ],
+            "ROOT/S1/B": [
+              40.0,
+              23.0,
+              0.0
+            ],
+            "ROOT/S2/B": [
+              80.0,
+              40.0,
+              0.0
+            ]
+          }
+        },
+        "before_partition": [
+          [
+            "ROOT"
+          ],
+          [
+            "ROOT/A",
+            "ROOT/S1/B",
+            "ROOT/S2/B"
+          ],
+          [
+            "ROOT/S1",
+            "ROOT/S2"
+          ]
+        ],
+        "after_partition": [
+          [
+            "ROOT"
+          ],
+          [
+            "ROOT/A",
+            "ROOT/S1/B",
+            "ROOT/S2/B"
+          ],
+          [
+            "ROOT/S1"
+          ],
+          [
+            "ROOT/S2"
+          ]
+        ],
+        "before_leaf_bom": [
+          {
+            "paths": [
+              "ROOT/A",
+              "ROOT/S1/B",
+              "ROOT/S2/B"
+            ],
+            "quantity": 3
+          }
+        ],
+        "after_leaf_bom": [
+          {
+            "paths": [
+              "ROOT/A",
+              "ROOT/S1/B",
+              "ROOT/S2/B"
+            ],
+            "quantity": 3
+          }
+        ]
+      }
+    },
+    "silent-split": {
+      "status": "FAIL",
+      "checks": {
+        "paths": true,
+        "quantity": true,
+        "placement": true,
+        "geometry": true,
+        "exact_authorized_definition_partition": false,
+        "all_unchanged_node_placements": true,
+        "source_pre_partition": true,
+        "leaf_bom_unchanged": true
+      },
+      "sha256": "c834f32a96efd1ee445eebe0fa2e7a0ffa67347d8337359dd0b82d7a02015c24",
+      "strict_preserve_all_sharing": {
+        "pass": false,
+        "checks": {
+          "paths": true,
+          "sharing": false,
+          "quantity": true,
+          "placement": true,
+          "geometry": true
+        },
+        "expected_centers": {
+          "ROOT/A": [
+            5.0,
+            2.0,
+            1.0
+          ],
+          "ROOT/S1/B": [
+            38.0,
+            28.0,
+            1.0
+          ],
+          "ROOT/S2/B": [
+            82.0,
+            35.0,
+            1.0
+          ]
+        },
+        "actual_geometry": {
+          "freecad": [
+            "1",
+            "0",
+            "0",
+            "",
+            "https://code.launchpad.net/~vcs-imports/freecad/trunk",
+            "2026/08/25 11:49:11"
+          ],
+          "occt": "7.8.1",
+          "total": 240.00000000000006,
+          "solids": [
+            {
+              "center": [
+                4.999999999999999,
+                2.0,
+                1.0
+              ],
+              "bounds": [
+                0.0,
+                0.0,
+                0.0,
+                10.0,
+                4.0,
+                2.0
+              ],
+              "volume": 79.99999999999999,
+              "valid": true
+            },
+            {
+              "center": [
+                38.0,
+                28.0,
+                1.0000000000000002
+              ],
+              "bounds": [
+                36.0,
+                23.0,
+                0.0,
+                40.0,
+                33.0,
+                2.0
+              ],
+              "volume": 79.99999999999999,
+              "valid": true
+            },
+            {
+              "center": [
+                82.0,
+                35.0,
+                1.0000000000000002
+              ],
+              "bounds": [
+                80.0,
+                30.0,
+                0.0,
+                84.0,
+                40.0,
+                2.0
+              ],
+              "volume": 79.99999999999999,
+              "valid": true
+            }
+          ]
+        },
+        "actual_origins": {
+          "ROOT/A": [
+            0.0,
+            0.0,
+            0.0
+          ],
+          "ROOT/S1/B": [
+            40.0,
+            23.0,
+            0.0
+          ],
+          "ROOT/S2/B": [
+            80.0,
+            40.0,
+            0.0
+          ]
+        }
+      },
+      "before_partition": [
+        [
+          "ROOT"
+        ],
+        [
+          "ROOT/A",
+          "ROOT/S1/B",
+          "ROOT/S2/B"
+        ],
+        [
+          "ROOT/S1",
+          "ROOT/S2"
+        ]
+      ],
+      "after_partition": [
+        [
+          "ROOT"
+        ],
+        [
+          "ROOT/A",
+          "ROOT/S1/B",
+          "ROOT/S2/B"
+        ],
+        [
+          "ROOT/S1"
+        ],
+        [
+          "ROOT/S2"
+        ]
+      ],
+      "before_leaf_bom": [
+        {
+          "paths": [
+            "ROOT/A",
+            "ROOT/S1/B",
+            "ROOT/S2/B"
+          ],
+          "quantity": 3
+        }
+      ],
+      "after_leaf_bom": [
+        {
+          "paths": [
+            "ROOT/A",
+            "ROOT/S1/B",
+            "ROOT/S2/B"
+          ],
+          "quantity": 3
+        }
+      ]
+    },
+    "unsafe-shared": {
+      "status": "FAIL",
+      "checks": {
+        "paths": true,
+        "quantity": true,
+        "placement": false,
+        "geometry": false,
+        "exact_authorized_definition_partition": false,
+        "all_unchanged_node_placements": false,
+        "source_pre_partition": true,
+        "leaf_bom_unchanged": true
+      },
+      "sha256": "39fd66aad5c02566bfc7cff4f78698c6d460a6f23eb5cdcb001dcda1714a520e",
+      "strict_preserve_all_sharing": {
+        "pass": false,
+        "checks": {
+          "paths": true,
+          "sharing": true,
+          "quantity": true,
+          "placement": false,
+          "geometry": false
+        },
+        "expected_centers": {
+          "ROOT/A": [
+            5.0,
+            2.0,
+            1.0
+          ],
+          "ROOT/S1/B": [
+            38.0,
+            28.0,
+            1.0
+          ],
+          "ROOT/S2/B": [
+            82.0,
+            35.0,
+            1.0
+          ]
+        },
+        "actual_geometry": {
+          "freecad": [
+            "1",
+            "0",
+            "0",
+            "",
+            "https://code.launchpad.net/~vcs-imports/freecad/trunk",
+            "2026/08/25 11:49:11"
+          ],
+          "occt": "7.8.1",
+          "total": 240.00000000000003,
+          "solids": [
+            {
+              "center": [
+                4.999999999999999,
+                2.0,
+                1.0
+              ],
+              "bounds": [
+                0.0,
+                0.0,
+                0.0,
+                10.0,
+                4.0,
+                2.0
+              ],
+              "volume": 79.99999999999999,
+              "valid": true
+            },
+            {
+              "center": [
+                38.0,
+                28.0,
+                1.0000000000000002
+              ],
+              "bounds": [
+                36.0,
+                23.0,
+                0.0,
+                40.0,
+                33.0,
+                2.0
+              ],
+              "volume": 79.99999999999999,
+              "valid": true
+            },
+            {
+              "center": [
+                82.0,
+                32.0,
+                1.0000000000000002
+              ],
+              "bounds": [
+                80.0,
+                27.0,
+                0.0,
+                84.0,
+                37.0,
+                2.0
+              ],
+              "volume": 79.99999999999999,
+              "valid": true
+            }
+          ]
+        },
+        "actual_origins": {
+          "ROOT/A": [
+            0.0,
+            0.0,
+            0.0
+          ],
+          "ROOT/S1/B": [
+            40.0,
+            23.0,
+            0.0
+          ],
+          "ROOT/S2/B": [
+            80.0,
+            37.0,
+            0.0
+          ]
+        }
+      },
+      "before_partition": [
+        [
+          "ROOT"
+        ],
+        [
+          "ROOT/A",
+          "ROOT/S1/B",
+          "ROOT/S2/B"
+        ],
+        [
+          "ROOT/S1",
+          "ROOT/S2"
+        ]
+      ],
+      "after_partition": [
+        [
+          "ROOT"
+        ],
+        [
+          "ROOT/A",
+          "ROOT/S1/B",
+          "ROOT/S2/B"
+        ],
+        [
+          "ROOT/S1",
+          "ROOT/S2"
+        ]
+      ],
+      "before_leaf_bom": [
+        {
+          "paths": [
+            "ROOT/A",
+            "ROOT/S1/B",
+            "ROOT/S2/B"
+          ],
+          "quantity": 3
+        }
+      ],
+      "after_leaf_bom": [
+        {
+          "paths": [
+            "ROOT/A",
+            "ROOT/S1/B",
+            "ROOT/S2/B"
+          ],
+          "quantity": 3
+        }
+      ]
+    },
+    "wrong-target": {
+      "status": "FAIL",
+      "checks": {
+        "paths": true,
+        "quantity": true,
+        "placement": false,
+        "geometry": false,
+        "exact_authorized_definition_partition": true,
+        "all_unchanged_node_placements": false,
+        "source_pre_partition": true,
+        "leaf_bom_unchanged": true
+      },
+      "sha256": "665714b53e25801381e4644ce50efc6a1092d6376f5142441a1fb77cbdd77fe4",
+      "strict_preserve_all_sharing": {
+        "pass": false,
+        "checks": {
+          "paths": true,
+          "sharing": false,
+          "quantity": true,
+          "placement": false,
+          "geometry": false
+        },
+        "expected_centers": {
+          "ROOT/A": [
+            5.0,
+            2.0,
+            1.0
+          ],
+          "ROOT/S1/B": [
+            38.0,
+            28.0,
+            1.0
+          ],
+          "ROOT/S2/B": [
+            82.0,
+            35.0,
+            1.0
+          ]
+        },
+        "actual_geometry": {
+          "freecad": [
+            "1",
+            "0",
+            "0",
+            "",
+            "https://code.launchpad.net/~vcs-imports/freecad/trunk",
+            "2026/08/25 11:49:11"
+          ],
+          "occt": "7.8.1",
+          "total": 240.0,
+          "solids": [
+            {
+              "center": [
+                4.999999999999999,
+                2.0,
+                1.0
+              ],
+              "bounds": [
+                0.0,
+                0.0,
+                0.0,
+                10.0,
+                4.0,
+                2.0
+              ],
+              "volume": 79.99999999999999,
+              "valid": true
+            },
+            {
+              "center": [
+                38.0,
+                25.0,
+                1.0000000000000002
+              ],
+              "bounds": [
+                36.0,
+                20.0,
+                0.0,
+                40.0,
+                30.0,
+                2.0
+              ],
+              "volume": 79.99999999999999,
+              "valid": true
+            },
+            {
+              "center": [
+                82.0,
+                32.0,
+                1.0000000000000002
+              ],
+              "bounds": [
+                80.0,
+                27.0,
+                0.0,
+                84.0,
+                37.0,
+                2.0
+              ],
+              "volume": 79.99999999999999,
+              "valid": true
+            }
+          ]
+        },
+        "actual_origins": {
+          "ROOT/A": [
+            0.0,
+            0.0,
+            0.0
+          ],
+          "ROOT/S1/B": [
+            40.0,
+            20.0,
+            0.0
+          ],
+          "ROOT/S2/B": [
+            80.0,
+            37.0,
+            0.0
+          ]
+        }
+      },
+      "before_partition": [
+        [
+          "ROOT"
+        ],
+        [
+          "ROOT/A",
+          "ROOT/S1/B",
+          "ROOT/S2/B"
+        ],
+        [
+          "ROOT/S1",
+          "ROOT/S2"
+        ]
+      ],
+      "after_partition": [
+        [
+          "ROOT"
+        ],
+        [
+          "ROOT/A",
+          "ROOT/S1/B",
+          "ROOT/S2/B"
+        ],
+        [
+          "ROOT/S1"
+        ],
+        [
+          "ROOT/S2"
+        ]
+      ],
+      "before_leaf_bom": [
+        {
+          "paths": [
+            "ROOT/A",
+            "ROOT/S1/B",
+            "ROOT/S2/B"
+          ],
+          "quantity": 3
+        }
+      ],
+      "after_leaf_bom": [
+        {
+          "paths": [
+            "ROOT/A",
+            "ROOT/S1/B",
+            "ROOT/S2/B"
+          ],
+          "quantity": 3
+        }
+      ]
+    },
+    "leaf-copied": {
+      "status": "FAIL",
+      "checks": {
+        "paths": true,
+        "quantity": true,
+        "placement": true,
+        "geometry": true,
+        "exact_authorized_definition_partition": false,
+        "all_unchanged_node_placements": true,
+        "source_pre_partition": true,
+        "leaf_bom_unchanged": false
+      },
+      "sha256": "e09c4c776cc37469a1488690ecf48045a251f7d99fa2657d3d97e4ac3b1cb279",
+      "strict_preserve_all_sharing": {
+        "pass": false,
+        "checks": {
+          "paths": true,
+          "sharing": false,
+          "quantity": true,
+          "placement": true,
+          "geometry": true
+        },
+        "expected_centers": {
+          "ROOT/A": [
+            5.0,
+            2.0,
+            1.0
+          ],
+          "ROOT/S1/B": [
+            38.0,
+            28.0,
+            1.0
+          ],
+          "ROOT/S2/B": [
+            82.0,
+            35.0,
+            1.0
+          ]
+        },
+        "actual_geometry": {
+          "freecad": [
+            "1",
+            "0",
+            "0",
+            "",
+            "https://code.launchpad.net/~vcs-imports/freecad/trunk",
+            "2026/08/25 11:49:11"
+          ],
+          "occt": "7.8.1",
+          "total": 240.00000000000006,
+          "solids": [
+            {
+              "center": [
+                4.999999999999999,
+                2.0,
+                1.0
+              ],
+              "bounds": [
+                0.0,
+                0.0,
+                0.0,
+                10.0,
+                4.0,
+                2.0
+              ],
+              "volume": 79.99999999999999,
+              "valid": true
+            },
+            {
+              "center": [
+                38.0,
+                28.0,
+                1.0000000000000002
+              ],
+              "bounds": [
+                36.0,
+                23.0,
+                0.0,
+                40.0,
+                33.0,
+                2.0
+              ],
+              "volume": 79.99999999999999,
+              "valid": true
+            },
+            {
+              "center": [
+                82.0,
+                35.0,
+                1.0000000000000002
+              ],
+              "bounds": [
+                80.0,
+                30.0,
+                0.0,
+                84.0,
+                40.0,
+                2.0
+              ],
+              "volume": 79.99999999999999,
+              "valid": true
+            }
+          ]
+        },
+        "actual_origins": {
+          "ROOT/A": [
+            0.0,
+            0.0,
+            0.0
+          ],
+          "ROOT/S1/B": [
+            40.0,
+            23.0,
+            0.0
+          ],
+          "ROOT/S2/B": [
+            80.0,
+            40.0,
+            0.0
+          ]
+        }
+      },
+      "before_partition": [
+        [
+          "ROOT"
+        ],
+        [
+          "ROOT/A",
+          "ROOT/S1/B",
+          "ROOT/S2/B"
+        ],
+        [
+          "ROOT/S1",
+          "ROOT/S2"
+        ]
+      ],
+      "after_partition": [
+        [
+          "ROOT"
+        ],
+        [
+          "ROOT/A",
+          "ROOT/S2/B"
+        ],
+        [
+          "ROOT/S1"
+        ],
+        [
+          "ROOT/S1/B"
+        ],
+        [
+          "ROOT/S2"
+        ]
+      ],
+      "before_leaf_bom": [
+        {
+          "paths": [
+            "ROOT/A",
+            "ROOT/S1/B",
+            "ROOT/S2/B"
+          ],
+          "quantity": 3
+        }
+      ],
+      "after_leaf_bom": [
+        {
+          "paths": [
+            "ROOT/A",
+            "ROOT/S2/B"
+          ],
+          "quantity": 2
+        },
+        {
+          "paths": [
+            "ROOT/S1/B"
+          ],
+          "quantity": 1
+        }
+      ]
+    }
+  },
+  "checks": {
+    "cadquery_does_not_claim_success": true,
+    "freecad_native_no_unapproved_acceptance": true,
+    "freecad_native_shape_matches_but_authored_identity_lost": true,
+    "old_gate_rejects_no_output": true,
+    "explicit_permission_required": true,
+    "wrong_permission_rejected": true,
+    "stale_rejected": true,
+    "authorized_split_pass": true,
+    "only_partition_changed": true,
+    "silent_split_rejected": true,
+    "unsafe_shared_rejected": true,
+    "wrong_path_rejected": true,
+    "leaf_copy_rejected_despite_geometry": true,
+    "explicit_leaf_bom_retained": true,
+    "source_immutable": true
+  },
+  "artifact_sha256": {
+    "wrong-target.step": "665714b53e25801381e4644ce50efc6a1092d6376f5142441a1fb77cbdd77fe4",
+    "unsafe-shared.step": "39fd66aad5c02566bfc7cff4f78698c6d460a6f23eb5cdcb001dcda1714a520e",
+    "freecad-api.step": "9c26fd410453bebdf20ba1243c1e50640aa5e5de41672b3614bf62b83bf8385c",
+    "leaf-copy.step": "e09c4c776cc37469a1488690ecf48045a251f7d99fa2657d3d97e4ac3b1cb279",
+    "split.step": "c834f32a96efd1ee445eebe0fa2e7a0ffa67347d8337359dd0b82d7a02015c24"
+  },
+  "limits": "fixed fixture only; no general AP214 schema validation, no CAD parametric history, no production, definition split requires explicit synthetic authorization"
+}
