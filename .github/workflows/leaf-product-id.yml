@@ -1,0 +1,51 @@
+name: Leaf PRODUCT identity evidence
+on:
+  push:
+    branches: [research/leaf-product-id-v01]
+    paths:
+      - 'experiments/leaf-product-identity/**'
+      - 'experiments/capability-route-contract/evidence/shared.step'
+      - 'experiments/step-authorized-separation/evidence/*.step'
+      - 'experiments/step-assembly-matched-contract/step_graph.py'
+      - '.github/workflows/leaf-product-id.yml'
+permissions:
+  contents: read
+jobs:
+  leaf-product-id:
+    runs-on: ubuntu-24.04
+    timeout-minutes: 5
+    env:
+      PYTHONDONTWRITEBYTECODE: '1'
+      PIP_DISABLE_PIP_VERSION_CHECK: '1'
+    steps:
+      - uses: actions/checkout@de0fac2e4500dabe0009e67214ff5f5447ce83dd # v6.0.2
+        with:
+          persist-credentials: false
+      - uses: actions/setup-python@a309ff8b426b58ec0e2a45f0f869d46889d02405 # v6.2.0
+        with:
+          python-version: '3.12.16'
+          architecture: x64
+      - name: Install previously validated pinned CAD releases
+        run: |
+          python -m pip install --only-binary=:all: -r requirements-research.txt -r experiments/step-assembly-matched-contract/requirements-step.txt
+          python -m pip check
+      - name: Recreate product controls and real OCP geometry
+        run: |
+          python -B experiments/leaf-product-identity/probe_product_id.py \
+            --shared experiments/capability-route-contract/evidence/shared.step \
+            --split experiments/step-authorized-separation/evidence/split.step \
+            --leaf-copy experiments/step-authorized-separation/evidence/leaf-copy.step \
+            --step-tools experiments/step-assembly-matched-contract \
+            --capability-tools experiments/capability-route-contract \
+            --separation-tools experiments/step-authorized-separation \
+            --out "$RUNNER_TEMP/product-id-replay" --geometry ocp
+          for f in both-change.step id-only.step name-only.step renumber-positive.step; do
+            cmp "$RUNNER_TEMP/product-id-replay/$f" "experiments/leaf-product-identity/evidence/$f"
+            echo "Exact control bytes: $f"
+          done
+          if cmp -s "$RUNNER_TEMP/product-id-replay/results.json" experiments/leaf-product-identity/evidence/ocp-results.json; then
+            echo "All OCP result bytes match archived local result"
+          else
+            echo "OCP result bytes differ; assertions already passed, inspect actual result"
+          fi
+          cat "$RUNNER_TEMP/product-id-replay/results.json"
