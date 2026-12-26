@@ -14,7 +14,7 @@
 2. 复用原 `scripts/check_research.py` 的 DXF portable smoke。
 3. 固定 CadQuery 2.7.0、OCP 7.8.1.1、ezdxf 1.4.5，重新做上述结构检查并追加 9 项：版本、七份实际公开 STEP 的 `cadquery.importers.importStep` 几何回读（真实 solids validity、中心、bounds 和 volume，与独立解析固定几何对照）、先前重复子装配共享试件 `Assembly.load` 错误的真实重试。此不是 FreeCAD 第二次运行；CadQuery/OCP 和旧 FreeCAD 仍属同一 OCCT 内核家族。输出中明确 structural 23/23 与 native 32/32 的重叠，不相加为 55 个新独立检查，旧 receipt blob 摘要一致不是重跑历史测试。
 
-在 Dot 自己已有的隔离电脑中先执行同一程序，structural 与 native 分别 23/23、32/32。GitHub runner 的实际执行状态以 [工作流](https://github.com/ttahc/engi-loom/actions/workflows/capability-evidence.yml) 为准；创建工作流不意味着已经跑过或成功。
+在 Dot 自己已有的隔离电脑中先执行同一程序，structural 与 native 分别 23/23、32/32。**2026-12-26 GitHub Actions 独立实跑通过**：[run #51928033007](https://github.com/ttahc/engi-loom/actions/runs/51928033007)（workflow commit `0445de574658bd1e22776cdb18b21d6c781065b4`，[job #160550423412](https://github.com/ttahc/engi-loom/actions/runs/51928033007/job/160550423412)）。实际日志显示 Ubuntu 24.04.5 LTS image 20261129.29.1，Python 3.12.16，顶层固定 wheels 安装成功、pip check 无 broken requirements，完整传递依赖见日志；structural 23/23，原 portable DXF smoke 13/13，native 32/32，七份 STEP 的实际 OCP readback 全通过，且原 CadQuery `Unique name is required. S is already in the assembly` 错误被真实复现。运行日志约 25 秒（09:26:18–09:26:43 UTC），各步骤 completed/success。FreeCAD native 未重执行，历史证据的原字节校验与 OCP 实际读回不能替代 FreeCAD 原生复验。
 
 ```sh
 python -B scripts/check_capability_evidence.py --mode structural
