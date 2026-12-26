@@ -1,0 +1,2352 @@
+{
+  "python": "3.12.16",
+  "geometry_backend": "ocp",
+  "old_gate_scope": "original Graph + equivalent pre-existing structure conditions only; not old full FreeCAD gate",
+  "cases": {
+    "split": {
+      "sha256": "c834f32a96efd1ee445eebe0fa2e7a0ffa67347d8337359dd0b82d7a02015c24",
+      "geometry": {
+        "pass": true,
+        "backend": "ocp",
+        "environment": {
+          "cadquery": "2.7.0",
+          "ocp": "7.8.1.1"
+        },
+        "solids": [
+          {
+            "center": [
+              4.999999999999999,
+              2.0,
+              1.0
+            ],
+            "bounds": [
+              0.0,
+              0.0,
+              0.0,
+              10.0,
+              4.0,
+              2.0
+            ],
+            "volume": 79.99999999999999,
+            "valid": true
+          },
+          {
+            "center": [
+              38.0,
+              28.0,
+              1.0000000000000002
+            ],
+            "bounds": [
+              36.0,
+              23.0,
+              0.0,
+              40.0,
+              33.0,
+              2.0
+            ],
+            "volume": 79.99999999999999,
+            "valid": true
+          },
+          {
+            "center": [
+              82.0,
+              35.0,
+              1.0000000000000002
+            ],
+            "bounds": [
+              80.0,
+              30.0,
+              0.0,
+              84.0,
+              40.0,
+              2.0
+            ],
+            "volume": 79.99999999999999,
+            "valid": true
+          }
+        ],
+        "total": 239.99999999999994
+      },
+      "old": {
+        "status": "PASS_STRUCTURE_ONLY",
+        "checks": {
+          "paths": true,
+          "quantity": true,
+          "placement": true,
+          "exact_authorized_definition_partition": true,
+          "source_pre_partition": true,
+          "leaf_bom_unchanged": true
+        }
+      },
+      "new": {
+        "status": "PASS",
+        "checks": {
+          "paths": true,
+          "quantity": true,
+          "placement": true,
+          "exact_authorized_definition_partition": true,
+          "source_pre_partition": true,
+          "leaf_bom_unchanged": true,
+          "geometry": true,
+          "leaf_product_id_preserved": true,
+          "leaf_product_display_name_within_contract": true
+        },
+        "source": {
+          "leaf_products": {
+            "ROOT/A": {
+              "id": "A",
+              "name": "A",
+              "context": 38,
+              "definition_entity": 35,
+              "formation_entity": 36,
+              "product_entity": 37
+            },
+            "ROOT/S1/B": {
+              "id": "A",
+              "name": "A",
+              "context": 38,
+              "definition_entity": 35,
+              "formation_entity": 36,
+              "product_entity": 37
+            },
+            "ROOT/S2/B": {
+              "id": "A",
+              "name": "A",
+              "context": 38,
+              "definition_entity": 35,
+              "formation_entity": 36,
+              "product_entity": 37
+            }
+          },
+          "all_products": {
+            "ROOT": {
+              "id": "ROOT",
+              "name": "ROOT",
+              "context": 8,
+              "definition_entity": 5,
+              "formation_entity": 6,
+              "product_entity": 7
+            },
+            "ROOT/A": {
+              "id": "A",
+              "name": "A",
+              "context": 38,
+              "definition_entity": 35,
+              "formation_entity": 36,
+              "product_entity": 37
+            },
+            "ROOT/S1": {
+              "id": "S",
+              "name": "S",
+              "context": 387,
+              "definition_entity": 384,
+              "formation_entity": 385,
+              "product_entity": 386
+            },
+            "ROOT/S1/B": {
+              "id": "A",
+              "name": "A",
+              "context": 38,
+              "definition_entity": 35,
+              "formation_entity": 36,
+              "product_entity": 37
+            },
+            "ROOT/S2": {
+              "id": "S",
+              "name": "S",
+              "context": 387,
+              "definition_entity": 384,
+              "formation_entity": 385,
+              "product_entity": 386
+            },
+            "ROOT/S2/B": {
+              "id": "A",
+              "name": "A",
+              "context": 38,
+              "definition_entity": 35,
+              "formation_entity": 36,
+              "product_entity": 37
+            }
+          },
+          "partition": [
+            [
+              "ROOT"
+            ],
+            [
+              "ROOT/A",
+              "ROOT/S1/B",
+              "ROOT/S2/B"
+            ],
+            [
+              "ROOT/S1",
+              "ROOT/S2"
+            ]
+          ],
+          "leaf_bom": [
+            {
+              "paths": [
+                "ROOT/A",
+                "ROOT/S1/B",
+                "ROOT/S2/B"
+              ],
+              "quantity": 3
+            }
+          ]
+        },
+        "destination": {
+          "leaf_products": {
+            "ROOT/A": {
+              "id": "A",
+              "name": "A",
+              "context": 38,
+              "definition_entity": 35,
+              "formation_entity": 36,
+              "product_entity": 37
+            },
+            "ROOT/S1/B": {
+              "id": "A",
+              "name": "A",
+              "context": 38,
+              "definition_entity": 35,
+              "formation_entity": 36,
+              "product_entity": 37
+            },
+            "ROOT/S2/B": {
+              "id": "A",
+              "name": "A",
+              "context": 38,
+              "definition_entity": 35,
+              "formation_entity": 36,
+              "product_entity": 37
+            }
+          },
+          "all_products": {
+            "ROOT": {
+              "id": "ROOT",
+              "name": "ROOT",
+              "context": 8,
+              "definition_entity": 5,
+              "formation_entity": 6,
+              "product_entity": 7
+            },
+            "ROOT/A": {
+              "id": "A",
+              "name": "A",
+              "context": 38,
+              "definition_entity": 35,
+              "formation_entity": 36,
+              "product_entity": 37
+            },
+            "ROOT/S1": {
+              "id": "S-local",
+              "name": "S-local",
+              "context": 387,
+              "definition_entity": 434,
+              "formation_entity": 435,
+              "product_entity": 436
+            },
+            "ROOT/S1/B": {
+              "id": "A",
+              "name": "A",
+              "context": 38,
+              "definition_entity": 35,
+              "formation_entity": 36,
+              "product_entity": 37
+            },
+            "ROOT/S2": {
+              "id": "S",
+              "name": "S",
+              "context": 387,
+              "definition_entity": 384,
+              "formation_entity": 385,
+              "product_entity": 386
+            },
+            "ROOT/S2/B": {
+              "id": "A",
+              "name": "A",
+              "context": 38,
+              "definition_entity": 35,
+              "formation_entity": 36,
+              "product_entity": 37
+            }
+          },
+          "partition": [
+            [
+              "ROOT"
+            ],
+            [
+              "ROOT/A",
+              "ROOT/S1/B",
+              "ROOT/S2/B"
+            ],
+            [
+              "ROOT/S1"
+            ],
+            [
+              "ROOT/S2"
+            ]
+          ],
+          "leaf_bom": [
+            {
+              "paths": [
+                "ROOT/A",
+                "ROOT/S1/B",
+                "ROOT/S2/B"
+              ],
+              "quantity": 3
+            }
+          ]
+        },
+        "id_before": {
+          "ROOT/A": "A",
+          "ROOT/S1/B": "A",
+          "ROOT/S2/B": "A"
+        },
+        "id_after": {
+          "ROOT/A": "A",
+          "ROOT/S1/B": "A",
+          "ROOT/S2/B": "A"
+        },
+        "display_name_changes": {},
+        "explicit_display_permission": {}
+      }
+    },
+    "leaf-copy": {
+      "sha256": "e09c4c776cc37469a1488690ecf48045a251f7d99fa2657d3d97e4ac3b1cb279",
+      "geometry": {
+        "pass": true,
+        "backend": "ocp",
+        "environment": {
+          "cadquery": "2.7.0",
+          "ocp": "7.8.1.1"
+        },
+        "solids": [
+          {
+            "center": [
+              4.999999999999999,
+              2.0,
+              1.0
+            ],
+            "bounds": [
+              0.0,
+              0.0,
+              0.0,
+              10.0,
+              4.0,
+              2.0
+            ],
+            "volume": 79.99999999999999,
+            "valid": true
+          },
+          {
+            "center": [
+              38.0,
+              28.0,
+              1.0000000000000002
+            ],
+            "bounds": [
+              36.0,
+              23.0,
+              0.0,
+              40.0,
+              33.0,
+              2.0
+            ],
+            "volume": 79.99999999999999,
+            "valid": true
+          },
+          {
+            "center": [
+              82.0,
+              35.0,
+              1.0000000000000002
+            ],
+            "bounds": [
+              80.0,
+              30.0,
+              0.0,
+              84.0,
+              40.0,
+              2.0
+            ],
+            "volume": 79.99999999999999,
+            "valid": true
+          }
+        ],
+        "total": 239.99999999999994
+      },
+      "old": {
+        "status": "FAIL_STRUCTURE_ONLY",
+        "checks": {
+          "paths": true,
+          "quantity": true,
+          "placement": true,
+          "exact_authorized_definition_partition": false,
+          "source_pre_partition": true,
+          "leaf_bom_unchanged": false
+        }
+      },
+      "new": {
+        "status": "FAIL",
+        "checks": {
+          "paths": true,
+          "quantity": true,
+          "placement": true,
+          "exact_authorized_definition_partition": false,
+          "source_pre_partition": true,
+          "leaf_bom_unchanged": false,
+          "geometry": true,
+          "leaf_product_id_preserved": false,
+          "leaf_product_display_name_within_contract": false
+        },
+        "source": {
+          "leaf_products": {
+            "ROOT/A": {
+              "id": "A",
+              "name": "A",
+              "context": 38,
+              "definition_entity": 35,
+              "formation_entity": 36,
+              "product_entity": 37
+            },
+            "ROOT/S1/B": {
+              "id": "A",
+              "name": "A",
+              "context": 38,
+              "definition_entity": 35,
+              "formation_entity": 36,
+              "product_entity": 37
+            },
+            "ROOT/S2/B": {
+              "id": "A",
+              "name": "A",
+              "context": 38,
+              "definition_entity": 35,
+              "formation_entity": 36,
+              "product_entity": 37
+            }
+          },
+          "all_products": {
+            "ROOT": {
+              "id": "ROOT",
+              "name": "ROOT",
+              "context": 8,
+              "definition_entity": 5,
+              "formation_entity": 6,
+              "product_entity": 7
+            },
+            "ROOT/A": {
+              "id": "A",
+              "name": "A",
+              "context": 38,
+              "definition_entity": 35,
+              "formation_entity": 36,
+              "product_entity": 37
+            },
+            "ROOT/S1": {
+              "id": "S",
+              "name": "S",
+              "context": 387,
+              "definition_entity": 384,
+              "formation_entity": 385,
+              "product_entity": 386
+            },
+            "ROOT/S1/B": {
+              "id": "A",
+              "name": "A",
+              "context": 38,
+              "definition_entity": 35,
+              "formation_entity": 36,
+              "product_entity": 37
+            },
+            "ROOT/S2": {
+              "id": "S",
+              "name": "S",
+              "context": 387,
+              "definition_entity": 384,
+              "formation_entity": 385,
+              "product_entity": 386
+            },
+            "ROOT/S2/B": {
+              "id": "A",
+              "name": "A",
+              "context": 38,
+              "definition_entity": 35,
+              "formation_entity": 36,
+              "product_entity": 37
+            }
+          },
+          "partition": [
+            [
+              "ROOT"
+            ],
+            [
+              "ROOT/A",
+              "ROOT/S1/B",
+              "ROOT/S2/B"
+            ],
+            [
+              "ROOT/S1",
+              "ROOT/S2"
+            ]
+          ],
+          "leaf_bom": [
+            {
+              "paths": [
+                "ROOT/A",
+                "ROOT/S1/B",
+                "ROOT/S2/B"
+              ],
+              "quantity": 3
+            }
+          ]
+        },
+        "destination": {
+          "leaf_products": {
+            "ROOT/A": {
+              "id": "A",
+              "name": "A",
+              "context": 38,
+              "definition_entity": 35,
+              "formation_entity": 36,
+              "product_entity": 37
+            },
+            "ROOT/S1/B": {
+              "id": "A-copy",
+              "name": "A-copy",
+              "context": 38,
+              "definition_entity": 446,
+              "formation_entity": 447,
+              "product_entity": 448
+            },
+            "ROOT/S2/B": {
+              "id": "A",
+              "name": "A",
+              "context": 38,
+              "definition_entity": 35,
+              "formation_entity": 36,
+              "product_entity": 37
+            }
+          },
+          "all_products": {
+            "ROOT": {
+              "id": "ROOT",
+              "name": "ROOT",
+              "context": 8,
+              "definition_entity": 5,
+              "formation_entity": 6,
+              "product_entity": 7
+            },
+            "ROOT/A": {
+              "id": "A",
+              "name": "A",
+              "context": 38,
+              "definition_entity": 35,
+              "formation_entity": 36,
+              "product_entity": 37
+            },
+            "ROOT/S1": {
+              "id": "S-local",
+              "name": "S-local",
+              "context": 387,
+              "definition_entity": 434,
+              "formation_entity": 435,
+              "product_entity": 436
+            },
+            "ROOT/S1/B": {
+              "id": "A-copy",
+              "name": "A-copy",
+              "context": 38,
+              "definition_entity": 446,
+              "formation_entity": 447,
+              "product_entity": 448
+            },
+            "ROOT/S2": {
+              "id": "S",
+              "name": "S",
+              "context": 387,
+              "definition_entity": 384,
+              "formation_entity": 385,
+              "product_entity": 386
+            },
+            "ROOT/S2/B": {
+              "id": "A",
+              "name": "A",
+              "context": 38,
+              "definition_entity": 35,
+              "formation_entity": 36,
+              "product_entity": 37
+            }
+          },
+          "partition": [
+            [
+              "ROOT"
+            ],
+            [
+              "ROOT/A",
+              "ROOT/S2/B"
+            ],
+            [
+              "ROOT/S1"
+            ],
+            [
+              "ROOT/S1/B"
+            ],
+            [
+              "ROOT/S2"
+            ]
+          ],
+          "leaf_bom": [
+            {
+              "paths": [
+                "ROOT/A",
+                "ROOT/S2/B"
+              ],
+              "quantity": 2
+            },
+            {
+              "paths": [
+                "ROOT/S1/B"
+              ],
+              "quantity": 1
+            }
+          ]
+        },
+        "id_before": {
+          "ROOT/A": "A",
+          "ROOT/S1/B": "A",
+          "ROOT/S2/B": "A"
+        },
+        "id_after": {
+          "ROOT/A": "A",
+          "ROOT/S1/B": "A-copy",
+          "ROOT/S2/B": "A"
+        },
+        "display_name_changes": {
+          "ROOT/S1/B": "A-copy"
+        },
+        "explicit_display_permission": {}
+      }
+    },
+    "both-change": {
+      "sha256": "7d6ae31b1363729789c65cd66b3512d1ea53e93f83b54e254ece91c2b53952e7",
+      "geometry": {
+        "pass": true,
+        "backend": "ocp",
+        "environment": {
+          "cadquery": "2.7.0",
+          "ocp": "7.8.1.1"
+        },
+        "solids": [
+          {
+            "center": [
+              4.999999999999999,
+              2.0,
+              1.0
+            ],
+            "bounds": [
+              0.0,
+              0.0,
+              0.0,
+              10.0,
+              4.0,
+              2.0
+            ],
+            "volume": 79.99999999999999,
+            "valid": true
+          },
+          {
+            "center": [
+              38.0,
+              28.0,
+              1.0000000000000002
+            ],
+            "bounds": [
+              36.0,
+              23.0,
+              0.0,
+              40.0,
+              33.0,
+              2.0
+            ],
+            "volume": 79.99999999999999,
+            "valid": true
+          },
+          {
+            "center": [
+              82.0,
+              35.0,
+              1.0000000000000002
+            ],
+            "bounds": [
+              80.0,
+              30.0,
+              0.0,
+              84.0,
+              40.0,
+              2.0
+            ],
+            "volume": 79.99999999999999,
+            "valid": true
+          }
+        ],
+        "total": 239.99999999999994
+      },
+      "old": {
+        "status": "PASS_STRUCTURE_ONLY",
+        "checks": {
+          "paths": true,
+          "quantity": true,
+          "placement": true,
+          "exact_authorized_definition_partition": true,
+          "source_pre_partition": true,
+          "leaf_bom_unchanged": true
+        }
+      },
+      "new": {
+        "status": "FAIL",
+        "checks": {
+          "paths": true,
+          "quantity": true,
+          "placement": true,
+          "exact_authorized_definition_partition": true,
+          "source_pre_partition": true,
+          "leaf_bom_unchanged": true,
+          "geometry": true,
+          "leaf_product_id_preserved": false,
+          "leaf_product_display_name_within_contract": false
+        },
+        "source": {
+          "leaf_products": {
+            "ROOT/A": {
+              "id": "A",
+              "name": "A",
+              "context": 38,
+              "definition_entity": 35,
+              "formation_entity": 36,
+              "product_entity": 37
+            },
+            "ROOT/S1/B": {
+              "id": "A",
+              "name": "A",
+              "context": 38,
+              "definition_entity": 35,
+              "formation_entity": 36,
+              "product_entity": 37
+            },
+            "ROOT/S2/B": {
+              "id": "A",
+              "name": "A",
+              "context": 38,
+              "definition_entity": 35,
+              "formation_entity": 36,
+              "product_entity": 37
+            }
+          },
+          "all_products": {
+            "ROOT": {
+              "id": "ROOT",
+              "name": "ROOT",
+              "context": 8,
+              "definition_entity": 5,
+              "formation_entity": 6,
+              "product_entity": 7
+            },
+            "ROOT/A": {
+              "id": "A",
+              "name": "A",
+              "context": 38,
+              "definition_entity": 35,
+              "formation_entity": 36,
+              "product_entity": 37
+            },
+            "ROOT/S1": {
+              "id": "S",
+              "name": "S",
+              "context": 387,
+              "definition_entity": 384,
+              "formation_entity": 385,
+              "product_entity": 386
+            },
+            "ROOT/S1/B": {
+              "id": "A",
+              "name": "A",
+              "context": 38,
+              "definition_entity": 35,
+              "formation_entity": 36,
+              "product_entity": 37
+            },
+            "ROOT/S2": {
+              "id": "S",
+              "name": "S",
+              "context": 387,
+              "definition_entity": 384,
+              "formation_entity": 385,
+              "product_entity": 386
+            },
+            "ROOT/S2/B": {
+              "id": "A",
+              "name": "A",
+              "context": 38,
+              "definition_entity": 35,
+              "formation_entity": 36,
+              "product_entity": 37
+            }
+          },
+          "partition": [
+            [
+              "ROOT"
+            ],
+            [
+              "ROOT/A",
+              "ROOT/S1/B",
+              "ROOT/S2/B"
+            ],
+            [
+              "ROOT/S1",
+              "ROOT/S2"
+            ]
+          ],
+          "leaf_bom": [
+            {
+              "paths": [
+                "ROOT/A",
+                "ROOT/S1/B",
+                "ROOT/S2/B"
+              ],
+              "quantity": 3
+            }
+          ]
+        },
+        "destination": {
+          "leaf_products": {
+            "ROOT/A": {
+              "id": "A-ALT",
+              "name": "A-ALT",
+              "context": 38,
+              "definition_entity": 35,
+              "formation_entity": 36,
+              "product_entity": 37
+            },
+            "ROOT/S1/B": {
+              "id": "A-ALT",
+              "name": "A-ALT",
+              "context": 38,
+              "definition_entity": 35,
+              "formation_entity": 36,
+              "product_entity": 37
+            },
+            "ROOT/S2/B": {
+              "id": "A-ALT",
+              "name": "A-ALT",
+              "context": 38,
+              "definition_entity": 35,
+              "formation_entity": 36,
+              "product_entity": 37
+            }
+          },
+          "all_products": {
+            "ROOT": {
+              "id": "ROOT",
+              "name": "ROOT",
+              "context": 8,
+              "definition_entity": 5,
+              "formation_entity": 6,
+              "product_entity": 7
+            },
+            "ROOT/A": {
+              "id": "A-ALT",
+              "name": "A-ALT",
+              "context": 38,
+              "definition_entity": 35,
+              "formation_entity": 36,
+              "product_entity": 37
+            },
+            "ROOT/S1": {
+              "id": "S-local",
+              "name": "S-local",
+              "context": 387,
+              "definition_entity": 434,
+              "formation_entity": 435,
+              "product_entity": 436
+            },
+            "ROOT/S1/B": {
+              "id": "A-ALT",
+              "name": "A-ALT",
+              "context": 38,
+              "definition_entity": 35,
+              "formation_entity": 36,
+              "product_entity": 37
+            },
+            "ROOT/S2": {
+              "id": "S",
+              "name": "S",
+              "context": 387,
+              "definition_entity": 384,
+              "formation_entity": 385,
+              "product_entity": 386
+            },
+            "ROOT/S2/B": {
+              "id": "A-ALT",
+              "name": "A-ALT",
+              "context": 38,
+              "definition_entity": 35,
+              "formation_entity": 36,
+              "product_entity": 37
+            }
+          },
+          "partition": [
+            [
+              "ROOT"
+            ],
+            [
+              "ROOT/A",
+              "ROOT/S1/B",
+              "ROOT/S2/B"
+            ],
+            [
+              "ROOT/S1"
+            ],
+            [
+              "ROOT/S2"
+            ]
+          ],
+          "leaf_bom": [
+            {
+              "paths": [
+                "ROOT/A",
+                "ROOT/S1/B",
+                "ROOT/S2/B"
+              ],
+              "quantity": 3
+            }
+          ]
+        },
+        "id_before": {
+          "ROOT/A": "A",
+          "ROOT/S1/B": "A",
+          "ROOT/S2/B": "A"
+        },
+        "id_after": {
+          "ROOT/A": "A-ALT",
+          "ROOT/S1/B": "A-ALT",
+          "ROOT/S2/B": "A-ALT"
+        },
+        "display_name_changes": {
+          "ROOT/A": "A-ALT",
+          "ROOT/S1/B": "A-ALT",
+          "ROOT/S2/B": "A-ALT"
+        },
+        "explicit_display_permission": {}
+      }
+    },
+    "id-only": {
+      "sha256": "5aba6291ecc171fe52e37db72ef8d019d85b3adbf847a69a117f7b13494a1938",
+      "geometry": {
+        "pass": true,
+        "backend": "ocp",
+        "environment": {
+          "cadquery": "2.7.0",
+          "ocp": "7.8.1.1"
+        },
+        "solids": [
+          {
+            "center": [
+              4.999999999999999,
+              2.0,
+              1.0
+            ],
+            "bounds": [
+              0.0,
+              0.0,
+              0.0,
+              10.0,
+              4.0,
+              2.0
+            ],
+            "volume": 79.99999999999999,
+            "valid": true
+          },
+          {
+            "center": [
+              38.0,
+              28.0,
+              1.0000000000000002
+            ],
+            "bounds": [
+              36.0,
+              23.0,
+              0.0,
+              40.0,
+              33.0,
+              2.0
+            ],
+            "volume": 79.99999999999999,
+            "valid": true
+          },
+          {
+            "center": [
+              82.0,
+              35.0,
+              1.0000000000000002
+            ],
+            "bounds": [
+              80.0,
+              30.0,
+              0.0,
+              84.0,
+              40.0,
+              2.0
+            ],
+            "volume": 79.99999999999999,
+            "valid": true
+          }
+        ],
+        "total": 239.99999999999994
+      },
+      "old": {
+        "status": "INCOMPLETE_STRUCTURE_ONLY",
+        "reason": "unsupported product name"
+      },
+      "new": {
+        "status": "FAIL",
+        "checks": {
+          "paths": true,
+          "quantity": true,
+          "placement": true,
+          "exact_authorized_definition_partition": true,
+          "source_pre_partition": true,
+          "leaf_bom_unchanged": true,
+          "geometry": true,
+          "leaf_product_id_preserved": false,
+          "leaf_product_display_name_within_contract": true
+        },
+        "source": {
+          "leaf_products": {
+            "ROOT/A": {
+              "id": "A",
+              "name": "A",
+              "context": 38,
+              "definition_entity": 35,
+              "formation_entity": 36,
+              "product_entity": 37
+            },
+            "ROOT/S1/B": {
+              "id": "A",
+              "name": "A",
+              "context": 38,
+              "definition_entity": 35,
+              "formation_entity": 36,
+              "product_entity": 37
+            },
+            "ROOT/S2/B": {
+              "id": "A",
+              "name": "A",
+              "context": 38,
+              "definition_entity": 35,
+              "formation_entity": 36,
+              "product_entity": 37
+            }
+          },
+          "all_products": {
+            "ROOT": {
+              "id": "ROOT",
+              "name": "ROOT",
+              "context": 8,
+              "definition_entity": 5,
+              "formation_entity": 6,
+              "product_entity": 7
+            },
+            "ROOT/A": {
+              "id": "A",
+              "name": "A",
+              "context": 38,
+              "definition_entity": 35,
+              "formation_entity": 36,
+              "product_entity": 37
+            },
+            "ROOT/S1": {
+              "id": "S",
+              "name": "S",
+              "context": 387,
+              "definition_entity": 384,
+              "formation_entity": 385,
+              "product_entity": 386
+            },
+            "ROOT/S1/B": {
+              "id": "A",
+              "name": "A",
+              "context": 38,
+              "definition_entity": 35,
+              "formation_entity": 36,
+              "product_entity": 37
+            },
+            "ROOT/S2": {
+              "id": "S",
+              "name": "S",
+              "context": 387,
+              "definition_entity": 384,
+              "formation_entity": 385,
+              "product_entity": 386
+            },
+            "ROOT/S2/B": {
+              "id": "A",
+              "name": "A",
+              "context": 38,
+              "definition_entity": 35,
+              "formation_entity": 36,
+              "product_entity": 37
+            }
+          },
+          "partition": [
+            [
+              "ROOT"
+            ],
+            [
+              "ROOT/A",
+              "ROOT/S1/B",
+              "ROOT/S2/B"
+            ],
+            [
+              "ROOT/S1",
+              "ROOT/S2"
+            ]
+          ],
+          "leaf_bom": [
+            {
+              "paths": [
+                "ROOT/A",
+                "ROOT/S1/B",
+                "ROOT/S2/B"
+              ],
+              "quantity": 3
+            }
+          ]
+        },
+        "destination": {
+          "leaf_products": {
+            "ROOT/A": {
+              "id": "A-ALT",
+              "name": "A",
+              "context": 38,
+              "definition_entity": 35,
+              "formation_entity": 36,
+              "product_entity": 37
+            },
+            "ROOT/S1/B": {
+              "id": "A-ALT",
+              "name": "A",
+              "context": 38,
+              "definition_entity": 35,
+              "formation_entity": 36,
+              "product_entity": 37
+            },
+            "ROOT/S2/B": {
+              "id": "A-ALT",
+              "name": "A",
+              "context": 38,
+              "definition_entity": 35,
+              "formation_entity": 36,
+              "product_entity": 37
+            }
+          },
+          "all_products": {
+            "ROOT": {
+              "id": "ROOT",
+              "name": "ROOT",
+              "context": 8,
+              "definition_entity": 5,
+              "formation_entity": 6,
+              "product_entity": 7
+            },
+            "ROOT/A": {
+              "id": "A-ALT",
+              "name": "A",
+              "context": 38,
+              "definition_entity": 35,
+              "formation_entity": 36,
+              "product_entity": 37
+            },
+            "ROOT/S1": {
+              "id": "S-local",
+              "name": "S-local",
+              "context": 387,
+              "definition_entity": 434,
+              "formation_entity": 435,
+              "product_entity": 436
+            },
+            "ROOT/S1/B": {
+              "id": "A-ALT",
+              "name": "A",
+              "context": 38,
+              "definition_entity": 35,
+              "formation_entity": 36,
+              "product_entity": 37
+            },
+            "ROOT/S2": {
+              "id": "S",
+              "name": "S",
+              "context": 387,
+              "definition_entity": 384,
+              "formation_entity": 385,
+              "product_entity": 386
+            },
+            "ROOT/S2/B": {
+              "id": "A-ALT",
+              "name": "A",
+              "context": 38,
+              "definition_entity": 35,
+              "formation_entity": 36,
+              "product_entity": 37
+            }
+          },
+          "partition": [
+            [
+              "ROOT"
+            ],
+            [
+              "ROOT/A",
+              "ROOT/S1/B",
+              "ROOT/S2/B"
+            ],
+            [
+              "ROOT/S1"
+            ],
+            [
+              "ROOT/S2"
+            ]
+          ],
+          "leaf_bom": [
+            {
+              "paths": [
+                "ROOT/A",
+                "ROOT/S1/B",
+                "ROOT/S2/B"
+              ],
+              "quantity": 3
+            }
+          ]
+        },
+        "id_before": {
+          "ROOT/A": "A",
+          "ROOT/S1/B": "A",
+          "ROOT/S2/B": "A"
+        },
+        "id_after": {
+          "ROOT/A": "A-ALT",
+          "ROOT/S1/B": "A-ALT",
+          "ROOT/S2/B": "A-ALT"
+        },
+        "display_name_changes": {},
+        "explicit_display_permission": {}
+      }
+    },
+    "name-only": {
+      "sha256": "d06f3c85d06ba74bd25e731be1bc41b4b559835252e9525b77f687285114ee8d",
+      "geometry": {
+        "pass": true,
+        "backend": "ocp",
+        "environment": {
+          "cadquery": "2.7.0",
+          "ocp": "7.8.1.1"
+        },
+        "solids": [
+          {
+            "center": [
+              4.999999999999999,
+              2.0,
+              1.0
+            ],
+            "bounds": [
+              0.0,
+              0.0,
+              0.0,
+              10.0,
+              4.0,
+              2.0
+            ],
+            "volume": 79.99999999999999,
+            "valid": true
+          },
+          {
+            "center": [
+              38.0,
+              28.0,
+              1.0000000000000002
+            ],
+            "bounds": [
+              36.0,
+              23.0,
+              0.0,
+              40.0,
+              33.0,
+              2.0
+            ],
+            "volume": 79.99999999999999,
+            "valid": true
+          },
+          {
+            "center": [
+              82.0,
+              35.0,
+              1.0000000000000002
+            ],
+            "bounds": [
+              80.0,
+              30.0,
+              0.0,
+              84.0,
+              40.0,
+              2.0
+            ],
+            "volume": 79.99999999999999,
+            "valid": true
+          }
+        ],
+        "total": 239.99999999999994
+      },
+      "old": {
+        "status": "INCOMPLETE_STRUCTURE_ONLY",
+        "reason": "unsupported product name"
+      },
+      "new": {
+        "status": "FAIL",
+        "checks": {
+          "paths": true,
+          "quantity": true,
+          "placement": true,
+          "exact_authorized_definition_partition": true,
+          "source_pre_partition": true,
+          "leaf_bom_unchanged": true,
+          "geometry": true,
+          "leaf_product_id_preserved": true,
+          "leaf_product_display_name_within_contract": false
+        },
+        "source": {
+          "leaf_products": {
+            "ROOT/A": {
+              "id": "A",
+              "name": "A",
+              "context": 38,
+              "definition_entity": 35,
+              "formation_entity": 36,
+              "product_entity": 37
+            },
+            "ROOT/S1/B": {
+              "id": "A",
+              "name": "A",
+              "context": 38,
+              "definition_entity": 35,
+              "formation_entity": 36,
+              "product_entity": 37
+            },
+            "ROOT/S2/B": {
+              "id": "A",
+              "name": "A",
+              "context": 38,
+              "definition_entity": 35,
+              "formation_entity": 36,
+              "product_entity": 37
+            }
+          },
+          "all_products": {
+            "ROOT": {
+              "id": "ROOT",
+              "name": "ROOT",
+              "context": 8,
+              "definition_entity": 5,
+              "formation_entity": 6,
+              "product_entity": 7
+            },
+            "ROOT/A": {
+              "id": "A",
+              "name": "A",
+              "context": 38,
+              "definition_entity": 35,
+              "formation_entity": 36,
+              "product_entity": 37
+            },
+            "ROOT/S1": {
+              "id": "S",
+              "name": "S",
+              "context": 387,
+              "definition_entity": 384,
+              "formation_entity": 385,
+              "product_entity": 386
+            },
+            "ROOT/S1/B": {
+              "id": "A",
+              "name": "A",
+              "context": 38,
+              "definition_entity": 35,
+              "formation_entity": 36,
+              "product_entity": 37
+            },
+            "ROOT/S2": {
+              "id": "S",
+              "name": "S",
+              "context": 387,
+              "definition_entity": 384,
+              "formation_entity": 385,
+              "product_entity": 386
+            },
+            "ROOT/S2/B": {
+              "id": "A",
+              "name": "A",
+              "context": 38,
+              "definition_entity": 35,
+              "formation_entity": 36,
+              "product_entity": 37
+            }
+          },
+          "partition": [
+            [
+              "ROOT"
+            ],
+            [
+              "ROOT/A",
+              "ROOT/S1/B",
+              "ROOT/S2/B"
+            ],
+            [
+              "ROOT/S1",
+              "ROOT/S2"
+            ]
+          ],
+          "leaf_bom": [
+            {
+              "paths": [
+                "ROOT/A",
+                "ROOT/S1/B",
+                "ROOT/S2/B"
+              ],
+              "quantity": 3
+            }
+          ]
+        },
+        "destination": {
+          "leaf_products": {
+            "ROOT/A": {
+              "id": "A",
+              "name": "A-display",
+              "context": 38,
+              "definition_entity": 35,
+              "formation_entity": 36,
+              "product_entity": 37
+            },
+            "ROOT/S1/B": {
+              "id": "A",
+              "name": "A-display",
+              "context": 38,
+              "definition_entity": 35,
+              "formation_entity": 36,
+              "product_entity": 37
+            },
+            "ROOT/S2/B": {
+              "id": "A",
+              "name": "A-display",
+              "context": 38,
+              "definition_entity": 35,
+              "formation_entity": 36,
+              "product_entity": 37
+            }
+          },
+          "all_products": {
+            "ROOT": {
+              "id": "ROOT",
+              "name": "ROOT",
+              "context": 8,
+              "definition_entity": 5,
+              "formation_entity": 6,
+              "product_entity": 7
+            },
+            "ROOT/A": {
+              "id": "A",
+              "name": "A-display",
+              "context": 38,
+              "definition_entity": 35,
+              "formation_entity": 36,
+              "product_entity": 37
+            },
+            "ROOT/S1": {
+              "id": "S-local",
+              "name": "S-local",
+              "context": 387,
+              "definition_entity": 434,
+              "formation_entity": 435,
+              "product_entity": 436
+            },
+            "ROOT/S1/B": {
+              "id": "A",
+              "name": "A-display",
+              "context": 38,
+              "definition_entity": 35,
+              "formation_entity": 36,
+              "product_entity": 37
+            },
+            "ROOT/S2": {
+              "id": "S",
+              "name": "S",
+              "context": 387,
+              "definition_entity": 384,
+              "formation_entity": 385,
+              "product_entity": 386
+            },
+            "ROOT/S2/B": {
+              "id": "A",
+              "name": "A-display",
+              "context": 38,
+              "definition_entity": 35,
+              "formation_entity": 36,
+              "product_entity": 37
+            }
+          },
+          "partition": [
+            [
+              "ROOT"
+            ],
+            [
+              "ROOT/A",
+              "ROOT/S1/B",
+              "ROOT/S2/B"
+            ],
+            [
+              "ROOT/S1"
+            ],
+            [
+              "ROOT/S2"
+            ]
+          ],
+          "leaf_bom": [
+            {
+              "paths": [
+                "ROOT/A",
+                "ROOT/S1/B",
+                "ROOT/S2/B"
+              ],
+              "quantity": 3
+            }
+          ]
+        },
+        "id_before": {
+          "ROOT/A": "A",
+          "ROOT/S1/B": "A",
+          "ROOT/S2/B": "A"
+        },
+        "id_after": {
+          "ROOT/A": "A",
+          "ROOT/S1/B": "A",
+          "ROOT/S2/B": "A"
+        },
+        "display_name_changes": {
+          "ROOT/A": "A-display",
+          "ROOT/S1/B": "A-display",
+          "ROOT/S2/B": "A-display"
+        },
+        "explicit_display_permission": {}
+      },
+      "new_explicit_display_permission": {
+        "status": "PASS",
+        "checks": {
+          "paths": true,
+          "quantity": true,
+          "placement": true,
+          "exact_authorized_definition_partition": true,
+          "source_pre_partition": true,
+          "leaf_bom_unchanged": true,
+          "geometry": true,
+          "leaf_product_id_preserved": true,
+          "leaf_product_display_name_within_contract": true
+        },
+        "source": {
+          "leaf_products": {
+            "ROOT/A": {
+              "id": "A",
+              "name": "A",
+              "context": 38,
+              "definition_entity": 35,
+              "formation_entity": 36,
+              "product_entity": 37
+            },
+            "ROOT/S1/B": {
+              "id": "A",
+              "name": "A",
+              "context": 38,
+              "definition_entity": 35,
+              "formation_entity": 36,
+              "product_entity": 37
+            },
+            "ROOT/S2/B": {
+              "id": "A",
+              "name": "A",
+              "context": 38,
+              "definition_entity": 35,
+              "formation_entity": 36,
+              "product_entity": 37
+            }
+          },
+          "all_products": {
+            "ROOT": {
+              "id": "ROOT",
+              "name": "ROOT",
+              "context": 8,
+              "definition_entity": 5,
+              "formation_entity": 6,
+              "product_entity": 7
+            },
+            "ROOT/A": {
+              "id": "A",
+              "name": "A",
+              "context": 38,
+              "definition_entity": 35,
+              "formation_entity": 36,
+              "product_entity": 37
+            },
+            "ROOT/S1": {
+              "id": "S",
+              "name": "S",
+              "context": 387,
+              "definition_entity": 384,
+              "formation_entity": 385,
+              "product_entity": 386
+            },
+            "ROOT/S1/B": {
+              "id": "A",
+              "name": "A",
+              "context": 38,
+              "definition_entity": 35,
+              "formation_entity": 36,
+              "product_entity": 37
+            },
+            "ROOT/S2": {
+              "id": "S",
+              "name": "S",
+              "context": 387,
+              "definition_entity": 384,
+              "formation_entity": 385,
+              "product_entity": 386
+            },
+            "ROOT/S2/B": {
+              "id": "A",
+              "name": "A",
+              "context": 38,
+              "definition_entity": 35,
+              "formation_entity": 36,
+              "product_entity": 37
+            }
+          },
+          "partition": [
+            [
+              "ROOT"
+            ],
+            [
+              "ROOT/A",
+              "ROOT/S1/B",
+              "ROOT/S2/B"
+            ],
+            [
+              "ROOT/S1",
+              "ROOT/S2"
+            ]
+          ],
+          "leaf_bom": [
+            {
+              "paths": [
+                "ROOT/A",
+                "ROOT/S1/B",
+                "ROOT/S2/B"
+              ],
+              "quantity": 3
+            }
+          ]
+        },
+        "destination": {
+          "leaf_products": {
+            "ROOT/A": {
+              "id": "A",
+              "name": "A-display",
+              "context": 38,
+              "definition_entity": 35,
+              "formation_entity": 36,
+              "product_entity": 37
+            },
+            "ROOT/S1/B": {
+              "id": "A",
+              "name": "A-display",
+              "context": 38,
+              "definition_entity": 35,
+              "formation_entity": 36,
+              "product_entity": 37
+            },
+            "ROOT/S2/B": {
+              "id": "A",
+              "name": "A-display",
+              "context": 38,
+              "definition_entity": 35,
+              "formation_entity": 36,
+              "product_entity": 37
+            }
+          },
+          "all_products": {
+            "ROOT": {
+              "id": "ROOT",
+              "name": "ROOT",
+              "context": 8,
+              "definition_entity": 5,
+              "formation_entity": 6,
+              "product_entity": 7
+            },
+            "ROOT/A": {
+              "id": "A",
+              "name": "A-display",
+              "context": 38,
+              "definition_entity": 35,
+              "formation_entity": 36,
+              "product_entity": 37
+            },
+            "ROOT/S1": {
+              "id": "S-local",
+              "name": "S-local",
+              "context": 387,
+              "definition_entity": 434,
+              "formation_entity": 435,
+              "product_entity": 436
+            },
+            "ROOT/S1/B": {
+              "id": "A",
+              "name": "A-display",
+              "context": 38,
+              "definition_entity": 35,
+              "formation_entity": 36,
+              "product_entity": 37
+            },
+            "ROOT/S2": {
+              "id": "S",
+              "name": "S",
+              "context": 387,
+              "definition_entity": 384,
+              "formation_entity": 385,
+              "product_entity": 386
+            },
+            "ROOT/S2/B": {
+              "id": "A",
+              "name": "A-display",
+              "context": 38,
+              "definition_entity": 35,
+              "formation_entity": 36,
+              "product_entity": 37
+            }
+          },
+          "partition": [
+            [
+              "ROOT"
+            ],
+            [
+              "ROOT/A",
+              "ROOT/S1/B",
+              "ROOT/S2/B"
+            ],
+            [
+              "ROOT/S1"
+            ],
+            [
+              "ROOT/S2"
+            ]
+          ],
+          "leaf_bom": [
+            {
+              "paths": [
+                "ROOT/A",
+                "ROOT/S1/B",
+                "ROOT/S2/B"
+              ],
+              "quantity": 3
+            }
+          ]
+        },
+        "id_before": {
+          "ROOT/A": "A",
+          "ROOT/S1/B": "A",
+          "ROOT/S2/B": "A"
+        },
+        "id_after": {
+          "ROOT/A": "A",
+          "ROOT/S1/B": "A",
+          "ROOT/S2/B": "A"
+        },
+        "display_name_changes": {
+          "ROOT/A": "A-display",
+          "ROOT/S1/B": "A-display",
+          "ROOT/S2/B": "A-display"
+        },
+        "explicit_display_permission": {
+          "ROOT/A": "A-display",
+          "ROOT/S1/B": "A-display",
+          "ROOT/S2/B": "A-display"
+        }
+      },
+      "new_partial_display_permission": {
+        "status": "FAIL",
+        "checks": {
+          "paths": true,
+          "quantity": true,
+          "placement": true,
+          "exact_authorized_definition_partition": true,
+          "source_pre_partition": true,
+          "leaf_bom_unchanged": true,
+          "geometry": true,
+          "leaf_product_id_preserved": true,
+          "leaf_product_display_name_within_contract": false
+        },
+        "source": {
+          "leaf_products": {
+            "ROOT/A": {
+              "id": "A",
+              "name": "A",
+              "context": 38,
+              "definition_entity": 35,
+              "formation_entity": 36,
+              "product_entity": 37
+            },
+            "ROOT/S1/B": {
+              "id": "A",
+              "name": "A",
+              "context": 38,
+              "definition_entity": 35,
+              "formation_entity": 36,
+              "product_entity": 37
+            },
+            "ROOT/S2/B": {
+              "id": "A",
+              "name": "A",
+              "context": 38,
+              "definition_entity": 35,
+              "formation_entity": 36,
+              "product_entity": 37
+            }
+          },
+          "all_products": {
+            "ROOT": {
+              "id": "ROOT",
+              "name": "ROOT",
+              "context": 8,
+              "definition_entity": 5,
+              "formation_entity": 6,
+              "product_entity": 7
+            },
+            "ROOT/A": {
+              "id": "A",
+              "name": "A",
+              "context": 38,
+              "definition_entity": 35,
+              "formation_entity": 36,
+              "product_entity": 37
+            },
+            "ROOT/S1": {
+              "id": "S",
+              "name": "S",
+              "context": 387,
+              "definition_entity": 384,
+              "formation_entity": 385,
+              "product_entity": 386
+            },
+            "ROOT/S1/B": {
+              "id": "A",
+              "name": "A",
+              "context": 38,
+              "definition_entity": 35,
+              "formation_entity": 36,
+              "product_entity": 37
+            },
+            "ROOT/S2": {
+              "id": "S",
+              "name": "S",
+              "context": 387,
+              "definition_entity": 384,
+              "formation_entity": 385,
+              "product_entity": 386
+            },
+            "ROOT/S2/B": {
+              "id": "A",
+              "name": "A",
+              "context": 38,
+              "definition_entity": 35,
+              "formation_entity": 36,
+              "product_entity": 37
+            }
+          },
+          "partition": [
+            [
+              "ROOT"
+            ],
+            [
+              "ROOT/A",
+              "ROOT/S1/B",
+              "ROOT/S2/B"
+            ],
+            [
+              "ROOT/S1",
+              "ROOT/S2"
+            ]
+          ],
+          "leaf_bom": [
+            {
+              "paths": [
+                "ROOT/A",
+                "ROOT/S1/B",
+                "ROOT/S2/B"
+              ],
+              "quantity": 3
+            }
+          ]
+        },
+        "destination": {
+          "leaf_products": {
+            "ROOT/A": {
+              "id": "A",
+              "name": "A-display",
+              "context": 38,
+              "definition_entity": 35,
+              "formation_entity": 36,
+              "product_entity": 37
+            },
+            "ROOT/S1/B": {
+              "id": "A",
+              "name": "A-display",
+              "context": 38,
+              "definition_entity": 35,
+              "formation_entity": 36,
+              "product_entity": 37
+            },
+            "ROOT/S2/B": {
+              "id": "A",
+              "name": "A-display",
+              "context": 38,
+              "definition_entity": 35,
+              "formation_entity": 36,
+              "product_entity": 37
+            }
+          },
+          "all_products": {
+            "ROOT": {
+              "id": "ROOT",
+              "name": "ROOT",
+              "context": 8,
+              "definition_entity": 5,
+              "formation_entity": 6,
+              "product_entity": 7
+            },
+            "ROOT/A": {
+              "id": "A",
+              "name": "A-display",
+              "context": 38,
+              "definition_entity": 35,
+              "formation_entity": 36,
+              "product_entity": 37
+            },
+            "ROOT/S1": {
+              "id": "S-local",
+              "name": "S-local",
+              "context": 387,
+              "definition_entity": 434,
+              "formation_entity": 435,
+              "product_entity": 436
+            },
+            "ROOT/S1/B": {
+              "id": "A",
+              "name": "A-display",
+              "context": 38,
+              "definition_entity": 35,
+              "formation_entity": 36,
+              "product_entity": 37
+            },
+            "ROOT/S2": {
+              "id": "S",
+              "name": "S",
+              "context": 387,
+              "definition_entity": 384,
+              "formation_entity": 385,
+              "product_entity": 386
+            },
+            "ROOT/S2/B": {
+              "id": "A",
+              "name": "A-display",
+              "context": 38,
+              "definition_entity": 35,
+              "formation_entity": 36,
+              "product_entity": 37
+            }
+          },
+          "partition": [
+            [
+              "ROOT"
+            ],
+            [
+              "ROOT/A",
+              "ROOT/S1/B",
+              "ROOT/S2/B"
+            ],
+            [
+              "ROOT/S1"
+            ],
+            [
+              "ROOT/S2"
+            ]
+          ],
+          "leaf_bom": [
+            {
+              "paths": [
+                "ROOT/A",
+                "ROOT/S1/B",
+                "ROOT/S2/B"
+              ],
+              "quantity": 3
+            }
+          ]
+        },
+        "id_before": {
+          "ROOT/A": "A",
+          "ROOT/S1/B": "A",
+          "ROOT/S2/B": "A"
+        },
+        "id_after": {
+          "ROOT/A": "A",
+          "ROOT/S1/B": "A",
+          "ROOT/S2/B": "A"
+        },
+        "display_name_changes": {
+          "ROOT/A": "A-display",
+          "ROOT/S1/B": "A-display",
+          "ROOT/S2/B": "A-display"
+        },
+        "explicit_display_permission": {
+          "ROOT/S1/B": "A-display"
+        }
+      }
+    },
+    "renumber-positive": {
+      "sha256": "acf3b74bbbe245e4f90223591e1eee7356974d5835144c31d35d12340d8b0d4a",
+      "geometry": {
+        "pass": true,
+        "backend": "ocp",
+        "environment": {
+          "cadquery": "2.7.0",
+          "ocp": "7.8.1.1"
+        },
+        "solids": [
+          {
+            "center": [
+              4.999999999999999,
+              2.0,
+              1.0
+            ],
+            "bounds": [
+              0.0,
+              0.0,
+              0.0,
+              10.0,
+              4.0,
+              2.0
+            ],
+            "volume": 79.99999999999999,
+            "valid": true
+          },
+          {
+            "center": [
+              38.0,
+              28.0,
+              1.0000000000000002
+            ],
+            "bounds": [
+              36.0,
+              23.0,
+              0.0,
+              40.0,
+              33.0,
+              2.0
+            ],
+            "volume": 79.99999999999999,
+            "valid": true
+          },
+          {
+            "center": [
+              82.0,
+              35.0,
+              1.0000000000000002
+            ],
+            "bounds": [
+              80.0,
+              30.0,
+              0.0,
+              84.0,
+              40.0,
+              2.0
+            ],
+            "volume": 79.99999999999999,
+            "valid": true
+          }
+        ],
+        "total": 239.99999999999994
+      },
+      "old": {
+        "status": "PASS_STRUCTURE_ONLY",
+        "checks": {
+          "paths": true,
+          "quantity": true,
+          "placement": true,
+          "exact_authorized_definition_partition": true,
+          "source_pre_partition": true,
+          "leaf_bom_unchanged": true
+        }
+      },
+      "new": {
+        "status": "PASS",
+        "checks": {
+          "paths": true,
+          "quantity": true,
+          "placement": true,
+          "exact_authorized_definition_partition": true,
+          "source_pre_partition": true,
+          "leaf_bom_unchanged": true,
+          "geometry": true,
+          "leaf_product_id_preserved": true,
+          "leaf_product_display_name_within_contract": true
+        },
+        "source": {
+          "leaf_products": {
+            "ROOT/A": {
+              "id": "A",
+              "name": "A",
+              "context": 38,
+              "definition_entity": 35,
+              "formation_entity": 36,
+              "product_entity": 37
+            },
+            "ROOT/S1/B": {
+              "id": "A",
+              "name": "A",
+              "context": 38,
+              "definition_entity": 35,
+              "formation_entity": 36,
+              "product_entity": 37
+            },
+            "ROOT/S2/B": {
+              "id": "A",
+              "name": "A",
+              "context": 38,
+              "definition_entity": 35,
+              "formation_entity": 36,
+              "product_entity": 37
+            }
+          },
+          "all_products": {
+            "ROOT": {
+              "id": "ROOT",
+              "name": "ROOT",
+              "context": 8,
+              "definition_entity": 5,
+              "formation_entity": 6,
+              "product_entity": 7
+            },
+            "ROOT/A": {
+              "id": "A",
+              "name": "A",
+              "context": 38,
+              "definition_entity": 35,
+              "formation_entity": 36,
+              "product_entity": 37
+            },
+            "ROOT/S1": {
+              "id": "S",
+              "name": "S",
+              "context": 387,
+              "definition_entity": 384,
+              "formation_entity": 385,
+              "product_entity": 386
+            },
+            "ROOT/S1/B": {
+              "id": "A",
+              "name": "A",
+              "context": 38,
+              "definition_entity": 35,
+              "formation_entity": 36,
+              "product_entity": 37
+            },
+            "ROOT/S2": {
+              "id": "S",
+              "name": "S",
+              "context": 387,
+              "definition_entity": 384,
+              "formation_entity": 385,
+              "product_entity": 386
+            },
+            "ROOT/S2/B": {
+              "id": "A",
+              "name": "A",
+              "context": 38,
+              "definition_entity": 35,
+              "formation_entity": 36,
+              "product_entity": 37
+            }
+          },
+          "partition": [
+            [
+              "ROOT"
+            ],
+            [
+              "ROOT/A",
+              "ROOT/S1/B",
+              "ROOT/S2/B"
+            ],
+            [
+              "ROOT/S1",
+              "ROOT/S2"
+            ]
+          ],
+          "leaf_bom": [
+            {
+              "paths": [
+                "ROOT/A",
+                "ROOT/S1/B",
+                "ROOT/S2/B"
+              ],
+              "quantity": 3
+            }
+          ]
+        },
+        "destination": {
+          "leaf_products": {
+            "ROOT/A": {
+              "id": "A",
+              "name": "A",
+              "context": 1038,
+              "definition_entity": 1035,
+              "formation_entity": 1036,
+              "product_entity": 1037
+            },
+            "ROOT/S1/B": {
+              "id": "A",
+              "name": "A",
+              "context": 1038,
+              "definition_entity": 1035,
+              "formation_entity": 1036,
+              "product_entity": 1037
+            },
+            "ROOT/S2/B": {
+              "id": "A",
+              "name": "A",
+              "context": 1038,
+              "definition_entity": 1035,
+              "formation_entity": 1036,
+              "product_entity": 1037
+            }
+          },
+          "all_products": {
+            "ROOT": {
+              "id": "ROOT",
+              "name": "ROOT",
+              "context": 1008,
+              "definition_entity": 1005,
+              "formation_entity": 1006,
+              "product_entity": 1007
+            },
+            "ROOT/A": {
+              "id": "A",
+              "name": "A",
+              "context": 1038,
+              "definition_entity": 1035,
+              "formation_entity": 1036,
+              "product_entity": 1037
+            },
+            "ROOT/S1": {
+              "id": "S-local",
+              "name": "S-local",
+              "context": 1387,
+              "definition_entity": 1434,
+              "formation_entity": 1435,
+              "product_entity": 1436
+            },
+            "ROOT/S1/B": {
+              "id": "A",
+              "name": "A",
+              "context": 1038,
+              "definition_entity": 1035,
+              "formation_entity": 1036,
+              "product_entity": 1037
+            },
+            "ROOT/S2": {
+              "id": "S",
+              "name": "S",
+              "context": 1387,
+              "definition_entity": 1384,
+              "formation_entity": 1385,
+              "product_entity": 1386
+            },
+            "ROOT/S2/B": {
+              "id": "A",
+              "name": "A",
+              "context": 1038,
+              "definition_entity": 1035,
+              "formation_entity": 1036,
+              "product_entity": 1037
+            }
+          },
+          "partition": [
+            [
+              "ROOT"
+            ],
+            [
+              "ROOT/A",
+              "ROOT/S1/B",
+              "ROOT/S2/B"
+            ],
+            [
+              "ROOT/S1"
+            ],
+            [
+              "ROOT/S2"
+            ]
+          ],
+          "leaf_bom": [
+            {
+              "paths": [
+                "ROOT/A",
+                "ROOT/S1/B",
+                "ROOT/S2/B"
+              ],
+              "quantity": 3
+            }
+          ]
+        },
+        "id_before": {
+          "ROOT/A": "A",
+          "ROOT/S1/B": "A",
+          "ROOT/S2/B": "A"
+        },
+        "id_after": {
+          "ROOT/A": "A",
+          "ROOT/S1/B": "A",
+          "ROOT/S2/B": "A"
+        },
+        "display_name_changes": {},
+        "explicit_display_permission": {}
+      }
+    }
+  },
+  "assertions": {
+    "original-positive-old-and-new-pass": true,
+    "old-both-change-false-accept": true,
+    "new-both-change-rejects-id": true,
+    "legacy-equal-name-assumption-incomplete-id-only": true,
+    "legacy-equal-name-assumption-incomplete-name-only": true,
+    "id-only-rejected-with-name-unchanged": true,
+    "name-only-id-preserved-but-unapproved-name-rejected": true,
+    "explicit-name-only-three-paths-pass": true,
+    "partial-name-permission-rejected": true,
+    "all-three-variants-geometry-structure-retained": true,
+    "leaf-copy-still-rejected": true,
+    "renumbered-entities-do-not-change-product-id": true,
+    "all-prior-input-bytes-unchanged": true
+  },
+  "limits": "fixed ASCII AP214 fixtures, bounded Product.id and name tokens; no global business identity outside fixed contract; no native write, no general parser or schema validation"
+}
