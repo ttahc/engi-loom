@@ -1,0 +1,561 @@
+{
+  "original_zip_sha256": "d781062ba513b54a08fff283b924d307d71da723c090a284df586cdf7f0eb2d8",
+  "original_member_sha256": {
+    "inventory.csv": "cc0c7a9a2d543c87d8e1b2d54cecc154aeb62691d47f3700b9e6a7b7b622b2cd",
+    "section.dxf": "1a2d9f8fa06a2f80d17afc522bf18063a9fc5492aa7b02c272ac7979d8554079",
+    "assembly.step": "fff2ff740fb77aded6b26d202880d2682ca68a4ade027896c5fea2979ad476c2",
+    "speaker_adapter.step": "4695014cf4eb6fb06d8489ba42846fc60c47a1deb021f498316c3eb71b8bd259",
+    "NOTICE.txt": "46ae0b4f524af8fda9c53c198b31e27f2a6752c76a0b8cd072304723524c7f63",
+    "LICENSE-CERN-OHL-P-2.0": "6e471d647db50527d0c75ee5f1a55a74012ab177c73282bef0bdc7f6562b7ded"
+  },
+  "cases": {
+    "original": {
+      "old_status": "PASS",
+      "new_status": "PASS",
+      "display": {
+        "status": "PASS",
+        "actual_measurement_mm": 0.8,
+        "dimtype": 0,
+        "layer": "INSPECTION",
+        "declared_text": {
+          "status": "PASS",
+          "raw": "<>",
+          "mode": "default actual measurement"
+        },
+        "associated_block": "*D1",
+        "stored_texts": [
+          {
+            "entity_type": "MTEXT",
+            "raw": "0,8",
+            "plain": "0,8"
+          }
+        ],
+        "stored_display": {
+          "status": "PASS",
+          "raw": "0,8",
+          "value_mm": "0.8",
+          "reason": null
+        }
+      },
+      "section_sha256": "1a2d9f8fa06a2f80d17afc522bf18063a9fc5492aa7b02c272ac7979d8554079",
+      "old_geometry_checks": {
+        "actual_single_label": true,
+        "valid_speaker": true,
+        "floor_z_area": true,
+        "same_outer_envelope": true,
+        "delta_volume": true,
+        "no_lost_material": true,
+        "exact_added_volume": true,
+        "delta_footprint": true,
+        "no_added_intersection": true,
+        "selected_paths_only": true,
+        "raw_occurrence_names": true,
+        "spacer_placement": true,
+        "spacer_geometry": true,
+        "speaker_adapter_placement": true,
+        "speaker_adapter_geometry": true,
+        "derived_inventory_matches_assembly_and_part_bytes": true,
+        "drawing_audit": true,
+        "drawing_units_mm": true,
+        "drawing_actual_section_lines": true,
+        "drawing_actual_dimension": true,
+        "license_notice_present": true
+      },
+      "wall_s": 12.931613
+    },
+    "explicit-wrong": {
+      "old_status": "PASS",
+      "new_status": "FAIL",
+      "display": {
+        "status": "FAIL",
+        "actual_measurement_mm": 0.8,
+        "dimtype": 0,
+        "layer": "INSPECTION",
+        "declared_text": {
+          "status": "FAIL",
+          "raw": "0.6",
+          "value_mm": "0.6",
+          "reason": "known wrong decimal display"
+        },
+        "associated_block": "*D2",
+        "stored_texts": [
+          {
+            "entity_type": "MTEXT",
+            "raw": "0.6",
+            "plain": "0.6"
+          }
+        ],
+        "stored_display": {
+          "status": "FAIL",
+          "raw": "0.6",
+          "value_mm": "0.6",
+          "reason": "known wrong decimal display"
+        }
+      },
+      "section_sha256": "b58a253a3d439f6fe0c4a95fbd237e3102358c9e759fc219dd369a1665c18ff6",
+      "old_geometry_checks": {
+        "actual_single_label": true,
+        "valid_speaker": true,
+        "floor_z_area": true,
+        "same_outer_envelope": true,
+        "delta_volume": true,
+        "no_lost_material": true,
+        "exact_added_volume": true,
+        "delta_footprint": true,
+        "no_added_intersection": true,
+        "selected_paths_only": true,
+        "raw_occurrence_names": true,
+        "spacer_placement": true,
+        "spacer_geometry": true,
+        "speaker_adapter_placement": true,
+        "speaker_adapter_geometry": true,
+        "derived_inventory_matches_assembly_and_part_bytes": true,
+        "drawing_audit": true,
+        "drawing_units_mm": true,
+        "drawing_actual_section_lines": true,
+        "drawing_actual_dimension": true,
+        "license_notice_present": true
+      },
+      "wall_s": 19.959081
+    },
+    "stored-wrong": {
+      "old_status": "PASS",
+      "new_status": "FAIL",
+      "display": {
+        "status": "FAIL",
+        "actual_measurement_mm": 0.8,
+        "dimtype": 0,
+        "layer": "INSPECTION",
+        "declared_text": {
+          "status": "PASS",
+          "raw": "<>",
+          "mode": "default actual measurement"
+        },
+        "associated_block": "*D1",
+        "stored_texts": [
+          {
+            "entity_type": "MTEXT",
+            "raw": "0.6",
+            "plain": "0.6"
+          }
+        ],
+        "stored_display": {
+          "status": "FAIL",
+          "raw": "0.6",
+          "value_mm": "0.6",
+          "reason": "known wrong decimal display"
+        }
+      },
+      "section_sha256": "7874f497c3037019d61391f429de0a0ddb881e36645e56eaef24558d640f274e",
+      "old_geometry_checks": {
+        "actual_single_label": true,
+        "valid_speaker": true,
+        "floor_z_area": true,
+        "same_outer_envelope": true,
+        "delta_volume": true,
+        "no_lost_material": true,
+        "exact_added_volume": true,
+        "delta_footprint": true,
+        "no_added_intersection": true,
+        "selected_paths_only": true,
+        "raw_occurrence_names": true,
+        "spacer_placement": true,
+        "spacer_geometry": true,
+        "speaker_adapter_placement": true,
+        "speaker_adapter_geometry": true,
+        "derived_inventory_matches_assembly_and_part_bytes": true,
+        "drawing_audit": true,
+        "drawing_units_mm": true,
+        "drawing_actual_section_lines": true,
+        "drawing_actual_dimension": true,
+        "license_notice_present": true
+      },
+      "wall_s": 16.581132
+    },
+    "explicit-equivalent": {
+      "old_status": "PASS",
+      "new_status": "PASS",
+      "display": {
+        "status": "PASS",
+        "actual_measurement_mm": 0.8,
+        "dimtype": 0,
+        "layer": "INSPECTION",
+        "declared_text": {
+          "status": "PASS",
+          "raw": "0.80",
+          "value_mm": "0.80",
+          "reason": null
+        },
+        "associated_block": "*D2",
+        "stored_texts": [
+          {
+            "entity_type": "MTEXT",
+            "raw": "0.80",
+            "plain": "0.80"
+          }
+        ],
+        "stored_display": {
+          "status": "PASS",
+          "raw": "0.80",
+          "value_mm": "0.80",
+          "reason": null
+        }
+      },
+      "section_sha256": "aaa3fc49e9a85190a41327cc6d50763123c81daef1ffd09a68db83ab5062f3b1",
+      "old_geometry_checks": {
+        "actual_single_label": true,
+        "valid_speaker": true,
+        "floor_z_area": true,
+        "same_outer_envelope": true,
+        "delta_volume": true,
+        "no_lost_material": true,
+        "exact_added_volume": true,
+        "delta_footprint": true,
+        "no_added_intersection": true,
+        "selected_paths_only": true,
+        "raw_occurrence_names": true,
+        "spacer_placement": true,
+        "spacer_geometry": true,
+        "speaker_adapter_placement": true,
+        "speaker_adapter_geometry": true,
+        "derived_inventory_matches_assembly_and_part_bytes": true,
+        "drawing_audit": true,
+        "drawing_units_mm": true,
+        "drawing_actual_section_lines": true,
+        "drawing_actual_dimension": true,
+        "license_notice_present": true
+      },
+      "wall_s": 13.553987
+    },
+    "stored-equivalent": {
+      "old_status": "PASS",
+      "new_status": "PASS",
+      "display": {
+        "status": "PASS",
+        "actual_measurement_mm": 0.8,
+        "dimtype": 0,
+        "layer": "INSPECTION",
+        "declared_text": {
+          "status": "PASS",
+          "raw": "<>",
+          "mode": "default actual measurement"
+        },
+        "associated_block": "*D1",
+        "stored_texts": [
+          {
+            "entity_type": "MTEXT",
+            "raw": "0,80",
+            "plain": "0,80"
+          }
+        ],
+        "stored_display": {
+          "status": "PASS",
+          "raw": "0,80",
+          "value_mm": "0.80",
+          "reason": null
+        }
+      },
+      "section_sha256": "908582ed30363ce86bd700aad42502e774fd6cd35ad8da343b29c468033a498f",
+      "old_geometry_checks": {
+        "actual_single_label": true,
+        "valid_speaker": true,
+        "floor_z_area": true,
+        "same_outer_envelope": true,
+        "delta_volume": true,
+        "no_lost_material": true,
+        "exact_added_volume": true,
+        "delta_footprint": true,
+        "no_added_intersection": true,
+        "selected_paths_only": true,
+        "raw_occurrence_names": true,
+        "spacer_placement": true,
+        "spacer_geometry": true,
+        "speaker_adapter_placement": true,
+        "speaker_adapter_geometry": true,
+        "derived_inventory_matches_assembly_and_part_bytes": true,
+        "drawing_audit": true,
+        "drawing_units_mm": true,
+        "drawing_actual_section_lines": true,
+        "drawing_actual_dimension": true,
+        "license_notice_present": true
+      },
+      "wall_s": 14.808692
+    },
+    "unknown-format": {
+      "old_status": "PASS",
+      "new_status": "INCOMPLETE",
+      "display": {
+        "status": "INCOMPLETE",
+        "actual_measurement_mm": 0.8,
+        "dimtype": 0,
+        "layer": "INSPECTION",
+        "declared_text": {
+          "status": "PASS",
+          "raw": "<>",
+          "mode": "default actual measurement"
+        },
+        "associated_block": "*D1",
+        "stored_texts": [
+          {
+            "entity_type": "MTEXT",
+            "raw": "0.8 mm",
+            "plain": "0.8 mm"
+          }
+        ],
+        "stored_display": {
+          "status": "INCOMPLETE",
+          "raw": "0.8 mm",
+          "reason": "unsupported plain decimal grammar"
+        }
+      },
+      "section_sha256": "df57ed9f529cd13e116f520d17a4191c1de24cb95f0b2c2bb04b7f126b013d79",
+      "old_geometry_checks": {
+        "actual_single_label": true,
+        "valid_speaker": true,
+        "floor_z_area": true,
+        "same_outer_envelope": true,
+        "delta_volume": true,
+        "no_lost_material": true,
+        "exact_added_volume": true,
+        "delta_footprint": true,
+        "no_added_intersection": true,
+        "selected_paths_only": true,
+        "raw_occurrence_names": true,
+        "spacer_placement": true,
+        "spacer_geometry": true,
+        "speaker_adapter_placement": true,
+        "speaker_adapter_geometry": true,
+        "derived_inventory_matches_assembly_and_part_bytes": true,
+        "drawing_audit": true,
+        "drawing_units_mm": true,
+        "drawing_actual_section_lines": true,
+        "drawing_actual_dimension": true,
+        "license_notice_present": true
+      },
+      "wall_s": 15.018582
+    },
+    "missing-text": {
+      "old_status": "PASS",
+      "new_status": "INCOMPLETE",
+      "display": {
+        "status": "INCOMPLETE",
+        "actual_measurement_mm": 0.8,
+        "dimtype": 0,
+        "layer": "INSPECTION",
+        "declared_text": {
+          "status": "PASS",
+          "raw": "<>",
+          "mode": "default actual measurement"
+        },
+        "associated_block": "*D1",
+        "stored_texts": [],
+        "stored_display": {
+          "status": "INCOMPLETE",
+          "reason": "expected exactly one associated text entity"
+        }
+      },
+      "section_sha256": "ea1d2754c5565b25b6bb45ae4bcdf526f7cd418ddf4114cf56fc80b005831d7b",
+      "old_geometry_checks": {
+        "actual_single_label": true,
+        "valid_speaker": true,
+        "floor_z_area": true,
+        "same_outer_envelope": true,
+        "delta_volume": true,
+        "no_lost_material": true,
+        "exact_added_volume": true,
+        "delta_footprint": true,
+        "no_added_intersection": true,
+        "selected_paths_only": true,
+        "raw_occurrence_names": true,
+        "spacer_placement": true,
+        "spacer_geometry": true,
+        "speaker_adapter_placement": true,
+        "speaker_adapter_geometry": true,
+        "derived_inventory_matches_assembly_and_part_bytes": true,
+        "drawing_audit": true,
+        "drawing_units_mm": true,
+        "drawing_actual_section_lines": true,
+        "drawing_actual_dimension": true,
+        "license_notice_present": true
+      },
+      "wall_s": 12.684459
+    },
+    "old-stale-section": {
+      "old_status": "FAIL",
+      "new_status": "FAIL",
+      "display": {
+        "status": "FAIL",
+        "actual_measurement_mm": 0.6,
+        "dimtype": 0,
+        "layer": "INSPECTION",
+        "declared_text": {
+          "status": "PASS",
+          "raw": "<>",
+          "mode": "default actual measurement"
+        },
+        "associated_block": "*D1",
+        "stored_texts": [
+          {
+            "entity_type": "MTEXT",
+            "raw": "0,6",
+            "plain": "0,6"
+          }
+        ],
+        "stored_display": {
+          "status": "FAIL",
+          "raw": "0,6",
+          "value_mm": "0.6",
+          "reason": "known wrong decimal display"
+        }
+      },
+      "section_sha256": "f25ba1115351514ed481fafab2d108156d19caf0c5bcdc7aa760145c15e99d51",
+      "old_geometry_checks": {
+        "actual_single_label": true,
+        "valid_speaker": true,
+        "floor_z_area": true,
+        "same_outer_envelope": true,
+        "delta_volume": true,
+        "no_lost_material": true,
+        "exact_added_volume": true,
+        "delta_footprint": true,
+        "no_added_intersection": true,
+        "selected_paths_only": true,
+        "raw_occurrence_names": true,
+        "spacer_placement": true,
+        "spacer_geometry": true,
+        "speaker_adapter_placement": true,
+        "speaker_adapter_geometry": true,
+        "derived_inventory_matches_assembly_and_part_bytes": true,
+        "drawing_audit": true,
+        "drawing_units_mm": true,
+        "drawing_actual_section_lines": false,
+        "drawing_actual_dimension": false,
+        "license_notice_present": true
+      },
+      "wall_s": 19.787235
+    },
+    "old-bom": {
+      "old_status": "FAIL",
+      "new_status": "FAIL",
+      "display": {
+        "status": "PASS",
+        "actual_measurement_mm": 0.8,
+        "dimtype": 0,
+        "layer": "INSPECTION",
+        "declared_text": {
+          "status": "PASS",
+          "raw": "<>",
+          "mode": "default actual measurement"
+        },
+        "associated_block": "*D1",
+        "stored_texts": [
+          {
+            "entity_type": "MTEXT",
+            "raw": "0,8",
+            "plain": "0,8"
+          }
+        ],
+        "stored_display": {
+          "status": "PASS",
+          "raw": "0,8",
+          "value_mm": "0.8",
+          "reason": null
+        }
+      },
+      "section_sha256": "1a2d9f8fa06a2f80d17afc522bf18063a9fc5492aa7b02c272ac7979d8554079",
+      "old_geometry_checks": {
+        "actual_single_label": true,
+        "valid_speaker": true,
+        "floor_z_area": true,
+        "same_outer_envelope": true,
+        "delta_volume": true,
+        "no_lost_material": true,
+        "exact_added_volume": true,
+        "delta_footprint": true,
+        "no_added_intersection": true,
+        "selected_paths_only": true,
+        "raw_occurrence_names": true,
+        "spacer_placement": true,
+        "spacer_geometry": true,
+        "speaker_adapter_placement": true,
+        "speaker_adapter_geometry": true,
+        "derived_inventory_matches_assembly_and_part_bytes": false,
+        "drawing_audit": true,
+        "drawing_units_mm": true,
+        "drawing_actual_section_lines": true,
+        "drawing_actual_dimension": true,
+        "license_notice_present": true
+      },
+      "wall_s": 13.014935
+    },
+    "old-placement": {
+      "old_status": "FAIL",
+      "new_status": "FAIL",
+      "display": {
+        "status": "PASS",
+        "actual_measurement_mm": 0.8,
+        "dimtype": 0,
+        "layer": "INSPECTION",
+        "declared_text": {
+          "status": "PASS",
+          "raw": "<>",
+          "mode": "default actual measurement"
+        },
+        "associated_block": "*D1",
+        "stored_texts": [
+          {
+            "entity_type": "MTEXT",
+            "raw": "0,8",
+            "plain": "0,8"
+          }
+        ],
+        "stored_display": {
+          "status": "PASS",
+          "raw": "0,8",
+          "value_mm": "0.8",
+          "reason": null
+        }
+      },
+      "section_sha256": "1a2d9f8fa06a2f80d17afc522bf18063a9fc5492aa7b02c272ac7979d8554079",
+      "old_geometry_checks": {
+        "actual_single_label": true,
+        "valid_speaker": true,
+        "floor_z_area": true,
+        "same_outer_envelope": true,
+        "delta_volume": true,
+        "no_lost_material": true,
+        "exact_added_volume": true,
+        "delta_footprint": true,
+        "no_added_intersection": true,
+        "selected_paths_only": true,
+        "raw_occurrence_names": true,
+        "spacer_placement": true,
+        "spacer_geometry": true,
+        "speaker_adapter_placement": false,
+        "speaker_adapter_geometry": true,
+        "derived_inventory_matches_assembly_and_part_bytes": true,
+        "drawing_audit": true,
+        "drawing_units_mm": true,
+        "drawing_actual_section_lines": true,
+        "drawing_actual_dimension": true,
+        "license_notice_present": true
+      },
+      "wall_s": 15.748435
+    }
+  },
+  "assertions": {
+    "actual_original_old_new_pass_decimal_comma": true,
+    "actual_two_historical_false_accepts": true,
+    "explicit_wrong_rejected": true,
+    "stored_wrong_rejected_with_live_default": true,
+    "equivalent_dot_and_comma_trailing_zero_pass": true,
+    "unsupported_format_not_misclassified": true,
+    "missing_stored_text_incomplete": true,
+    "old_stale_section_remains_rejected": true,
+    "old_bom_remains_rejected": true,
+    "old_placement_remains_rejected": true,
+    "source_archive_and_original_extracted_files_unchanged": true
+  },
+  "passed": 11,
+  "total": 11
+}
