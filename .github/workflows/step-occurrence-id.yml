@@ -1,0 +1,29 @@
+name: STEP occurrence ID evidence
+on:
+  push:
+    branches: [research/step-occurrence-id-v01]
+    paths:
+      - experiments/step-occurrence-id/**
+      - .github/workflows/step-occurrence-id.yml
+permissions:
+  contents: read
+jobs:
+  replay:
+    runs-on: ubuntu-24.04
+    timeout-minutes: 5
+    steps:
+      - uses: actions/checkout@de0fac2e4500dabe0009e67214ff5f5447ce83dd
+        with:
+          persist-credentials: false
+      - uses: actions/setup-python@a309ff8b426b58ec0e2a45f0f869d46889d02405
+        with:
+          python-version: '3.12.16'
+          architecture: x64
+      - run: |
+          python -m pip install --only-binary=:all: -r requirements-research.txt -r experiments/step-assembly-matched-contract/requirements-step.txt
+          python -m pip check
+      - working-directory: experiments/step-occurrence-id
+        run: |
+          python -B probe_occurrence.py --shared ../capability-route-contract/evidence/shared.step --split ../step-authorized-separation/evidence/split.step --leaf-copy ../step-authorized-separation/evidence/leaf-copy.step --product-negative ../leaf-product-identity/evidence/both-change.step --valid-context ../step-unit-context/evidence/valid-alternate-context.step --invalid-context ../step-unit-context/evidence/invalid-length-unit-as-context.step --step-tools ../step-assembly-matched-contract --capability-tools ../capability-route-contract --separation-tools ../step-authorized-separation --product-tools ../leaf-product-identity --unit-tools ../step-unit-context --geometry ocp --out ci-run
+          for f in usage-id-renumbered.step entity-renumbered.step entity-and-context-label-renumbered.step; do cmp "ci-run/$f" "evidence/$f"; done
+          cmp ci-run/results.json evidence/ocp-results.json

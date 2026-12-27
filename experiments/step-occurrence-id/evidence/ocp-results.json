@@ -1,0 +1,1379 @@
+{
+  "backend": "ocp",
+  "python": "3.12.16",
+  "ocp": "7.8.1.1",
+  "old_scope": "old structure comparator plus real OCP geometry and native load diagnostics; not full FreeCAD gate",
+  "source_hashes": {
+    "shared": "d7bb3b88a602a6fd655b3d2b5f0baec2da4c8442d6ba7e67572d163c8c5ce7f0",
+    "split": "c834f32a96efd1ee445eebe0fa2e7a0ffa67347d8337359dd0b82d7a02015c24",
+    "leaf-copy": "e09c4c776cc37469a1488690ecf48045a251f7d99fa2657d3d97e4ac3b1cb279",
+    "product-negative": "7d6ae31b1363729789c65cd66b3512d1ea53e93f83b54e254ece91c2b53952e7",
+    "valid-context": "1c03b6d72309edb2df6ad4fc8ee8272582d076784e245e6969adf5b1b4b490bc",
+    "invalid-context": "374aa906edc008439208d61d2c14260f7e54cfb9442ba55866432da3a930945f"
+  },
+  "verifier_blobs": {
+    "step_graph.py": "acb7c295430d62c3bc81e683fc31638b68d825c5",
+    "measure_freecad.py": "65bc3a529ff758f25c924ae2d7158d866bff57b0",
+    "run_capability.py": "18641d3f85b1594d85d01215ca37882fdc1f1371",
+    "run_separation.py": "81d662e40d31b83a2cbcf255a680128bcb49bfa4",
+    "probe_product_id.py": "e608ff2920cf967e370da45eaef48815b5b285f6",
+    "probe_units.py": "f279f37fdff24b96d4a2d0c91f8e08c9d71607c8"
+  },
+  "cases": {
+    "split": {
+      "sha256": "c834f32a96efd1ee445eebe0fa2e7a0ffa67347d8337359dd0b82d7a02015c24",
+      "old_status": "PASS_STRUCTURE_ONLY",
+      "product_status": "PASS",
+      "context_status": "PASS",
+      "native_load_diagnostics": {
+        "read_status": "IFSelect_ReturnStatus.IFSelect_RetDone",
+        "read_done": true,
+        "fails_only": "",
+        "all_diagnostics": "",
+        "confirmed_representation_context_type_error": false,
+        "unclassified_failure_diagnostics": false
+      },
+      "geometry": {
+        "pass": true,
+        "backend": "ocp",
+        "environment": {
+          "cadquery": "2.7.0",
+          "ocp": "7.8.1.1"
+        },
+        "solids": [
+          {
+            "center": [
+              4.999999999999999,
+              2.0,
+              1.0
+            ],
+            "bounds": [
+              0.0,
+              0.0,
+              0.0,
+              10.0,
+              4.0,
+              2.0
+            ],
+            "volume": 79.99999999999999,
+            "valid": true
+          },
+          {
+            "center": [
+              38.0,
+              28.0,
+              1.0000000000000002
+            ],
+            "bounds": [
+              36.0,
+              23.0,
+              0.0,
+              40.0,
+              33.0,
+              2.0
+            ],
+            "volume": 79.99999999999999,
+            "valid": true
+          },
+          {
+            "center": [
+              82.0,
+              35.0,
+              1.0000000000000002
+            ],
+            "bounds": [
+              80.0,
+              30.0,
+              0.0,
+              84.0,
+              40.0,
+              2.0
+            ],
+            "volume": 79.99999999999999,
+            "valid": true
+          }
+        ],
+        "total": 239.99999999999994
+      },
+      "bounded_quoted_label_adapter": null,
+      "prior_entry_exception": null,
+      "prior_checks": {
+        "paths": true,
+        "quantity": true,
+        "placement": true,
+        "exact_authorized_definition_partition": true,
+        "source_pre_partition": true,
+        "leaf_bom_unchanged": true,
+        "geometry": true,
+        "leaf_product_id_preserved": true,
+        "leaf_product_display_name_within_contract": true
+      },
+      "usage_gate": {
+        "status": "PASS",
+        "source": {
+          "ROOT/A": {
+            "usage_id": "4",
+            "entity": 380
+          },
+          "ROOT/S1": {
+            "usage_id": "6",
+            "entity": 403
+          },
+          "ROOT/S1/B": {
+            "usage_id": "5",
+            "entity": 409
+          },
+          "ROOT/S2": {
+            "usage_id": "8",
+            "entity": 431
+          },
+          "ROOT/S2/B": {
+            "usage_id": "5",
+            "entity": 409
+          }
+        },
+        "destination": {
+          "ROOT/A": {
+            "usage_id": "4",
+            "entity": 380
+          },
+          "ROOT/S1": {
+            "usage_id": "6",
+            "entity": 403
+          },
+          "ROOT/S1/B": {
+            "usage_id": "split-local-B",
+            "entity": 445
+          },
+          "ROOT/S2": {
+            "usage_id": "8",
+            "entity": 431
+          },
+          "ROOT/S2/B": {
+            "usage_id": "5",
+            "entity": 409
+          }
+        },
+        "observed_changes": {
+          "ROOT/S1/B": {
+            "from": "5",
+            "to": "split-local-B"
+          }
+        },
+        "authorized_changes": {
+          "ROOT/S1/B": {
+            "from": "5",
+            "to": "split-local-B"
+          }
+        }
+      },
+      "conditional_status": "PASS",
+      "without_usage_requirement": "PASS"
+    },
+    "leaf-copy": {
+      "sha256": "e09c4c776cc37469a1488690ecf48045a251f7d99fa2657d3d97e4ac3b1cb279",
+      "old_status": "FAIL_STRUCTURE_ONLY",
+      "product_status": "FAIL",
+      "context_status": "FAIL",
+      "native_load_diagnostics": {
+        "read_status": "IFSelect_ReturnStatus.IFSelect_RetDone",
+        "read_done": true,
+        "fails_only": "",
+        "all_diagnostics": "",
+        "confirmed_representation_context_type_error": false,
+        "unclassified_failure_diagnostics": false
+      },
+      "geometry": {
+        "pass": true,
+        "backend": "ocp",
+        "environment": {
+          "cadquery": "2.7.0",
+          "ocp": "7.8.1.1"
+        },
+        "solids": [
+          {
+            "center": [
+              4.999999999999999,
+              2.0,
+              1.0
+            ],
+            "bounds": [
+              0.0,
+              0.0,
+              0.0,
+              10.0,
+              4.0,
+              2.0
+            ],
+            "volume": 79.99999999999999,
+            "valid": true
+          },
+          {
+            "center": [
+              38.0,
+              28.0,
+              1.0000000000000002
+            ],
+            "bounds": [
+              36.0,
+              23.0,
+              0.0,
+              40.0,
+              33.0,
+              2.0
+            ],
+            "volume": 79.99999999999999,
+            "valid": true
+          },
+          {
+            "center": [
+              82.0,
+              35.0,
+              1.0000000000000002
+            ],
+            "bounds": [
+              80.0,
+              30.0,
+              0.0,
+              84.0,
+              40.0,
+              2.0
+            ],
+            "volume": 79.99999999999999,
+            "valid": true
+          }
+        ],
+        "total": 239.99999999999994
+      },
+      "bounded_quoted_label_adapter": null,
+      "prior_entry_exception": null,
+      "prior_checks": {
+        "paths": true,
+        "quantity": true,
+        "placement": true,
+        "exact_authorized_definition_partition": false,
+        "source_pre_partition": true,
+        "leaf_bom_unchanged": false,
+        "geometry": true,
+        "leaf_product_id_preserved": false,
+        "leaf_product_display_name_within_contract": false
+      },
+      "usage_gate": {
+        "status": "PASS",
+        "source": {
+          "ROOT/A": {
+            "usage_id": "4",
+            "entity": 380
+          },
+          "ROOT/S1": {
+            "usage_id": "6",
+            "entity": 403
+          },
+          "ROOT/S1/B": {
+            "usage_id": "5",
+            "entity": 409
+          },
+          "ROOT/S2": {
+            "usage_id": "8",
+            "entity": 431
+          },
+          "ROOT/S2/B": {
+            "usage_id": "5",
+            "entity": 409
+          }
+        },
+        "destination": {
+          "ROOT/A": {
+            "usage_id": "4",
+            "entity": 380
+          },
+          "ROOT/S1": {
+            "usage_id": "6",
+            "entity": 403
+          },
+          "ROOT/S1/B": {
+            "usage_id": "split-local-B",
+            "entity": 445
+          },
+          "ROOT/S2": {
+            "usage_id": "8",
+            "entity": 431
+          },
+          "ROOT/S2/B": {
+            "usage_id": "5",
+            "entity": 409
+          }
+        },
+        "observed_changes": {
+          "ROOT/S1/B": {
+            "from": "5",
+            "to": "split-local-B"
+          }
+        },
+        "authorized_changes": {
+          "ROOT/S1/B": {
+            "from": "5",
+            "to": "split-local-B"
+          }
+        }
+      },
+      "conditional_status": "FAIL",
+      "without_usage_requirement": "FAIL"
+    },
+    "product-negative": {
+      "sha256": "7d6ae31b1363729789c65cd66b3512d1ea53e93f83b54e254ece91c2b53952e7",
+      "old_status": "PASS_STRUCTURE_ONLY",
+      "product_status": "FAIL",
+      "context_status": "FAIL",
+      "native_load_diagnostics": {
+        "read_status": "IFSelect_ReturnStatus.IFSelect_RetDone",
+        "read_done": true,
+        "fails_only": "",
+        "all_diagnostics": "",
+        "confirmed_representation_context_type_error": false,
+        "unclassified_failure_diagnostics": false
+      },
+      "geometry": {
+        "pass": true,
+        "backend": "ocp",
+        "environment": {
+          "cadquery": "2.7.0",
+          "ocp": "7.8.1.1"
+        },
+        "solids": [
+          {
+            "center": [
+              4.999999999999999,
+              2.0,
+              1.0
+            ],
+            "bounds": [
+              0.0,
+              0.0,
+              0.0,
+              10.0,
+              4.0,
+              2.0
+            ],
+            "volume": 79.99999999999999,
+            "valid": true
+          },
+          {
+            "center": [
+              38.0,
+              28.0,
+              1.0000000000000002
+            ],
+            "bounds": [
+              36.0,
+              23.0,
+              0.0,
+              40.0,
+              33.0,
+              2.0
+            ],
+            "volume": 79.99999999999999,
+            "valid": true
+          },
+          {
+            "center": [
+              82.0,
+              35.0,
+              1.0000000000000002
+            ],
+            "bounds": [
+              80.0,
+              30.0,
+              0.0,
+              84.0,
+              40.0,
+              2.0
+            ],
+            "volume": 79.99999999999999,
+            "valid": true
+          }
+        ],
+        "total": 239.99999999999994
+      },
+      "bounded_quoted_label_adapter": null,
+      "prior_entry_exception": null,
+      "prior_checks": {
+        "paths": true,
+        "quantity": true,
+        "placement": true,
+        "exact_authorized_definition_partition": true,
+        "source_pre_partition": true,
+        "leaf_bom_unchanged": true,
+        "geometry": true,
+        "leaf_product_id_preserved": false,
+        "leaf_product_display_name_within_contract": false
+      },
+      "usage_gate": {
+        "status": "PASS",
+        "source": {
+          "ROOT/A": {
+            "usage_id": "4",
+            "entity": 380
+          },
+          "ROOT/S1": {
+            "usage_id": "6",
+            "entity": 403
+          },
+          "ROOT/S1/B": {
+            "usage_id": "5",
+            "entity": 409
+          },
+          "ROOT/S2": {
+            "usage_id": "8",
+            "entity": 431
+          },
+          "ROOT/S2/B": {
+            "usage_id": "5",
+            "entity": 409
+          }
+        },
+        "destination": {
+          "ROOT/A": {
+            "usage_id": "4",
+            "entity": 380
+          },
+          "ROOT/S1": {
+            "usage_id": "6",
+            "entity": 403
+          },
+          "ROOT/S1/B": {
+            "usage_id": "split-local-B",
+            "entity": 445
+          },
+          "ROOT/S2": {
+            "usage_id": "8",
+            "entity": 431
+          },
+          "ROOT/S2/B": {
+            "usage_id": "5",
+            "entity": 409
+          }
+        },
+        "observed_changes": {
+          "ROOT/S1/B": {
+            "from": "5",
+            "to": "split-local-B"
+          }
+        },
+        "authorized_changes": {
+          "ROOT/S1/B": {
+            "from": "5",
+            "to": "split-local-B"
+          }
+        }
+      },
+      "conditional_status": "FAIL",
+      "without_usage_requirement": "FAIL"
+    },
+    "valid-context": {
+      "sha256": "1c03b6d72309edb2df6ad4fc8ee8272582d076784e245e6969adf5b1b4b490bc",
+      "old_status": "PASS_STRUCTURE_ONLY",
+      "product_status": "PASS",
+      "context_status": "PASS",
+      "native_load_diagnostics": {
+        "read_status": "IFSelect_ReturnStatus.IFSelect_RetDone",
+        "read_done": true,
+        "fails_only": "",
+        "all_diagnostics": "",
+        "confirmed_representation_context_type_error": false,
+        "unclassified_failure_diagnostics": false
+      },
+      "geometry": {
+        "pass": true,
+        "backend": "ocp",
+        "environment": {
+          "cadquery": "2.7.0",
+          "ocp": "7.8.1.1"
+        },
+        "solids": [
+          {
+            "center": [
+              4.999999999999999,
+              2.0,
+              1.0
+            ],
+            "bounds": [
+              0.0,
+              0.0,
+              0.0,
+              10.0,
+              4.0,
+              2.0
+            ],
+            "volume": 79.99999999999999,
+            "valid": true
+          },
+          {
+            "center": [
+              38.0,
+              28.0,
+              1.0000000000000002
+            ],
+            "bounds": [
+              36.0,
+              23.0,
+              0.0,
+              40.0,
+              33.0,
+              2.0
+            ],
+            "volume": 79.99999999999999,
+            "valid": true
+          },
+          {
+            "center": [
+              82.0,
+              35.0,
+              1.0000000000000002
+            ],
+            "bounds": [
+              80.0,
+              30.0,
+              0.0,
+              84.0,
+              40.0,
+              2.0
+            ],
+            "volume": 79.99999999999999,
+            "valid": true
+          }
+        ],
+        "total": 239.99999999999994
+      },
+      "bounded_quoted_label_adapter": null,
+      "prior_entry_exception": null,
+      "prior_checks": {
+        "paths": true,
+        "quantity": true,
+        "placement": true,
+        "exact_authorized_definition_partition": true,
+        "source_pre_partition": true,
+        "leaf_bom_unchanged": true,
+        "geometry": true,
+        "leaf_product_id_preserved": true,
+        "leaf_product_display_name_within_contract": true
+      },
+      "usage_gate": {
+        "status": "PASS",
+        "source": {
+          "ROOT/A": {
+            "usage_id": "4",
+            "entity": 380
+          },
+          "ROOT/S1": {
+            "usage_id": "6",
+            "entity": 403
+          },
+          "ROOT/S1/B": {
+            "usage_id": "5",
+            "entity": 409
+          },
+          "ROOT/S2": {
+            "usage_id": "8",
+            "entity": 431
+          },
+          "ROOT/S2/B": {
+            "usage_id": "5",
+            "entity": 409
+          }
+        },
+        "destination": {
+          "ROOT/A": {
+            "usage_id": "4",
+            "entity": 380
+          },
+          "ROOT/S1": {
+            "usage_id": "6",
+            "entity": 403
+          },
+          "ROOT/S1/B": {
+            "usage_id": "split-local-B",
+            "entity": 445
+          },
+          "ROOT/S2": {
+            "usage_id": "8",
+            "entity": 431
+          },
+          "ROOT/S2/B": {
+            "usage_id": "5",
+            "entity": 409
+          }
+        },
+        "observed_changes": {
+          "ROOT/S1/B": {
+            "from": "5",
+            "to": "split-local-B"
+          }
+        },
+        "authorized_changes": {
+          "ROOT/S1/B": {
+            "from": "5",
+            "to": "split-local-B"
+          }
+        }
+      },
+      "conditional_status": "PASS",
+      "without_usage_requirement": "PASS"
+    },
+    "invalid-context": {
+      "sha256": "374aa906edc008439208d61d2c14260f7e54cfb9442ba55866432da3a930945f",
+      "old_status": "PASS_STRUCTURE_ONLY",
+      "product_status": "PASS",
+      "context_status": "FAIL",
+      "native_load_diagnostics": {
+        "read_status": "IFSelect_ReturnStatus.IFSelect_RetDone",
+        "read_done": true,
+        "fails_only": " **  Model Complete Check List  **\nCheck:1 -- Entity (n0:id) 420:#437   Type:SHAPE_REPRESENTATION\nParameter n0.3 (context_of_items) : Entity has illegal type\n",
+        "all_diagnostics": " **  Model Complete Check List  **\nCheck:1 -- Entity (n0:id) 420:#437   Type:SHAPE_REPRESENTATION\nParameter n0.3 (context_of_items) : Entity has illegal type\n",
+        "confirmed_representation_context_type_error": true,
+        "unclassified_failure_diagnostics": false
+      },
+      "geometry": {
+        "pass": true,
+        "backend": "ocp",
+        "environment": {
+          "cadquery": "2.7.0",
+          "ocp": "7.8.1.1"
+        },
+        "solids": [
+          {
+            "center": [
+              4.999999999999999,
+              2.0,
+              1.0
+            ],
+            "bounds": [
+              0.0,
+              0.0,
+              0.0,
+              10.0,
+              4.0,
+              2.0
+            ],
+            "volume": 79.99999999999999,
+            "valid": true
+          },
+          {
+            "center": [
+              38.0,
+              28.0,
+              1.0000000000000002
+            ],
+            "bounds": [
+              36.0,
+              23.0,
+              0.0,
+              40.0,
+              33.0,
+              2.0
+            ],
+            "volume": 79.99999999999999,
+            "valid": true
+          },
+          {
+            "center": [
+              82.0,
+              35.0,
+              1.0000000000000002
+            ],
+            "bounds": [
+              80.0,
+              30.0,
+              0.0,
+              84.0,
+              40.0,
+              2.0
+            ],
+            "volume": 79.99999999999999,
+            "valid": true
+          }
+        ],
+        "total": 239.99999999999994
+      },
+      "bounded_quoted_label_adapter": null,
+      "prior_entry_exception": null,
+      "prior_checks": {
+        "paths": true,
+        "quantity": true,
+        "placement": true,
+        "exact_authorized_definition_partition": true,
+        "source_pre_partition": true,
+        "leaf_bom_unchanged": true,
+        "geometry": true,
+        "leaf_product_id_preserved": true,
+        "leaf_product_display_name_within_contract": true
+      },
+      "usage_gate": {
+        "status": "PASS",
+        "source": {
+          "ROOT/A": {
+            "usage_id": "4",
+            "entity": 380
+          },
+          "ROOT/S1": {
+            "usage_id": "6",
+            "entity": 403
+          },
+          "ROOT/S1/B": {
+            "usage_id": "5",
+            "entity": 409
+          },
+          "ROOT/S2": {
+            "usage_id": "8",
+            "entity": 431
+          },
+          "ROOT/S2/B": {
+            "usage_id": "5",
+            "entity": 409
+          }
+        },
+        "destination": {
+          "ROOT/A": {
+            "usage_id": "4",
+            "entity": 380
+          },
+          "ROOT/S1": {
+            "usage_id": "6",
+            "entity": 403
+          },
+          "ROOT/S1/B": {
+            "usage_id": "split-local-B",
+            "entity": 445
+          },
+          "ROOT/S2": {
+            "usage_id": "8",
+            "entity": 431
+          },
+          "ROOT/S2/B": {
+            "usage_id": "5",
+            "entity": 409
+          }
+        },
+        "observed_changes": {
+          "ROOT/S1/B": {
+            "from": "5",
+            "to": "split-local-B"
+          }
+        },
+        "authorized_changes": {
+          "ROOT/S1/B": {
+            "from": "5",
+            "to": "split-local-B"
+          }
+        }
+      },
+      "conditional_status": "FAIL",
+      "without_usage_requirement": "FAIL"
+    },
+    "usage-id-renumbered": {
+      "sha256": "7192be7553decdc0dfbe699ea829a2106c35d0574f1af769c6158c3c14f98ae1",
+      "old_status": "PASS_STRUCTURE_ONLY",
+      "product_status": "PASS",
+      "context_status": "PASS",
+      "native_load_diagnostics": {
+        "read_status": "IFSelect_ReturnStatus.IFSelect_RetDone",
+        "read_done": true,
+        "fails_only": "",
+        "all_diagnostics": "",
+        "confirmed_representation_context_type_error": false,
+        "unclassified_failure_diagnostics": false
+      },
+      "geometry": {
+        "pass": true,
+        "backend": "ocp",
+        "environment": {
+          "cadquery": "2.7.0",
+          "ocp": "7.8.1.1"
+        },
+        "solids": [
+          {
+            "center": [
+              4.999999999999999,
+              2.0,
+              1.0
+            ],
+            "bounds": [
+              0.0,
+              0.0,
+              0.0,
+              10.0,
+              4.0,
+              2.0
+            ],
+            "volume": 79.99999999999999,
+            "valid": true
+          },
+          {
+            "center": [
+              38.0,
+              28.0,
+              1.0000000000000002
+            ],
+            "bounds": [
+              36.0,
+              23.0,
+              0.0,
+              40.0,
+              33.0,
+              2.0
+            ],
+            "volume": 79.99999999999999,
+            "valid": true
+          },
+          {
+            "center": [
+              82.0,
+              35.0,
+              1.0000000000000002
+            ],
+            "bounds": [
+              80.0,
+              30.0,
+              0.0,
+              84.0,
+              40.0,
+              2.0
+            ],
+            "volume": 79.99999999999999,
+            "valid": true
+          }
+        ],
+        "total": 239.99999999999994
+      },
+      "bounded_quoted_label_adapter": null,
+      "prior_entry_exception": null,
+      "prior_checks": {
+        "paths": true,
+        "quantity": true,
+        "placement": true,
+        "exact_authorized_definition_partition": true,
+        "source_pre_partition": true,
+        "leaf_bom_unchanged": true,
+        "geometry": true,
+        "leaf_product_id_preserved": true,
+        "leaf_product_display_name_within_contract": true
+      },
+      "usage_gate": {
+        "status": "FAIL",
+        "source": {
+          "ROOT/A": {
+            "usage_id": "4",
+            "entity": 380
+          },
+          "ROOT/S1": {
+            "usage_id": "6",
+            "entity": 403
+          },
+          "ROOT/S1/B": {
+            "usage_id": "5",
+            "entity": 409
+          },
+          "ROOT/S2": {
+            "usage_id": "8",
+            "entity": 431
+          },
+          "ROOT/S2/B": {
+            "usage_id": "5",
+            "entity": 409
+          }
+        },
+        "destination": {
+          "ROOT/A": {
+            "usage_id": "4",
+            "entity": 380
+          },
+          "ROOT/S1": {
+            "usage_id": "6",
+            "entity": 403
+          },
+          "ROOT/S1/B": {
+            "usage_id": "split-local-B",
+            "entity": 445
+          },
+          "ROOT/S2": {
+            "usage_id": "8-export-renumbered",
+            "entity": 431
+          },
+          "ROOT/S2/B": {
+            "usage_id": "5",
+            "entity": 409
+          }
+        },
+        "observed_changes": {
+          "ROOT/S1/B": {
+            "from": "5",
+            "to": "split-local-B"
+          },
+          "ROOT/S2": {
+            "from": "8",
+            "to": "8-export-renumbered"
+          }
+        },
+        "authorized_changes": {
+          "ROOT/S1/B": {
+            "from": "5",
+            "to": "split-local-B"
+          }
+        }
+      },
+      "conditional_status": "FAIL",
+      "without_usage_requirement": "PASS",
+      "explicit_exact_mapping": {
+        "status": "PASS",
+        "source": {
+          "ROOT/A": {
+            "usage_id": "4",
+            "entity": 380
+          },
+          "ROOT/S1": {
+            "usage_id": "6",
+            "entity": 403
+          },
+          "ROOT/S1/B": {
+            "usage_id": "5",
+            "entity": 409
+          },
+          "ROOT/S2": {
+            "usage_id": "8",
+            "entity": 431
+          },
+          "ROOT/S2/B": {
+            "usage_id": "5",
+            "entity": 409
+          }
+        },
+        "destination": {
+          "ROOT/A": {
+            "usage_id": "4",
+            "entity": 380
+          },
+          "ROOT/S1": {
+            "usage_id": "6",
+            "entity": 403
+          },
+          "ROOT/S1/B": {
+            "usage_id": "split-local-B",
+            "entity": 445
+          },
+          "ROOT/S2": {
+            "usage_id": "8-export-renumbered",
+            "entity": 431
+          },
+          "ROOT/S2/B": {
+            "usage_id": "5",
+            "entity": 409
+          }
+        },
+        "observed_changes": {
+          "ROOT/S1/B": {
+            "from": "5",
+            "to": "split-local-B"
+          },
+          "ROOT/S2": {
+            "from": "8",
+            "to": "8-export-renumbered"
+          }
+        },
+        "authorized_changes": {
+          "ROOT/S1/B": {
+            "from": "5",
+            "to": "split-local-B"
+          },
+          "ROOT/S2": {
+            "from": "8",
+            "to": "8-export-renumbered"
+          }
+        }
+      },
+      "wrong_mapping": {
+        "status": "FAIL",
+        "source": {
+          "ROOT/A": {
+            "usage_id": "4",
+            "entity": 380
+          },
+          "ROOT/S1": {
+            "usage_id": "6",
+            "entity": 403
+          },
+          "ROOT/S1/B": {
+            "usage_id": "5",
+            "entity": 409
+          },
+          "ROOT/S2": {
+            "usage_id": "8",
+            "entity": 431
+          },
+          "ROOT/S2/B": {
+            "usage_id": "5",
+            "entity": 409
+          }
+        },
+        "destination": {
+          "ROOT/A": {
+            "usage_id": "4",
+            "entity": 380
+          },
+          "ROOT/S1": {
+            "usage_id": "6",
+            "entity": 403
+          },
+          "ROOT/S1/B": {
+            "usage_id": "split-local-B",
+            "entity": 445
+          },
+          "ROOT/S2": {
+            "usage_id": "8-export-renumbered",
+            "entity": 431
+          },
+          "ROOT/S2/B": {
+            "usage_id": "5",
+            "entity": 409
+          }
+        },
+        "observed_changes": {
+          "ROOT/S1/B": {
+            "from": "5",
+            "to": "split-local-B"
+          },
+          "ROOT/S2": {
+            "from": "8",
+            "to": "8-export-renumbered"
+          }
+        },
+        "authorized_changes": {
+          "ROOT/S1/B": {
+            "from": "5",
+            "to": "split-local-B"
+          },
+          "ROOT/S2": {
+            "from": "8",
+            "to": "wrong"
+          }
+        }
+      }
+    },
+    "entity-renumbered": {
+      "sha256": "d7673eae6de549f555457f471c45b2ea6af2ef9d07f499a37c81c43ba7bf603e",
+      "old_status": "INCOMPLETE_STRUCTURE_ONLY",
+      "product_status": "INCOMPLETE",
+      "context_status": "INCOMPLETE",
+      "native_load_diagnostics": {
+        "read_status": "IFSelect_ReturnStatus.IFSelect_RetDone",
+        "read_done": true,
+        "fails_only": "",
+        "all_diagnostics": "",
+        "confirmed_representation_context_type_error": false,
+        "unclassified_failure_diagnostics": false
+      },
+      "geometry": {
+        "pass": true,
+        "backend": "ocp",
+        "environment": {
+          "cadquery": "2.7.0",
+          "ocp": "7.8.1.1"
+        },
+        "solids": [
+          {
+            "center": [
+              4.999999999999999,
+              2.0,
+              1.0
+            ],
+            "bounds": [
+              0.0,
+              0.0,
+              0.0,
+              10.0,
+              4.0,
+              2.0
+            ],
+            "volume": 79.99999999999999,
+            "valid": true
+          },
+          {
+            "center": [
+              38.0,
+              28.0,
+              1.0000000000000002
+            ],
+            "bounds": [
+              36.0,
+              23.0,
+              0.0,
+              40.0,
+              33.0,
+              2.0
+            ],
+            "volume": 79.99999999999999,
+            "valid": true
+          },
+          {
+            "center": [
+              82.0,
+              35.0,
+              1.0000000000000002
+            ],
+            "bounds": [
+              80.0,
+              30.0,
+              0.0,
+              84.0,
+              40.0,
+              2.0
+            ],
+            "volume": 79.99999999999999,
+            "valid": true
+          }
+        ],
+        "total": 239.99999999999994
+      },
+      "bounded_quoted_label_adapter": {
+        "product_status": "PASS",
+        "context_status": "PASS",
+        "usage_gate": {
+          "status": "PASS",
+          "source": {
+            "ROOT/A": {
+              "usage_id": "4",
+              "entity": 380
+            },
+            "ROOT/S1": {
+              "usage_id": "6",
+              "entity": 403
+            },
+            "ROOT/S1/B": {
+              "usage_id": "5",
+              "entity": 409
+            },
+            "ROOT/S2": {
+              "usage_id": "8",
+              "entity": 431
+            },
+            "ROOT/S2/B": {
+              "usage_id": "5",
+              "entity": 409
+            }
+          },
+          "destination": {
+            "ROOT/A": {
+              "usage_id": "4",
+              "entity": 1380
+            },
+            "ROOT/S1": {
+              "usage_id": "6",
+              "entity": 1403
+            },
+            "ROOT/S1/B": {
+              "usage_id": "split-local-B",
+              "entity": 1445
+            },
+            "ROOT/S2": {
+              "usage_id": "8",
+              "entity": 1431
+            },
+            "ROOT/S2/B": {
+              "usage_id": "5",
+              "entity": 1409
+            }
+          },
+          "observed_changes": {
+            "ROOT/S1/B": {
+              "from": "5",
+              "to": "split-local-B"
+            }
+          },
+          "authorized_changes": {
+            "ROOT/S1/B": {
+              "from": "5",
+              "to": "split-local-B"
+            }
+          }
+        },
+        "status": "PASS"
+      },
+      "prior_entry_exception": "unresolved reference",
+      "prior_checks": null,
+      "usage_gate": {
+        "status": "INCOMPLETE",
+        "reason": "unresolved reference"
+      },
+      "conditional_status": "INCOMPLETE",
+      "without_usage_requirement": "INCOMPLETE"
+    },
+    "entity-and-context-label-renumbered": {
+      "sha256": "3f3b1bd41179a006c62bc99581c622990848145d3c056b93a00110037786cbb4",
+      "old_status": "PASS_STRUCTURE_ONLY",
+      "product_status": "PASS",
+      "context_status": "PASS",
+      "native_load_diagnostics": {
+        "read_status": "IFSelect_ReturnStatus.IFSelect_RetDone",
+        "read_done": true,
+        "fails_only": "",
+        "all_diagnostics": "",
+        "confirmed_representation_context_type_error": false,
+        "unclassified_failure_diagnostics": false
+      },
+      "geometry": {
+        "pass": true,
+        "backend": "ocp",
+        "environment": {
+          "cadquery": "2.7.0",
+          "ocp": "7.8.1.1"
+        },
+        "solids": [
+          {
+            "center": [
+              4.999999999999999,
+              2.0,
+              1.0
+            ],
+            "bounds": [
+              0.0,
+              0.0,
+              0.0,
+              10.0,
+              4.0,
+              2.0
+            ],
+            "volume": 79.99999999999999,
+            "valid": true
+          },
+          {
+            "center": [
+              38.0,
+              28.0,
+              1.0000000000000002
+            ],
+            "bounds": [
+              36.0,
+              23.0,
+              0.0,
+              40.0,
+              33.0,
+              2.0
+            ],
+            "volume": 79.99999999999999,
+            "valid": true
+          },
+          {
+            "center": [
+              82.0,
+              35.0,
+              1.0000000000000002
+            ],
+            "bounds": [
+              80.0,
+              30.0,
+              0.0,
+              84.0,
+              40.0,
+              2.0
+            ],
+            "volume": 79.99999999999999,
+            "valid": true
+          }
+        ],
+        "total": 239.99999999999994
+      },
+      "bounded_quoted_label_adapter": null,
+      "prior_entry_exception": null,
+      "prior_checks": {
+        "paths": true,
+        "quantity": true,
+        "placement": true,
+        "exact_authorized_definition_partition": true,
+        "source_pre_partition": true,
+        "leaf_bom_unchanged": true,
+        "geometry": true,
+        "leaf_product_id_preserved": true,
+        "leaf_product_display_name_within_contract": true
+      },
+      "usage_gate": {
+        "status": "PASS",
+        "source": {
+          "ROOT/A": {
+            "usage_id": "4",
+            "entity": 380
+          },
+          "ROOT/S1": {
+            "usage_id": "6",
+            "entity": 403
+          },
+          "ROOT/S1/B": {
+            "usage_id": "5",
+            "entity": 409
+          },
+          "ROOT/S2": {
+            "usage_id": "8",
+            "entity": 431
+          },
+          "ROOT/S2/B": {
+            "usage_id": "5",
+            "entity": 409
+          }
+        },
+        "destination": {
+          "ROOT/A": {
+            "usage_id": "4",
+            "entity": 1380
+          },
+          "ROOT/S1": {
+            "usage_id": "6",
+            "entity": 1403
+          },
+          "ROOT/S1/B": {
+            "usage_id": "split-local-B",
+            "entity": 1445
+          },
+          "ROOT/S2": {
+            "usage_id": "8",
+            "entity": 1431
+          },
+          "ROOT/S2/B": {
+            "usage_id": "5",
+            "entity": 1409
+          }
+        },
+        "observed_changes": {
+          "ROOT/S1/B": {
+            "from": "5",
+            "to": "split-local-B"
+          }
+        },
+        "authorized_changes": {
+          "ROOT/S1/B": {
+            "from": "5",
+            "to": "split-local-B"
+          }
+        }
+      },
+      "conditional_status": "PASS",
+      "without_usage_requirement": "PASS"
+    }
+  },
+  "assertions": {
+    "old_and_optional_gate_positive": true,
+    "old_accepts_single_usage_id_change": true,
+    "native_diagnostics_clean_for_positive_and_changed_id": true,
+    "geometry_unchanged": true,
+    "split_local_id_change_explicit": true,
+    "unapproved_s2_usage_change_rejected_only_if_required": true,
+    "exact_authorized_mapping_passes": true,
+    "wrong_mapping_fails": true,
+    "entity_and_context_label_shift_passes": true,
+    "strict_entity_only_shift_old_parser_incomplete_but_native_passes": true,
+    "bounded_adapter_preserves_quoted_label_and_accepts_only_entity_shift": true,
+    "prior_leaf_copy_still_fails": true,
+    "prior_product_change_still_fails": true,
+    "prior_invalid_context_still_fails": true,
+    "original_split_passes": true,
+    "no_input_changed": true
+  },
+  "limits": "fixed synthetic ASCII AP214 rooted authored paths; no cross-format or persistent identity, no native write guarantee, no universal strict ID preservation; unknown path mapping incomplete"
+}
