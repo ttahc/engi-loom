@@ -1,0 +1,30 @@
+name: Tanmatsu source-reference acceptance
+on:
+  push:
+    branches: [research/tanmatsu-reference-set-v01]
+    paths:
+      - experiments/tanmatsu-reference-set/**
+      - .github/workflows/tanmatsu-reference-set.yml
+permissions:
+  contents: read
+jobs:
+  replay:
+    runs-on: ubuntu-24.04
+    timeout-minutes: 12
+    steps:
+      - uses: actions/checkout@de0fac2e4500dabe0009e67214ff5f5447ce83dd
+        with:
+          persist-credentials: false
+      - uses: actions/setup-python@a309ff8b426b58ec0e2a45f0f869d46889d02405
+        with:
+          python-version: '3.12.16'
+          architecture: x64
+      - run: |
+          python -m pip install --only-binary=:all: -r requirements-research.txt -r experiments/step-assembly-matched-contract/requirements-step.txt
+          python -m pip check
+      - working-directory: experiments/tanmatsu-reference-set
+        run: |
+          sh ../public-tanmatsu-subset/fetch_inputs.sh ci-inputs
+          curl -fL --retry 2 --max-time 120 -o ci-inputs/case.step https://github.com/Nicolai-Electronics/tanmatsu-mechanical/releases/download/release-6/case.step
+          echo '5efdf8292146aa8eaea10ac5a91289a21d3ba5f1f5cd8ddd4adb2a8e042a534f  ci-inputs/case.step' | sha256sum -c -
+          python -B test_reference.py --inputs ci-inputs --package ../public-tanmatsu-subset/evidence/package.zip --out ci-run --archive-manifest evidence/manifest.json

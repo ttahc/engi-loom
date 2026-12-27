@@ -1,0 +1,358 @@
+{
+  "reference_status": "PASS",
+  "complete_three_single_step": "INCOMPLETE",
+  "accepted_reference_manifest": true,
+  "paid_api_calls": 0,
+  "charge_estimate": null,
+  "environment": {
+    "python": "3.12.16",
+    "cadquery": "2.7.0",
+    "ocp": "7.8.1.1",
+    "ezdxf": "1.4.5"
+  },
+  "checks": {
+    "previous_two_body_package_verified": true,
+    "manifest_contract_exact": true,
+    "no_single_step_claim": true,
+    "only_selected_three": true,
+    "inventory_three_selected_references": true,
+    "reference_metadata_exact": true,
+    "case_actual_world_geometry": true,
+    "case_author_frame": true,
+    "spacer_actual_world_geometry": true,
+    "spacer_author_frame": true,
+    "speaker_adapter_actual_world_geometry": true,
+    "speaker_adapter_author_frame": true,
+    "actual_three_readable_solids": true
+  },
+  "official_step_probe": {
+    "sha256": "5efdf8292146aa8eaea10ac5a91289a21d3ba5f1f5cd8ddd4adb2a8e042a534f",
+    "load_diagnostics": {
+      "done": true,
+      "failures": ""
+    },
+    "from_author_cache": {
+      "valid": true,
+      "solids": 1,
+      "volume": 40659.5482969382,
+      "integration_estimate": 1.9712158773172472e-11,
+      "center": [
+        -0.013872578655697769,
+        -7.321163538324004,
+        -9.838789742964346
+      ],
+      "bbox": [
+        -60.000000100000015,
+        -67.5,
+        -13.600000099999999,
+        60.000000100000015,
+        67.5,
+        3.9000000000000075
+      ],
+      "area": 47111.479048369416,
+      "face_types": {
+        "CYLINDER": 85,
+        "PLANE": 292,
+        "CONE": 17,
+        "TORUS": 8
+      },
+      "default_volume": 40659.610212328545
+    },
+    "unmodified_official_step_world": {
+      "valid": false,
+      "solids": 1,
+      "volume": 40633.10713468701,
+      "integration_estimate": 4.465803704839669e-12,
+      "center": [
+        0.009396674799621486,
+        -7.320816498430608,
+        -9.839012167770163
+      ],
+      "bbox": [
+        -60.0000001,
+        -67.5,
+        -13.6000001,
+        60.00000010000233,
+        67.500000000001,
+        3.9000000000016986
+      ],
+      "area": 47091.41354434089,
+      "face_types": {
+        "CYLINDER": 85,
+        "PLANE": 292,
+        "CONE": 17,
+        "TORUS": 8
+      },
+      "default_volume": 40633.09615582142
+    },
+    "reference_eligible_in_this_backend": false,
+    "volume_delta_mm3": -26.44116225119069,
+    "product_labels": [
+      "case"
+    ]
+  },
+  "source_body_properties": {
+    "spacer": {
+      "body": "Body",
+      "label": "spacer",
+      "placement_raw": {
+        "Px": "0.0000000000000000",
+        "Py": "0.0000000000000000",
+        "Pz": "0.0000000000000000",
+        "Q0": "0.0000000000000000",
+        "Q1": "0.0000000000000000",
+        "Q2": "0.0000000000000000",
+        "Q3": "1.0000000000000000",
+        "A": "0.0000000000000000",
+        "Ox": "0.0000000000000000",
+        "Oy": "0.0000000000000000",
+        "Oz": "1.0000000000000000"
+      },
+      "cached_brep_sha256": "35d4015fca2bbc4fef64fbfc4ad9b3a33de80b49fb66fd8b3bfc5086aa9feeed"
+    },
+    "speaker_adapter": {
+      "body": "Body002",
+      "label": "speaker_adapter",
+      "placement_raw": {
+        "Px": "29.6000000000000050",
+        "Py": "-40.1999999999999957",
+        "Pz": "-5.8000000000000007",
+        "Q0": "0.0000000000000000",
+        "Q1": "0.0000000000000000",
+        "Q2": "0.0000000000000000",
+        "Q3": "1.0000000000000000",
+        "A": "0.0000000000000000",
+        "Ox": "0.0000000000000000",
+        "Oy": "0.0000000000000000",
+        "Oz": "1.0000000000000000"
+      },
+      "cached_brep_sha256": "5f34585c70b94ddbee8d48841e8d93ce68076cac303a07d1598cc23e21d96ab6"
+    },
+    "case": {
+      "body": "Body001",
+      "label": "case",
+      "placement_raw": {
+        "Px": "0.0000000000000000",
+        "Py": "0.0000000000000000",
+        "Pz": "-13.5999999999999996",
+        "Q0": "0.0000000000000000",
+        "Q1": "0.0000000000000000",
+        "Q2": "0.0000000000000000",
+        "Q3": "1.0000000000000000",
+        "A": "0.0000000000000000",
+        "Ox": "0.0000000000000000",
+        "Oy": "0.0000000000000000",
+        "Oz": "1.0000000000000000"
+      },
+      "cached_brep_sha256": "d038de29f9797a7de523b2b7ffbe689455ad857e9e5db6ccfeb73a837f3536a1"
+    }
+  },
+  "actual_world": {
+    "case": {
+      "actual": {
+        "valid": true,
+        "solids": 1,
+        "volume": 40659.5482969382,
+        "integration_estimate": 1.9712158773172472e-11,
+        "center": [
+          -0.013872578655697769,
+          -7.321163538324004,
+          -9.838789742964346
+        ],
+        "bbox": [
+          -60.000000100000015,
+          -67.5,
+          -13.600000099999999,
+          60.000000100000015,
+          67.5,
+          3.9000000000000075
+        ],
+        "area": 47111.479048369416,
+        "face_types": {
+          "CYLINDER": 85,
+          "PLANE": 292,
+          "CONE": 17,
+          "TORUS": 8
+        },
+        "default_volume": 40659.610212328545
+      },
+      "expected": {
+        "valid": true,
+        "solids": 1,
+        "volume": 40659.5482969382,
+        "integration_estimate": 1.9712158773172472e-11,
+        "center": [
+          -0.013872578655697769,
+          -7.321163538324004,
+          -9.838789742964346
+        ],
+        "bbox": [
+          -60.000000100000015,
+          -67.5,
+          -13.600000099999999,
+          60.000000100000015,
+          67.5,
+          3.9000000000000075
+        ],
+        "area": 47111.479048369416,
+        "face_types": {
+          "CYLINDER": 85,
+          "PLANE": 292,
+          "CONE": 17,
+          "TORUS": 8
+        },
+        "default_volume": 40659.610212328545
+      }
+    },
+    "spacer": {
+      "actual": {
+        "valid": true,
+        "solids": 1,
+        "volume": 6220.2276541636675,
+        "integration_estimate": 2.896922206508986e-15,
+        "center": [
+          -3.9946849512905787,
+          3.9375179587468296,
+          1.1823847142924466
+        ],
+        "bbox": [
+          -59.1,
+          -65.0,
+          -3.8000000000000003,
+          59.5,
+          65.0,
+          2.4
+        ],
+        "area": 9024.87821803226,
+        "face_types": {
+          "PLANE": 183,
+          "CYLINDER": 77
+        },
+        "default_volume": 6220.227654163183
+      },
+      "expected": {
+        "valid": true,
+        "solids": 1,
+        "volume": 6220.228041533252,
+        "integration_estimate": 1.752371725324255e-15,
+        "center": [
+          -3.9946847610339926,
+          3.9375174978254335,
+          1.1823847681530444
+        ],
+        "bbox": [
+          -59.099999999999994,
+          -65.0,
+          -3.8000000000000003,
+          59.5,
+          65.0,
+          2.400000000000003
+        ],
+        "area": 9024.87904166153,
+        "face_types": {
+          "PLANE": 183,
+          "CYLINDER": 77
+        },
+        "default_volume": 6220.228041532768
+      }
+    },
+    "speaker_adapter": {
+      "actual": {
+        "valid": true,
+        "solids": 1,
+        "volume": 1868.2922870083598,
+        "integration_estimate": 4.547152169682644e-16,
+        "center": [
+          31.309726319874454,
+          -40.267423991106476,
+          -3.8561297991745187
+        ],
+        "bbox": [
+          16.35,
+          -58.45,
+          -5.8,
+          52.85,
+          -21.950000000000003,
+          -1.5999999999999996
+        ],
+        "area": 2295.8530451485403,
+        "face_types": {
+          "PLANE": 16,
+          "CYLINDER": 2
+        },
+        "default_volume": 1868.292287008339
+      },
+      "expected": {
+        "valid": true,
+        "solids": 1,
+        "volume": 1868.2922870083598,
+        "integration_estimate": 4.547152169682644e-16,
+        "center": [
+          31.309726319874454,
+          -40.267423991106476,
+          -3.8561297991745187
+        ],
+        "bbox": [
+          16.35,
+          -58.45,
+          -5.8,
+          52.85,
+          -21.950000000000003,
+          -1.5999999999999996
+        ],
+        "area": 2295.8530451485403,
+        "face_types": {
+          "PLANE": 16,
+          "CYLINDER": 2
+        },
+        "default_volume": 1868.292287008339
+      }
+    }
+  },
+  "in_memory_reference_compound": {
+    "solids": 3,
+    "bbox": [
+      -60.000000100000015,
+      -67.5,
+      -13.600000099999999,
+      60.000000100000015,
+      67.5,
+      3.9000000000000075
+    ],
+    "valid": true
+  },
+  "previous_two_body_checks": {
+    "actual_single_label": true,
+    "valid_speaker": true,
+    "floor_z_area": true,
+    "same_outer_envelope": true,
+    "delta_volume": true,
+    "no_lost_material": true,
+    "exact_added_volume": true,
+    "delta_footprint": true,
+    "no_added_intersection": true,
+    "selected_paths_only": true,
+    "raw_occurrence_names": true,
+    "spacer_placement": true,
+    "spacer_geometry": true,
+    "speaker_adapter_placement": true,
+    "speaker_adapter_geometry": true,
+    "derived_inventory_matches_assembly_and_part_bytes": true,
+    "drawing_audit": true,
+    "drawing_units_mm": true,
+    "drawing_actual_section_lines": true,
+    "drawing_actual_dimension": true,
+    "license_notice_present": true
+  },
+  "previous_package_sha256": "d781062ba513b54a08fff283b924d307d71da723c090a284df586cdf7f0eb2d8",
+  "manifest_sha256": "b405734bdb3ff79e8fc621835ec97ab7d49d580afd5e271ab9a8f99833ea5f0a",
+  "source_sha256": {
+    "upstream.FCStd": "0adaae78834c6298c1e16d8a454e0749c167caf44557b1ddd3e03527712b34df",
+    "speaker_adapter.step": "aabf1f20568a6b4aa2fa840f0dc5417279a0e0b1e87eed3a9284cf2ffc456ceb",
+    "spacer.step": "a6577c1ab12c8f373eb3ed857f0acd58236d84578e91fa3042abc73bba966f3f",
+    "case.step": "5efdf8292146aa8eaea10ac5a91289a21d3ba5f1f5cd8ddd4adb2a8e042a534f"
+  },
+  "source_unchanged": true,
+  "wall_s": 43.003348,
+  "cpu_s": 44.014054
+}

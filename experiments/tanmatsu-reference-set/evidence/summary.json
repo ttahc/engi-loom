@@ -1,0 +1,101 @@
+{
+  "results": {
+    "execute": {
+      "status": "PASS",
+      "complete_three_single_step": "INCOMPLETE",
+      "checks": {
+        "previous_two_body_package_verified": true,
+        "manifest_contract_exact": true,
+        "no_single_step_claim": true,
+        "only_selected_three": true,
+        "inventory_three_selected_references": true,
+        "reference_metadata_exact": true,
+        "case_actual_world_geometry": true,
+        "case_author_frame": true,
+        "spacer_actual_world_geometry": true,
+        "spacer_author_frame": true,
+        "speaker_adapter_actual_world_geometry": true,
+        "speaker_adapter_author_frame": true,
+        "actual_three_readable_solids": true
+      },
+      "cli_wall_s": 43.66235,
+      "cpu_s": 44.014054
+    },
+    "verify": {
+      "status": "PASS",
+      "complete_three_single_step": "INCOMPLETE",
+      "checks": {
+        "previous_two_body_package_verified": true,
+        "manifest_contract_exact": true,
+        "no_single_step_claim": true,
+        "only_selected_three": true,
+        "inventory_three_selected_references": true,
+        "reference_metadata_exact": true,
+        "case_actual_world_geometry": true,
+        "case_author_frame": true,
+        "spacer_actual_world_geometry": true,
+        "spacer_author_frame": true,
+        "speaker_adapter_actual_world_geometry": true,
+        "speaker_adapter_author_frame": true,
+        "actual_three_readable_solids": true
+      },
+      "cli_wall_s": 37.02207,
+      "cpu_s": 37.250211
+    },
+    "double-transform": {
+      "status": "FAIL",
+      "complete_three_single_step": "INCOMPLETE",
+      "checks": {
+        "previous_two_body_package_verified": true,
+        "manifest_contract_exact": true,
+        "no_single_step_claim": true,
+        "only_selected_three": true,
+        "inventory_three_selected_references": true,
+        "reference_metadata_exact": false,
+        "case_actual_world_geometry": false,
+        "case_author_frame": false,
+        "spacer_actual_world_geometry": true,
+        "spacer_author_frame": true,
+        "speaker_adapter_actual_world_geometry": true,
+        "speaker_adapter_author_frame": true,
+        "actual_three_readable_solids": true
+      },
+      "cli_wall_s": 42.29398,
+      "cpu_s": 42.058513
+    },
+    "official-invalid": {
+      "status": "FAIL",
+      "complete_three_single_step": "INCOMPLETE",
+      "checks": {
+        "previous_two_body_package_verified": true,
+        "manifest_contract_exact": true,
+        "no_single_step_claim": true,
+        "only_selected_three": true,
+        "inventory_three_selected_references": true,
+        "reference_metadata_exact": false,
+        "case_actual_world_geometry": false,
+        "case_author_frame": false,
+        "spacer_actual_world_geometry": true,
+        "spacer_author_frame": true,
+        "speaker_adapter_actual_world_geometry": true,
+        "speaker_adapter_author_frame": true,
+        "actual_three_readable_solids": false
+      },
+      "cli_wall_s": 31.243053,
+      "cpu_s": 31.729129
+    }
+  },
+  "assertions": {
+    "reference_execute_and_independent_verify": true,
+    "actual_three_valid_readable_solids": true,
+    "exact_author_world_geometry": true,
+    "previous_real_two_body_package_reverified": true,
+    "official_release_case_not_eligible": true,
+    "actual_double_placement_rejected": true,
+    "actual_official_step_substitution_rejected": true,
+    "no_full_exchange_claim": true,
+    "source_and_package_bytes_unchanged": true
+  },
+  "passed": 9,
+  "total": 9
+}

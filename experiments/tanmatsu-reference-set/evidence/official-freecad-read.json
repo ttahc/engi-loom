@@ -1,0 +1,25 @@
+{
+  "source_sha256": "5efdf8292146aa8eaea10ac5a91289a21d3ba5f1f5cd8ddd4adb2a8e042a534f",
+  "version": [
+    "1",
+    "0",
+    "0",
+    "",
+    "https://code.launchpad.net/~vcs-imports/freecad/trunk",
+    "2026/08/25 11:49:11"
+  ],
+  "occt": "7.8.1",
+  "valid": false,
+  "solids": 1,
+  "volume_mm3": 40633.096155821375,
+  "local_bbox_mm": [
+    -60.0,
+    -67.5,
+    -0.7735159794250106,
+    60.00000000000233,
+    67.50000000000266,
+    17.500000000002704
+  ],
+  "source_unchanged": true,
+  "wall_s": 0.5870063149998259
+}

@@ -1,0 +1,8 @@
+{
+ "case": "tanmatsu-release6-reference-set-v01",
+ "intent": "Three selected authored bodies as exact independent references; not a single STEP assembly",
+ "required": ["original_source_hashes", "original_case_cached_world_geometry", "verified_two_body_package", "exact_author_transforms", "three_selected_reference_inventory", "no_reexport_case"],
+ "reference_format": "external source plus immutable package and explicit frame manifest",
+ "single_step_exchange": "INCOMPLETE",
+ "not_claimed": ["portable three-body STEP", "complete product assembly", "original purchasing BOM", "manufacturing suitability", "fit with electronics or load/acoustic performance"]
+}

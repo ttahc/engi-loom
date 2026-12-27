@@ -1,0 +1,96 @@
+{
+  "contract": {
+    "case": "tanmatsu-release6-reference-set-v01",
+    "intent": "Three selected authored bodies as exact independent references; not a single STEP assembly",
+    "required": [
+      "original_source_hashes",
+      "original_case_cached_world_geometry",
+      "verified_two_body_package",
+      "exact_author_transforms",
+      "three_selected_reference_inventory",
+      "no_reexport_case"
+    ],
+    "reference_format": "external source plus immutable package and explicit frame manifest",
+    "single_step_exchange": "INCOMPLETE",
+    "not_claimed": [
+      "portable three-body STEP",
+      "complete product assembly",
+      "original purchasing BOM",
+      "manufacturing suitability",
+      "fit with electronics or load/acoustic performance"
+    ]
+  },
+  "author_commit": "09a81249c02787f4dc9183d4df942b4111e8dded",
+  "author_release": "release-6",
+  "selected_reference_count": 3,
+  "parts": {
+    "case": {
+      "source": "author_fcstd_cached_brep",
+      "source_url": "https://raw.githubusercontent.com/Nicolai-Electronics/tanmatsu-mechanical/09a81249c02787f4dc9183d4df942b4111e8dded/tanmatsu.FCStd",
+      "container_sha256": "0adaae78834c6298c1e16d8a454e0749c167caf44557b1ddd3e03527712b34df",
+      "member": "Body001.Shape.brp",
+      "member_sha256": "d038de29f9797a7de523b2b7ffbe689455ad857e9e5db6ccfeb73a837f3536a1",
+      "author_body": "Body001",
+      "author_origin_mm": [
+        0.0,
+        0.0,
+        -13.6
+      ],
+      "frame": "already_author_world",
+      "apply_translation_mm": [
+        0.0,
+        0.0,
+        0.0
+      ]
+    },
+    "spacer": {
+      "source": "official_release_step",
+      "source_url": "https://github.com/Nicolai-Electronics/tanmatsu-mechanical/releases/download/release-6/spacer.step",
+      "file_sha256": "a6577c1ab12c8f373eb3ed857f0acd58236d84578e91fa3042abc73bba966f3f",
+      "author_body": "Body",
+      "author_origin_mm": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "frame": "part_local",
+      "apply_translation_mm": [
+        0.0,
+        0.0,
+        0.0
+      ]
+    },
+    "speaker_adapter": {
+      "source": "accepted_research_package_member",
+      "package_sha256": "d781062ba513b54a08fff283b924d307d71da723c090a284df586cdf7f0eb2d8",
+      "package_url": "https://raw.githubusercontent.com/ttahc/engi-loom/ffbbe76ffd9c7d4549617f00d8de29bc906af020/experiments/public-tanmatsu-subset/evidence/package.zip",
+      "member": "speaker_adapter.step",
+      "member_sha256": "4695014cf4eb6fb06d8489ba42846fc60c47a1deb021f498316c3eb71b8bd259",
+      "author_body": "Body002",
+      "author_origin_mm": [
+        29.6,
+        -40.2,
+        -5.8
+      ],
+      "frame": "part_local",
+      "apply_translation_mm": [
+        29.6,
+        -40.2,
+        -5.8
+      ],
+      "revision": "research-floor-0.8"
+    }
+  },
+  "derived_inventory": {
+    "case": 1,
+    "spacer": 1,
+    "speaker_adapter": 1
+  },
+  "unmodified_case_step_not_used": {
+    "sha256": "5efdf8292146aa8eaea10ac5a91289a21d3ba5f1f5cd8ddd4adb2a8e042a534f",
+    "reason": "source STEP not established as equivalent in tested reader; use original cached BRep reference"
+  },
+  "complete_single_step_exchange": "INCOMPLETE",
+  "license": "CERN-OHL-P-2.0",
+  "notice": "Copyright 2024-2025 Nicolai Electronics; Copyright 2024-2025 Ytec Engineering; Copyright 2025 Jelle Haandrikman. Source release-6 and pinned commit. Modified 2026-12-27 by EngiLoom research: reference-only selected three-body manifest; speaker adapter research change from prior package. No original case data re-exported. No manufacturing approval."
+}
