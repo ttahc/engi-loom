@@ -1,0 +1,28 @@
+{
+  "capability": "dxf-radius-v01",
+  "schema": "AC1015",
+  "operation": {
+    "kind": "set_circle_radius_mm",
+    "before": 3,
+    "after": 4
+  },
+  "target": "HOLES/(10,10,0)",
+  "source_sha256": "40733c239ef31560b75de7329d502cec6da83542f81850d882094b203ff26f1c",
+  "scope": {
+    "geometry_paths": [
+      "HOLES/(10,10,0)"
+    ],
+    "definition_change": "none"
+  },
+  "required": [
+    "geometry",
+    "author_circle",
+    "layers",
+    "title_attributes",
+    "units",
+    "format_version",
+    "wcs_normal",
+    "block_origin"
+  ],
+  "route": "freecad-circle-backfill"
+}

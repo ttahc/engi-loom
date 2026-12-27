@@ -1,0 +1,601 @@
+{
+  "native_preflight": {
+    "version": [
+      "1",
+      "0",
+      "0",
+      "",
+      "https://code.launchpad.net/~vcs-imports/freecad/trunk",
+      "2026/08/25 11:49:11"
+    ],
+    "gui_up": false,
+    "occ": "7.8.1",
+    "status": "available",
+    "reason": null
+  },
+  "ordered_execution": [
+    "1-direct",
+    "1-hybrid",
+    "2-hybrid",
+    "2-direct",
+    "3-direct",
+    "3-hybrid"
+  ],
+  "measured": {
+    "direct": {
+      "cli_wall_s": [
+        0.567774,
+        0.779397,
+        0.698425
+      ],
+      "median_wall_s": 0.698425,
+      "parent_plus_child_cpu_s": [
+        1.36593,
+        1.504736,
+        1.44605
+      ],
+      "median_cpu_s": 1.44605
+    },
+    "hybrid": {
+      "cli_wall_s": [
+        1.05811,
+        1.010059,
+        1.006837
+      ],
+      "median_wall_s": 1.010059,
+      "parent_plus_child_cpu_s": [
+        1.8498450000000002,
+        1.827634,
+        1.8346399999999998
+      ],
+      "median_cpu_s": 1.8346399999999998
+    }
+  },
+  "cases": {
+    "1-direct": {
+      "returncode": 0,
+      "outcome": "ACCEPTED",
+      "route": "ezdxf-direct",
+      "reason": null,
+      "source_unchanged": true,
+      "artifact_sha256": "683a93aa049ea887f259f0919475582fccbab79045dd7a213cd66dd3ac96f72e",
+      "receipt_sha256": "829a3bc3e22c5009e3405ac7106e2d148ce76f0a106c918c81dae698afdb590d",
+      "acceptance": "PASS",
+      "timings_s": {
+        "selection": 1.4e-05,
+        "backend_load": 0.382891,
+        "execution": 0.023411,
+        "acceptance": 0.009507,
+        "total_wall": 0.416527,
+        "parent_cpu": 1.365499,
+        "v02_total_wall": 0.416965,
+        "v02_parent_cpu": 1.36593,
+        "v02_child_cpu": 0.0
+      },
+      "cli_wall_s": 0.567774,
+      "paid_api_calls": 0,
+      "charge_estimate": null
+    },
+    "1-hybrid": {
+      "returncode": 0,
+      "outcome": "ACCEPTED",
+      "route": "freecad-circle-backfill",
+      "reason": null,
+      "source_unchanged": true,
+      "artifact_sha256": "e9408b8b9c8aaeb69564aff7f6750265ae0a87aba8cf0812c56657d50c6c38e9",
+      "receipt_sha256": "a2e2dab4789c9c45c809a1ff359954a9e6514cb0a8b5a2246631985b55405500",
+      "acceptance": "PASS",
+      "timings_s": {
+        "selection": 3.1e-05,
+        "native_preflight": 0.316642,
+        "backend_load": 0.333474,
+        "native_generation": 0.226674,
+        "backfill": 0.017196,
+        "acceptance": 0.009214,
+        "v02_total_wall": 0.913889,
+        "v02_parent_cpu": 1.392287,
+        "v02_child_cpu": 0.457558
+      },
+      "cli_wall_s": 1.05811,
+      "paid_api_calls": 0,
+      "charge_estimate": null
+    },
+    "2-hybrid": {
+      "returncode": 0,
+      "outcome": "ACCEPTED",
+      "route": "freecad-circle-backfill",
+      "reason": null,
+      "source_unchanged": true,
+      "artifact_sha256": "dc218bd8a2b8984520a3fc84c2150edb209733b2a376b3dd0bd2cce39690beb3",
+      "receipt_sha256": "f02c7f0c79224f924626637099242df5e3b365d98bfc6151f06f4059bc5c3d45",
+      "acceptance": "PASS",
+      "timings_s": {
+        "selection": 3.2e-05,
+        "native_preflight": 0.270601,
+        "backend_load": 0.322952,
+        "native_generation": 0.244336,
+        "backfill": 0.017418,
+        "acceptance": 0.010146,
+        "v02_total_wall": 0.880848,
+        "v02_parent_cpu": 1.314616,
+        "v02_child_cpu": 0.513018
+      },
+      "cli_wall_s": 1.010059,
+      "paid_api_calls": 0,
+      "charge_estimate": null
+    },
+    "2-direct": {
+      "returncode": 0,
+      "outcome": "ACCEPTED",
+      "route": "ezdxf-direct",
+      "reason": null,
+      "source_unchanged": true,
+      "artifact_sha256": "e8d17835a942ecc2b0be51494cfb95524444a86a0ff1d5cf93bc1acc85bd8bc5",
+      "receipt_sha256": "7f8db13a74c986409961f82e95e61f548dc96518f0cc9186abf1489fcae49218",
+      "acceptance": "PASS",
+      "timings_s": {
+        "selection": 1.1e-05,
+        "backend_load": 0.540617,
+        "execution": 0.022693,
+        "acceptance": 0.01246,
+        "total_wall": 0.576418,
+        "parent_cpu": 1.504386,
+        "v02_total_wall": 0.576776,
+        "v02_parent_cpu": 1.504736,
+        "v02_child_cpu": 0.0
+      },
+      "cli_wall_s": 0.779397,
+      "paid_api_calls": 0,
+      "charge_estimate": null
+    },
+    "3-direct": {
+      "returncode": 0,
+      "outcome": "ACCEPTED",
+      "route": "ezdxf-direct",
+      "reason": null,
+      "source_unchanged": true,
+      "artifact_sha256": "a281c76b6cb9338e3163033ba7b8cf5fd0b149c35c0b21f1596d98ff271af3e2",
+      "receipt_sha256": "58671c4f239e94e78bca34801ba1769724d4745f3aca792ea03b6bf2b359f521",
+      "acceptance": "PASS",
+      "timings_s": {
+        "selection": 1.2e-05,
+        "backend_load": 0.507724,
+        "execution": 0.025936,
+        "acceptance": 0.010851,
+        "total_wall": 0.545287,
+        "parent_cpu": 1.445694,
+        "v02_total_wall": 0.545651,
+        "v02_parent_cpu": 1.44605,
+        "v02_child_cpu": 0.0
+      },
+      "cli_wall_s": 0.698425,
+      "paid_api_calls": 0,
+      "charge_estimate": null
+    },
+    "3-hybrid": {
+      "returncode": 0,
+      "outcome": "ACCEPTED",
+      "route": "freecad-circle-backfill",
+      "reason": null,
+      "source_unchanged": true,
+      "artifact_sha256": "68a6fd602ab45a7a9c240d082f104377442c6a55415108304346e52d82dba1dd",
+      "receipt_sha256": "7f5d5879d6ac90b1773fb7d4c4074fffef5946a9b097fb0813eb36a61c19dc4a",
+      "acceptance": "PASS",
+      "timings_s": {
+        "selection": 3.1e-05,
+        "native_preflight": 0.271237,
+        "backend_load": 0.326039,
+        "native_generation": 0.221764,
+        "backfill": 0.019968,
+        "acceptance": 0.010042,
+        "v02_total_wall": 0.861392,
+        "v02_parent_cpu": 1.343262,
+        "v02_child_cpu": 0.491378
+      },
+      "cli_wall_s": 1.006837,
+      "paid_api_calls": 0,
+      "charge_estimate": null
+    },
+    "verify-direct": {
+      "returncode": 0,
+      "outcome": "ACCEPTED",
+      "route": "ezdxf-direct",
+      "reason": null,
+      "source_unchanged": true,
+      "artifact_sha256": "683a93aa049ea887f259f0919475582fccbab79045dd7a213cd66dd3ac96f72e",
+      "receipt_sha256": "72f98a37e61636d304a2c95c136e9812eee26ae6e4460114c908d7fb7902865b",
+      "acceptance": "PASS",
+      "timings_s": {
+        "selection": 1.2e-05,
+        "backend_load": 0.356602,
+        "acceptance": 0.009764,
+        "total_wall": 0.366952,
+        "parent_cpu": 1.280415,
+        "v02_total_wall": 0.367301,
+        "v02_parent_cpu": 1.280758,
+        "v02_child_cpu": 0.0
+      },
+      "cli_wall_s": 0.505038,
+      "paid_api_calls": 0,
+      "charge_estimate": null
+    },
+    "auto-baseline": {
+      "returncode": 0,
+      "outcome": "ACCEPTED",
+      "route": "ezdxf-direct",
+      "reason": null,
+      "source_unchanged": true,
+      "artifact_sha256": "915da955c71c7025f33db3f27c83458f28514918d203ba6a4f82733085671fcb",
+      "receipt_sha256": "945cb58842cb21ab0dd345f6059613803ef9ee3208fb4dfee100f76ff14613ce",
+      "acceptance": "PASS",
+      "timings_s": {
+        "selection": 1.3e-05,
+        "backend_load": 0.383493,
+        "execution": 0.023123,
+        "acceptance": 0.008763,
+        "total_wall": 0.416146,
+        "parent_cpu": 1.288696,
+        "v02_total_wall": 0.41648,
+        "v02_parent_cpu": 1.289021,
+        "v02_child_cpu": 0.0
+      },
+      "cli_wall_s": 0.544179,
+      "paid_api_calls": 0,
+      "charge_estimate": null
+    },
+    "auto-native-required": {
+      "returncode": 0,
+      "outcome": "ACCEPTED",
+      "route": "freecad-circle-backfill",
+      "reason": null,
+      "source_unchanged": true,
+      "artifact_sha256": "2a3792e10adfd6e6e4d0fb9b0f3fa2678aecf910456ea6e6eeef04bc32df86ac",
+      "receipt_sha256": "111c19f1db23f748f1419288ef5a78140308e55a5c2daab37e7e48e988fa4511",
+      "acceptance": "PASS",
+      "timings_s": {
+        "selection": 0.000212,
+        "native_preflight": 0.321595,
+        "backend_load": 0.334703,
+        "native_generation": 0.221865,
+        "backfill": 0.018728,
+        "acceptance": 0.011838,
+        "v02_total_wall": 0.920997,
+        "v02_parent_cpu": 1.332679,
+        "v02_child_cpu": 0.541385
+      },
+      "cli_wall_s": 1.085113,
+      "paid_api_calls": 0,
+      "charge_estimate": null
+    },
+    "verify-hybrid": {
+      "returncode": 0,
+      "outcome": "ACCEPTED",
+      "route": "freecad-circle-backfill",
+      "reason": null,
+      "source_unchanged": true,
+      "artifact_sha256": "e9408b8b9c8aaeb69564aff7f6750265ae0a87aba8cf0812c56657d50c6c38e9",
+      "receipt_sha256": "0c6e75a9b537748b432f822887bdcdb0b73942e246e349c045f138e19518dd83",
+      "acceptance": "PASS",
+      "timings_s": {
+        "selection": 6.4e-05,
+        "backend_load": 0.320041,
+        "acceptance": 0.007873,
+        "v02_total_wall": 0.341302,
+        "v02_parent_cpu": 1.286411,
+        "v02_child_cpu": 0.0
+      },
+      "cli_wall_s": 0.478563,
+      "paid_api_calls": 0,
+      "charge_estimate": null
+    },
+    "verify-required-native": {
+      "returncode": 0,
+      "outcome": "ACCEPTED",
+      "route": "freecad-circle-backfill",
+      "reason": null,
+      "source_unchanged": true,
+      "artifact_sha256": "2a3792e10adfd6e6e4d0fb9b0f3fa2678aecf910456ea6e6eeef04bc32df86ac",
+      "receipt_sha256": "e84fc7672484476a088960b3b005e69b18d86413363da3ba7bc564b769a1bd66",
+      "acceptance": "PASS",
+      "timings_s": {
+        "selection": 7.5e-05,
+        "backend_load": 0.476706,
+        "acceptance": 0.009638,
+        "v02_total_wall": 0.503446,
+        "v02_parent_cpu": 1.368514,
+        "v02_child_cpu": 0.0
+      },
+      "cli_wall_s": 0.748201,
+      "paid_api_calls": 0,
+      "charge_estimate": null
+    },
+    "native-filename-collision-control": {
+      "returncode": 0,
+      "outcome": "ACCEPTED",
+      "route": "freecad-circle-backfill",
+      "reason": null,
+      "source_unchanged": true,
+      "artifact_sha256": "9def1d4c6f07a1a8a74e79f6ae1d4a61f3f96d7639789d663f7e58b9889cc3eb",
+      "receipt_sha256": "42f46c38d7d1e5813bbf7259350f16cd74e782bb8480cf14128bb40a18e23278",
+      "acceptance": "PASS",
+      "timings_s": {
+        "selection": 3.1e-05,
+        "native_preflight": 0.27335,
+        "backend_load": 0.290862,
+        "native_generation": 0.33022,
+        "backfill": 0.027815,
+        "acceptance": 0.011643,
+        "v02_total_wall": 0.9467,
+        "v02_parent_cpu": 1.280766,
+        "v02_child_cpu": 0.596351
+      },
+      "cli_wall_s": 1.094684,
+      "paid_api_calls": 0,
+      "charge_estimate": null
+    },
+    "verify-native-filename-control": {
+      "returncode": 0,
+      "outcome": "ACCEPTED",
+      "route": "freecad-circle-backfill",
+      "reason": null,
+      "source_unchanged": true,
+      "artifact_sha256": "9def1d4c6f07a1a8a74e79f6ae1d4a61f3f96d7639789d663f7e58b9889cc3eb",
+      "receipt_sha256": "98bce544d9033eb0818726916fe958ccfb90bd112af3194641b026661358ac4c",
+      "acceptance": "PASS",
+      "timings_s": {
+        "selection": 0.000278,
+        "backend_load": 0.621516,
+        "acceptance": 0.008516,
+        "v02_total_wall": 0.645803,
+        "v02_parent_cpu": 1.598532,
+        "v02_child_cpu": 0.0
+      },
+      "cli_wall_s": 0.871748,
+      "paid_api_calls": 0,
+      "charge_estimate": null
+    },
+    "verify-missing-evidence": {
+      "returncode": 3,
+      "outcome": "INCOMPLETE",
+      "route": "freecad-circle-backfill",
+      "reason": "NATIVE_EVIDENCE_REQUIRED",
+      "source_unchanged": true,
+      "artifact_sha256": "e9408b8b9c8aaeb69564aff7f6750265ae0a87aba8cf0812c56657d50c6c38e9",
+      "receipt_sha256": "2ca415f0132c5f438051a77f612d330a563685da5059dd4f1ab3ad60f19d189f",
+      "acceptance": null,
+      "timings_s": {
+        "selection": 3.2e-05,
+        "backend_load": 0.302458,
+        "v02_total_wall": 0.303317,
+        "v02_parent_cpu": 1.240972,
+        "v02_child_cpu": 0.0
+      },
+      "cli_wall_s": 0.427519,
+      "paid_api_calls": 0,
+      "charge_estimate": null
+    },
+    "verify-tampered-evidence": {
+      "returncode": 2,
+      "outcome": "REJECTED",
+      "route": "freecad-circle-backfill",
+      "reason": "NATIVE_EVIDENCE_MISMATCH",
+      "source_unchanged": true,
+      "artifact_sha256": "e9408b8b9c8aaeb69564aff7f6750265ae0a87aba8cf0812c56657d50c6c38e9",
+      "receipt_sha256": "43ea062998ec4f0613288c5f16d1583340ac3458aeb828b44eb0f14839b64c67",
+      "acceptance": null,
+      "timings_s": {
+        "selection": 3.7e-05,
+        "backend_load": 0.310557,
+        "v02_total_wall": 0.311922,
+        "v02_parent_cpu": 1.24739,
+        "v02_child_cpu": 0.0
+      },
+      "cli_wall_s": 0.456364,
+      "paid_api_calls": 0,
+      "charge_estimate": null
+    },
+    "verify-wrong-artifact": {
+      "returncode": 2,
+      "outcome": "REJECTED",
+      "route": "freecad-circle-backfill",
+      "reason": "NATIVE_EVIDENCE_MISMATCH",
+      "source_unchanged": true,
+      "artifact_sha256": "40733c239ef31560b75de7329d502cec6da83542f81850d882094b203ff26f1c",
+      "receipt_sha256": "a75ce770e95dd1723001b61c803a6c57098ba9c148f364ea6529ab3a304b0206",
+      "acceptance": null,
+      "timings_s": {
+        "selection": 2.8e-05,
+        "backend_load": 0.325513,
+        "v02_total_wall": 0.32629,
+        "v02_parent_cpu": 1.22124,
+        "v02_child_cpu": 0.0
+      },
+      "cli_wall_s": 0.468175,
+      "paid_api_calls": 0,
+      "charge_estimate": null
+    },
+    "verify-direct-tilted": {
+      "returncode": 2,
+      "outcome": "REJECTED",
+      "route": "ezdxf-direct",
+      "reason": "ACCEPTANCE_FAIL",
+      "source_unchanged": true,
+      "artifact_sha256": "18047181a79f49460bf737374acf769f5499964174954889638fecbed7ccc94c",
+      "receipt_sha256": "16a989d665969a952686fa327d5284f1cfac260ab761ed5bc89ee51bb6c6c909",
+      "acceptance": "FAIL",
+      "timings_s": {
+        "selection": 1.2e-05,
+        "backend_load": 0.382935,
+        "acceptance": 0.014836,
+        "total_wall": 0.398472,
+        "parent_cpu": 1.32984,
+        "v02_total_wall": 0.39897,
+        "v02_parent_cpu": 1.330331,
+        "v02_child_cpu": 0.0
+      },
+      "cli_wall_s": 0.523967,
+      "paid_api_calls": 0,
+      "charge_estimate": null
+    },
+    "verify-hybrid-tilted": {
+      "returncode": 2,
+      "outcome": "REJECTED",
+      "route": "freecad-circle-backfill",
+      "reason": "ACCEPTANCE_FAIL",
+      "source_unchanged": true,
+      "artifact_sha256": "14fceb9b7dc15e427180da1237f04bc5d285fa9f440797d022573675c286fbd7",
+      "receipt_sha256": "1b5f74456ea06421f77a1348e336b50441942cee8f36bf6327635da9007f1485",
+      "acceptance": "FAIL",
+      "timings_s": {
+        "selection": 2.8e-05,
+        "backend_load": 0.400068,
+        "acceptance": 0.008388,
+        "v02_total_wall": 0.435922,
+        "v02_parent_cpu": 1.367316,
+        "v02_child_cpu": 0.0
+      },
+      "cli_wall_s": 0.574799,
+      "paid_api_calls": 0,
+      "charge_estimate": null
+    },
+    "explicit-direct-native-required": {
+      "returncode": 2,
+      "outcome": "REJECTED",
+      "route": null,
+      "reason": "NATIVE_REQUIREMENT_NOT_MET_BY_DIRECT",
+      "source_unchanged": true,
+      "artifact_sha256": null,
+      "receipt_sha256": "65eaff8f655f8a12fca25622227cf4984402697f76d4ba5edd6f436e19d74f9d",
+      "acceptance": null,
+      "timings_s": {
+        "selection": 3.1e-05,
+        "v02_total_wall": 0.000323,
+        "v02_parent_cpu": 0.000322,
+        "v02_child_cpu": 0.0
+      },
+      "cli_wall_s": 0.06338,
+      "paid_api_calls": 0,
+      "charge_estimate": null
+    },
+    "whole-unsupported": {
+      "returncode": 2,
+      "outcome": "REJECTED",
+      "route": null,
+      "reason": "NO_VERIFIED_ROUTE",
+      "source_unchanged": true,
+      "artifact_sha256": null,
+      "receipt_sha256": "521707472bb257862cba5ec86a7e881fbed612efab33dd14daebf61d16ac75dc",
+      "acceptance": null,
+      "timings_s": {
+        "selection": 3.2e-05,
+        "v02_total_wall": 0.000309,
+        "v02_parent_cpu": 0.000307,
+        "v02_child_cpu": 0.0
+      },
+      "cli_wall_s": 0.064698,
+      "paid_api_calls": 0,
+      "charge_estimate": null
+    },
+    "unproven-semantic": {
+      "returncode": 2,
+      "outcome": "REJECTED",
+      "route": null,
+      "reason": "UNPROVEN_REQUIRED_SEMANTICS",
+      "source_unchanged": true,
+      "artifact_sha256": null,
+      "receipt_sha256": "dae26bb368991e25bead17340b49442bbd68218526386e6ccf2b03f406d7d4d3",
+      "acceptance": null,
+      "timings_s": {
+        "selection": 2.9e-05,
+        "v02_total_wall": 0.000289,
+        "v02_parent_cpu": 0.000288,
+        "v02_child_cpu": 0.0
+      },
+      "cli_wall_s": 0.059601,
+      "paid_api_calls": 0,
+      "charge_estimate": null
+    },
+    "no-auth": {
+      "returncode": 2,
+      "outcome": "REJECTED",
+      "route": null,
+      "reason": "EXACT_SCOPE_AUTHORIZATION_REQUIRED",
+      "source_unchanged": true,
+      "artifact_sha256": null,
+      "receipt_sha256": "3b1dade0a1ed0b9f66efd8800032e714c763d2425667aef55840e17ae688642f",
+      "acceptance": null,
+      "timings_s": {
+        "selection": 3e-05,
+        "v02_total_wall": 0.000381,
+        "v02_parent_cpu": 0.00038,
+        "v02_child_cpu": 0.0
+      },
+      "cli_wall_s": 0.075761,
+      "paid_api_calls": 0,
+      "charge_estimate": null
+    },
+    "stale": {
+      "returncode": 3,
+      "outcome": "INCOMPLETE",
+      "route": null,
+      "reason": "STALE_SOURCE",
+      "source_unchanged": true,
+      "artifact_sha256": null,
+      "receipt_sha256": "cc246476e98f95a3c9d337b20badc7dd5236ba7df9c8abc7e9756eabcfc5fb72",
+      "acceptance": null,
+      "timings_s": {
+        "selection": 3.3e-05,
+        "v02_total_wall": 0.000961,
+        "v02_parent_cpu": 0.000962,
+        "v02_child_cpu": 0.0
+      },
+      "cli_wall_s": 0.075458,
+      "paid_api_calls": 0,
+      "charge_estimate": null
+    },
+    "no-overwrite": {
+      "returncode": 2,
+      "outcome": "REJECTED",
+      "route": "freecad-circle-backfill",
+      "reason": "OUTPUT_EXISTS",
+      "source_unchanged": true,
+      "artifact_sha256": "683a93aa049ea887f259f0919475582fccbab79045dd7a213cd66dd3ac96f72e",
+      "receipt_sha256": "62f0cc6b25341273ea9159a52911fa30816f526721212261c8250b3c3ab201d7",
+      "acceptance": null,
+      "timings_s": {
+        "selection": 3.1e-05,
+        "v02_total_wall": 0.000288,
+        "v02_parent_cpu": 0.000287,
+        "v02_child_cpu": 0.0
+      },
+      "cli_wall_s": 0.0883,
+      "paid_api_calls": 0,
+      "charge_estimate": null
+    }
+  },
+  "assertions": {
+    "actual_native_preflight_classified": true,
+    "all_direct_executions_pass": true,
+    "all_available_hybrid_executions_pass_or_not_run": true,
+    "auto_prefers_direct_for_baseline": true,
+    "auto_native_no_fallback": true,
+    "separate_direct_and_hybrid_readback": true,
+    "required_native_recorded_readback": true,
+    "native_filename_collision_control": true,
+    "missing_and_tampered_receipt_rejected_or_incomplete": true,
+    "native_receipt_bound_to_actual_candidate": true,
+    "same_physical_semantic_negative_rejected_both_routes": true,
+    "direct_cannot_satisfy_native_requirement": true,
+    "unsupported_whole_not_attempted": true,
+    "unknown_semantics_no_outputs": true,
+    "scope_and_stale_refused": true,
+    "existing_output_not_overwritten": true,
+    "source_and_rejected_artifacts_unchanged": true,
+    "cost_not_invented": true
+  },
+  "not_applicable": [
+    "explicit_unavailable_no_artifact"
+  ],
+  "passed": 18,
+  "total": 18
+}

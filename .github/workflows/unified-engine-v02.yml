@@ -1,0 +1,29 @@
+name: DXF dual route contract evidence
+on:
+  push:
+    branches: [research/unified-engine-v02]
+    paths:
+      - experiments/engine-v02/**
+      - .github/workflows/unified-engine-v02.yml
+permissions:
+  contents: read
+jobs:
+  replay:
+    runs-on: ubuntu-24.04
+    timeout-minutes: 8
+    steps:
+      - uses: actions/checkout@de0fac2e4500dabe0009e67214ff5f5447ce83dd
+        with:
+          persist-credentials: false
+      - uses: actions/setup-python@a309ff8b426b58ec0e2a45f0f869d46889d02405
+        with:
+          python-version: '3.12.16'
+          architecture: x64
+      - run: |
+          python -m pip install --only-binary=:all: -r requirements-research.txt -r experiments/step-assembly-matched-contract/requirements-step.txt
+          python -m pip check
+      - working-directory: experiments/engine-v02
+        run: |
+          python -B test_routes.py --out ci-run --expect-native unavailable --runs 3
+          python -B engine.py verify --request evidence/direct-request.json --source ../engine-v01/evidence/base.dxf --artifact evidence/direct.dxf
+          python -B engine.py verify --request ../engine-v01/evidence/step-request.json --source ../capability-route-contract/evidence/shared.step --artifact ../step-authorized-separation/evidence/split.step

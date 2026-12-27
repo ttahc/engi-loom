@@ -1,0 +1,240 @@
+{
+  "contract": {
+    "capability": "dxf-radius-v01",
+    "schema": "AC1015",
+    "operation": {
+      "kind": "set_circle_radius_mm",
+      "before": 3,
+      "after": 4
+    },
+    "target": "HOLES/(10,10,0)",
+    "source_sha256": "40733c239ef31560b75de7329d502cec6da83542f81850d882094b203ff26f1c",
+    "scope": {
+      "geometry_paths": [
+        "HOLES/(10,10,0)"
+      ],
+      "definition_change": "none"
+    },
+    "required": [
+      "geometry",
+      "author_circle",
+      "layers",
+      "title_attributes",
+      "units",
+      "format_version",
+      "wcs_normal",
+      "block_origin"
+    ],
+    "route": "freecad-circle-backfill"
+  },
+  "mode": "execute",
+  "capability_status": "supported",
+  "outcome": "ACCEPTED",
+  "route": "freecad-circle-backfill",
+  "reason": null,
+  "artifact": {
+    "sha256": "e9408b8b9c8aaeb69564aff7f6750265ae0a87aba8cf0812c56657d50c6c38e9",
+    "bytes": 16107,
+    "name": "1-hybrid.dxf"
+  },
+  "timings_s": {
+    "selection": 3.1e-05,
+    "native_preflight": 0.316642,
+    "backend_load": 0.333474,
+    "native_generation": 0.226674,
+    "backfill": 0.017196,
+    "acceptance": 0.009214,
+    "v02_total_wall": 0.913889,
+    "v02_parent_cpu": 1.392287,
+    "v02_child_cpu": 0.457558
+  },
+  "paid_api_calls": 0,
+  "charge_estimate": null,
+  "source_sha256_before": "40733c239ef31560b75de7329d502cec6da83542f81850d882094b203ff26f1c",
+  "selection": {
+    "selected": "freecad-circle-backfill",
+    "why": "native geometry explicitly required or route explicitly requested",
+    "native_preflight": {
+      "version": [
+        "1",
+        "0",
+        "0",
+        "",
+        "https://code.launchpad.net/~vcs-imports/freecad/trunk",
+        "2026/08/25 11:49:11"
+      ],
+      "gui_up": false,
+      "occ": "7.8.1",
+      "status": "available",
+      "reason": null
+    },
+    "fallback": "none"
+  },
+  "native_receipt": {
+    "mode": "circle",
+    "status": "ok",
+    "version": [
+      "1",
+      "0",
+      "0",
+      "",
+      "https://code.launchpad.net/~vcs-imports/freecad/trunk",
+      "2026/08/25 11:49:11"
+    ],
+    "gui_up": false,
+    "native_curve": {
+      "radius": 4.0,
+      "center": [
+        10.0,
+        10.0,
+        0.0
+      ],
+      "length": 25.132741228718345
+    },
+    "returncode": 0,
+    "elapsed_s": 0.226302,
+    "stderr": "",
+    "stdout": ""
+  },
+  "acceptance": {
+    "status": "PASS",
+    "evidence": {
+      "old_pass": true,
+      "old_mismatch": [],
+      "additive_pass": true,
+      "combined_pass": true,
+      "extra": {
+        "pass": true,
+        "checks": {
+          "version": true,
+          "circle_wcs_and_normal": true,
+          "title_base_and_world_line": true
+        },
+        "version": "AC1015",
+        "circles": [
+          {
+            "ocs": [
+              10.0,
+              10.0,
+              0.0
+            ],
+            "normal": [
+              0.0,
+              0.0,
+              1.0
+            ],
+            "wcs": [
+              10.0,
+              10.0,
+              0.0
+            ]
+          },
+          {
+            "ocs": [
+              50.0,
+              10.0,
+              0.0
+            ],
+            "normal": [
+              0.0,
+              0.0,
+              1.0
+            ],
+            "wcs": [
+              50.0,
+              10.0,
+              0.0
+            ]
+          },
+          {
+            "ocs": [
+              50.0,
+              30.0,
+              0.0
+            ],
+            "normal": [
+              0.0,
+              0.0,
+              1.0
+            ],
+            "wcs": [
+              50.0,
+              30.0,
+              0.0
+            ]
+          },
+          {
+            "ocs": [
+              10.0,
+              30.0,
+              0.0
+            ],
+            "normal": [
+              0.0,
+              0.0,
+              1.0
+            ],
+            "wcs": [
+              10.0,
+              30.0,
+              0.0
+            ]
+          }
+        ],
+        "title_base": [
+          0.0,
+          0.0,
+          0.0
+        ],
+        "title_world_line": [
+          [
+            0.0,
+            -10.0,
+            0.0
+          ],
+          [
+            15.0,
+            -10.0,
+            0.0
+          ]
+        ]
+      },
+      "sha256": "e9408b8b9c8aaeb69564aff7f6750265ae0a87aba8cf0812c56657d50c6c38e9"
+    }
+  },
+  "native_evidence": {
+    "source_sha256": "40733c239ef31560b75de7329d502cec6da83542f81850d882094b203ff26f1c",
+    "artifact_sha256": "e9408b8b9c8aaeb69564aff7f6750265ae0a87aba8cf0812c56657d50c6c38e9",
+    "payload_sha256": "2dab2bf278e70641147941b1688a80e726baff065d06d0894198e8904855b336",
+    "payload_base64": "OTk5CkZyZWVDQUQgdjEuMCAKICAwClNFQ1RJT04KICAyCkhFQURFUgogIDkKJEFDQURWRVIKICAxCkFDMTAxNAogIDkKJEFDQURNQUlOVFZFUgogNzAKICAgICA5CiAgOQokRFdHQ09ERVBBR0UKICAzCkFOU0lfMTI1MgogIDkKJFRFWFRTVFlMRQogIDcKU1RBTkRBUkQKICA5CiRESU1TVFlMRQogIDIKU1RBTkRBUkQKICA5CiRESU1UWFNUWQogIDcKU1RBTkRBUkQKICA5CiRDTUxTVFlMRQogIDIKU1RBTkRBUkQKICA5CiRMVU5JVFMKIDcwCjIKICA5CiRJTlNVTklUUwogNzAKNAogIDkKJFBFWFRNQVgKIDEwCjUwCiAyMAo1MAogMzAKNTAKICA5CiRQRVhUTUlOCiAxMAowCiAyMAowCiAzMAowCiAgOQokSEFORFNFRUQKICA1CkZGRkYKICAwCkVORFNFQwogIDAKU0VDVElPTgogIDIKQ0xBU1NFUwogIDAKQ0xBU1MKICAxCkFDREJESUNUSU9OQVJZV0RGTFQKICAyCkFjRGJEaWN0aW9uYXJ5V2l0aERlZmF1bHQKICAzCk9iamVjdERCWCBDbGFzc2VzCiA5MAogICAgICAgIDAKMjgwCiAgICAgMAoyODEKICAgICAwCiAgMApDTEFTUwogIDEKWFJFQ09SRAogIDIKQWNEYlhyZWNvcmQKICAzCk9iamVjdERCWCBDbGFzc2VzCiA5MAogICAgICAgIDAKMjgwCiAgICAgMAoyODEKICAgICAwCiAgMApDTEFTUwogIDEKTFdQT0xZTElORQogIDIKQWNEYlBvbHlsaW5lCiAgMwpPYmplY3REQlggQ2xhc3NlcwogOTAKICAgICAgICAwCjI4MAogICAgIDAKMjgxCiAgICAgMQogIDAKRU5EU0VDCiAgMApTRUNUSU9OCiAgMgpUQUJMRVMKICAwClRBQkxFCiAgMgpWUE9SVAogIDUKMjAKMzMwCjAKMTAwCkFjRGJTeW1ib2xUYWJsZQogNzAKICAgICAxCiAgMApWUE9SVAogIDUKMjEKMzMwCjIwCjEwMApBY0RiU3ltYm9sVGFibGVSZWNvcmQKMTAwCkFjRGJWaWV3cG9ydFRhYmxlUmVjb3JkCiAgMgoqQUNUSVZFCiA3MAogICAgIDAKICAwCkVORFRBQgogIDAKVEFCTEUKICAyCkxUWVBFCiAgNQoyMgozMzAKMAoxMDAKQWNEYlN5bWJvbFRhYmxlCiA3MAogICAgIDEKICAwCkxUWVBFCiAgNQoyMwozMzAKMjEKMTAwCkFjRGJTeW1ib2xUYWJsZVJlY29yZAoxMDAKQWNEYkxpbmV0eXBlVGFibGVSZWNvcmQKICAyCkJZQkxPQ0sKIDcwCiAgICAgMAogIDMKCiA3MgogICAgNjUKIDczCiAgICAgMAogNDAKMC4wCiAgMApMVFlQRQogIDUKMjQKMzMwCjIxCjEwMApBY0RiU3ltYm9sVGFibGVSZWNvcmQKMTAwCkFjRGJMaW5ldHlwZVRhYmxlUmVjb3JkCiAgMgpCWUxBWUVSCiA3MAogICAgIDAKICAzCgogNzIKICAgIDY1CiA3MwogICAgIDAKIDQwCjAuMAogIDAKTFRZUEUKICA1CjI1CjMzMAoyMQoxMDAKQWNEYlN5bWJvbFRhYmxlUmVjb3JkCjEwMApBY0RiTGluZXR5cGVUYWJsZVJlY29yZAogIDIKQ09OVElOVU9VUwogNzAKICAgICAwCiAgMwpTb2xpZCBsaW5lCiA3MgogICAgNjUKIDczCiAgICAgMAogNDAKMC4wCiAgMApFTkRUQUIKICAwClRBQkxFCiAgMgpMQVlFUgogIDUKQTA5CjMzMAowCjEwMApBY0RiU3ltYm9sVGFibGUKIDcwCjIKICAwCkxBWUVSCiAgNQpBMEEKMzMwCkEwOQoxMDAKQWNEYlN5bWJvbFRhYmxlUmVjb3JkCjEwMApBY0RiTGF5ZXJUYWJsZVJlY29yZAogIDIKMAogNzAKICAgMAogNjIKICAgNwogIDYKQ09OVElOVU9VUwogIDAKTEFZRVIKICA1CkEwQgozMzAKQTA5CjEwMApBY0RiU3ltYm9sVGFibGVSZWNvcmQKMTAwCkFjRGJMYXllclRhYmxlUmVjb3JkCiAgMgpub25lCiA3MAogICAgMAogNjIKICAgIDcKICA2CkNPTlRJTlVPVVMKICAwCkVORFRBQgogIDAKVEFCTEUKICAyClNUWUxFCiAgNQo3MAozMzAKMAoxMDAKQWNEYlN5bWJvbFRhYmxlCiA3MAogICAgIDIKICAwClNUWUxFCiAgNQo3MQozMzAKNzAKMTAwCkFjRGJTeW1ib2xUYWJsZVJlY29yZAoxMDAKQWNEYlRleHRTdHlsZVRhYmxlUmVjb3JkCiAgMgpTVEFOREFSRAogNzAKICAgICAwCiA0MAowLjAKIDQxCjEuMAogNTAKMC4wCiA3MQogICAgIDAKIDQyCjIuNQogIDMKYXJpYWwudHRmCiAgNAoKICAwClNUWUxFCiAgNQo3MgozMzAKNzAKMTAwCkFjRGJTeW1ib2xUYWJsZVJlY29yZAoxMDAKQWNEYlRleHRTdHlsZVRhYmxlUmVjb3JkCiAgMgpBTk5PVEFUSVZFCiA3MAogICAgIDAKIDQwCjAuMAogNDEKMS4wCiA1MAowLjAKIDcxCiAgICAgMAogNDIKMi41CiAgMwphcmlhbC50dGYKICA0CgogIDAKRU5EVEFCCiAgMApUQUJMRQogIDIKVklFVwogIDUKNzMKMzMwCjAKMTAwCkFjRGJTeW1ib2xUYWJsZQogNzAKICAgICAwCiAgMApFTkRUQUIKICAwClRBQkxFCiAgMgpVQ1MKICA1Cjc0CjMzMAowCjEwMApBY0RiU3ltYm9sVGFibGUKIDcwCiAgICAgMAogIDAKRU5EVEFCCiAgMApUQUJMRQogIDIKQVBQSUQKICA1Cjc1CjMzMAowCjEwMApBY0RiU3ltYm9sVGFibGUKIDcwCiAgICAgMgogIDAKQVBQSUQKICA1Cjc2CjMzMAo3NQoxMDAKQWNEYlN5bWJvbFRhYmxlUmVjb3JkCjEwMApBY0RiUmVnQXBwVGFibGVSZWNvcmQKICAyCkFDQUQKIDcwCiAgICAgMAogIDAKQVBQSUQKICA1Cjc3CjMzMAo3NQoxMDAKQWNEYlN5bWJvbFRhYmxlUmVjb3JkCjEwMApBY0RiUmVnQXBwVGFibGVSZWNvcmQKICAyCkFDQURBTk5PVEFUSVZFCiA3MAogICAgIDAKICAwCkVORFRBQgogIDAKVEFCTEUKICAyCkRJTVNUWUxFCiAgNQo3OAozMzAKMAoxMDAKQWNEYlN5bWJvbFRhYmxlCiA3MAogICAgIDIKICAwCkRJTVNUWUxFCjEwNQo3OQozMzAKNzgKMTAwCkFjRGJTeW1ib2xUYWJsZVJlY29yZAoxMDAKQWNEYkRpbVN0eWxlVGFibGVSZWNvcmQKICAyClNUQU5EQVJECiA3MAogICAgIDAKICAzCgogIDQKCiAgNQoKICA2CgogIDcKCiA0MAowLjAKIDQxCjIuNQogNDIKMC42MjUKIDQzCjMuNzUKIDQ0CjEuMjUKIDQ1CjAuMAogNDYKMC4wCiA0NwowLjAKIDQ4CjAuMAoxNDAKMi41CjE0MQoyLjUKMTQyCjAuMAoxNDMKMC4wMzkzNzAwNzg3NDAxNgoxNDQKMS4wCjE0NQowLjAKMTQ2CjEuMAoxNDcKMC42MjUKIDcxCiAgICAgMAogNzIKICAgICAwCiA3MwogICAgIDAKIDc0CiAgICAgMAogNzUKICAgICAwCiA3NgogICAgIDAKIDc3CiAgICAgMQogNzgKICAgICA4CjE3MAogICAgIDAKMTcxCiAgICAgMwoxNzIKICAgICAxCjE3MwogICAgIDAKMTc0CiAgICAgMAoxNzUKICAgICAwCjE3NgogICAgIDAKMTc3CiAgICAgMAoxNzgKICAgICAwCjI3MAogICAgIDIKMjcxCiAgICAgMgoyNzIKICAgICAyCjI3MwogICAgIDIKMjc0CiAgICAgMwozNDAKNzEKMjc1CiAgICAgMAoyODAKICAgICAwCjI4MQogICAgIDAKMjgyCiAgICAgMAoyODMKICAgICAwCjI4NAogICAgIDgKMjg1CiAgICAgMAoyODYKICAgICAwCjI4NwogICAgIDMKMjg4CiAgICAgMAogIDAKRU5EVEFCCiAgMApUQUJMRQogIDIKQkxPQ0tfUkVDT1JECiAgNQpBMDEKMzMwCjAKMTAwCkFjRGJTeW1ib2xUYWJsZQogIDcwCjUKICAwCkJMT0NLX1JFQ09SRAogIDUKQTAyCjMzMApBMDEKMTAwCkFjRGJTeW1ib2xUYWJsZVJlY29yZAoxMDAKQWNEYkJsb2NrVGFibGVSZWNvcmQKICAyCipNT0RFTF9TUEFDRQogIDAKQkxPQ0tfUkVDT1JECiAgNQpBMDMKMzMwCkEwMQoxMDAKQWNEYlN5bWJvbFRhYmxlUmVjb3JkCjEwMApBY0RiQmxvY2tUYWJsZVJlY29yZAogIDIKKlBBUEVSX1NQQUNFCiAgMApFTkRUQUIKICAwCkVORFNFQwogIDAKU0VDVElPTgogIDIKQkxPQ0tTCiAgMApCTE9DSwogIDUKQTA0CjMzMApBMDIKMTAwCkFjRGJFbnRpdHkKICA4CjAKMTAwCkFjRGJCbG9ja0JlZ2luCiAgMgoqTU9ERUxfU1BBQ0UKIDcwCiAgIDAKIDEwCjAKIDIwCjAKIDMwCjAKICAzCipNT0RFTF9TUEFDRQogIDEKIAogIDAKRU5EQkxLCiAgNQpBMDUKMzMwCkEwMgoxMDAKQWNEYkVudGl0eQogIDgKMAoxMDAKQWNEYkJsb2NrRW5kCiAgMApCTE9DSwogIDUKQTA2CjMzMApBMDMKMTAwCkFjRGJFbnRpdHkKIDY3CjEKICA4CjAKMTAwCkFjRGJCbG9ja0JlZ2luCiAgMgoqUEFQRVJfU1BBQ0UKIDcwCiAgIDAKIDEwCjAKIDIwCjAKIDMwCjAKICAzCipQQVBFUl9TUEFDRQogIDEKIAogIDAKRU5EQkxLCiAgNQpBMDcKMzMwCkEwMwoxMDAKQWNEYkVudGl0eQogNjcKICAgIDEKICA4CjAKMTAwCkFjRGJCbG9ja0VuZAogIDAKRU5EU0VDCiAgMApTRUNUSU9OCiAgMgpFTlRJVElFUwogIDAKQ0lSQ0xFCiAgNQpBMDgKMzMwCkEwMgoxMDAKQWNEYkVudGl0eQogIDgKbm9uZQoxMDAKQWNEYkNpcmNsZQogMTAKMTAuMDAwMDAwMDAwCiAyMAoxMC4wMDAwMDAwMDAKIDMwCjAuMDAwMDAwMDAwCiA0MAo0LjAwMDAwMDAwMAogIDAKRU5EU0VDCiAgMApTRUNUSU9OCiAgMgpPQkpFQ1RTCiAgMApESUNUSU9OQVJZCiAgNQpGMDAwCjMzMAowCjEwMApBY0RiRGljdGlvbmFyeQogIDMKQUNBRF9HUk9VUAozNTAKRjAwMQogIDAKRElDVElPTkFSWQogIDUKRjAwMQozMzAKRjAwMAoxMDAKQWNEYkRpY3Rpb25hcnkKICAwCkVORFNFQwogIDAKRU9G",
+    "receipt": {
+      "mode": "circle",
+      "status": "ok",
+      "version": [
+        "1",
+        "0",
+        "0",
+        "",
+        "https://code.launchpad.net/~vcs-imports/freecad/trunk",
+        "2026/08/25 11:49:11"
+      ],
+      "gui_up": false,
+      "native_curve": {
+        "radius": 4.0,
+        "center": [
+          10.0,
+          10.0,
+          0.0
+        ],
+        "length": 25.132741228718345
+      },
+      "returncode": 0,
+      "elapsed_s": 0.226302,
+      "stderr": "",
+      "stdout": ""
+    }
+  },
+  "native_evidence_scope": "unsigned recorded producer evidence and payload readback, not cryptographic attestation",
+  "source_unchanged": true,
+  "existing_destination_unchanged": null
+}
