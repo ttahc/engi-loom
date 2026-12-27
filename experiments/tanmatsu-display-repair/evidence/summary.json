@@ -1,0 +1,223 @@
+{
+  "source_package_sha256": "d781062ba513b54a08fff283b924d307d71da723c090a284df586cdf7f0eb2d8",
+  "assertions": {
+    "two_actual_bad_inputs_repaired_and_full_verified": true,
+    "explicit_repairs_only_two_text_fields": true,
+    "stored_repairs_only_one_text_field": true,
+    "all_non_target_dxf_bytes_verified": true,
+    "actual_wrong_model_no_annotation_mask": true,
+    "stale_section_not_hidden_by_text_only": true,
+    "authorized_reference_recovers_stale_actual_section": true,
+    "unknown_format_not_destroyed": true,
+    "already_correct_no_edit": true,
+    "all_inputs_unchanged": true
+  },
+  "passed": 10,
+  "total": 10,
+  "cases": {
+    "explicit-wrong": {
+      "status": "REPAIRED",
+      "pre_old": "PASS",
+      "pre_display": "FAIL",
+      "post_status": "PASS",
+      "published": true,
+      "input_unchanged": true,
+      "output_hashes": {
+        "inventory.csv": "cc0c7a9a2d543c87d8e1b2d54cecc154aeb62691d47f3700b9e6a7b7b622b2cd",
+        "section.dxf": "87936367150b00fadd0123a92b51d18c22ec82a2a03214593e6322b493e1d1ef",
+        "assembly.step": "fff2ff740fb77aded6b26d202880d2682ca68a4ade027896c5fea2979ad476c2",
+        "speaker_adapter.step": "4695014cf4eb6fb06d8489ba42846fc60c47a1deb021f498316c3eb71b8bd259",
+        "NOTICE.txt": "46ae0b4f524af8fda9c53c198b31e27f2a6752c76a0b8cd072304723524c7f63",
+        "LICENSE-CERN-OHL-P-2.0": "6e471d647db50527d0c75ee5f1a55a74012ab177c73282bef0bdc7f6562b7ded"
+      },
+      "timings_s": {
+        "diagnosis": 14.78992,
+        "repair": 0.355665,
+        "independent_verification": 15.693774,
+        "total_wall": 30.852753
+      },
+      "remaining": [],
+      "repair_evidence": {
+        "targets": [
+          {
+            "type": "DIMENSION",
+            "handle": "3B",
+            "before": "0.6",
+            "after": "<>",
+            "group_code": 1,
+            "value_line_1based": 2804
+          },
+          {
+            "type": "MTEXT",
+            "handle": "62",
+            "before": "0.6",
+            "after": "0,8",
+            "group_code": 1,
+            "value_line_1based": 2456
+          }
+        ],
+        "all_non_target_DXF_bytes_preserved": true,
+        "before_sha256": "b58a253a3d439f6fe0c4a95fbd237e3102358c9e759fc219dd369a1665c18ff6",
+        "after_sha256": "87936367150b00fadd0123a92b51d18c22ec82a2a03214593e6322b493e1d1ef"
+      },
+      "model_evidence": null
+    },
+    "stored-wrong": {
+      "status": "REPAIRED",
+      "pre_old": "PASS",
+      "pre_display": "FAIL",
+      "post_status": "PASS",
+      "published": true,
+      "input_unchanged": true,
+      "output_hashes": {
+        "inventory.csv": "cc0c7a9a2d543c87d8e1b2d54cecc154aeb62691d47f3700b9e6a7b7b622b2cd",
+        "section.dxf": "b3850c9e02ec46ecefc28cb6b0d0100e595018c7ed817dd72f826f94763fd303",
+        "assembly.step": "fff2ff740fb77aded6b26d202880d2682ca68a4ade027896c5fea2979ad476c2",
+        "speaker_adapter.step": "4695014cf4eb6fb06d8489ba42846fc60c47a1deb021f498316c3eb71b8bd259",
+        "NOTICE.txt": "46ae0b4f524af8fda9c53c198b31e27f2a6752c76a0b8cd072304723524c7f63",
+        "LICENSE-CERN-OHL-P-2.0": "6e471d647db50527d0c75ee5f1a55a74012ab177c73282bef0bdc7f6562b7ded"
+      },
+      "timings_s": {
+        "diagnosis": 17.853731,
+        "repair": 0.532156,
+        "independent_verification": 14.910993,
+        "total_wall": 33.323939
+      },
+      "remaining": [],
+      "repair_evidence": {
+        "targets": [
+          {
+            "type": "MTEXT",
+            "handle": "4C",
+            "before": "0.6",
+            "after": "0,8",
+            "group_code": 1,
+            "value_line_1based": 2058
+          }
+        ],
+        "all_non_target_DXF_bytes_preserved": true,
+        "before_sha256": "7874f497c3037019d61391f429de0a0ddb881e36645e56eaef24558d640f274e",
+        "after_sha256": "b3850c9e02ec46ecefc28cb6b0d0100e595018c7ed817dd72f826f94763fd303"
+      },
+      "model_evidence": null
+    },
+    "model-wrong": {
+      "status": "INCOMPLETE",
+      "pre_old": "INCOMPLETE",
+      "pre_display": "PASS",
+      "post_status": null,
+      "published": false,
+      "input_unchanged": true,
+      "output_hashes": null,
+      "timings_s": {
+        "diagnosis": 14.970867,
+        "total_wall": 17.64919
+      },
+      "remaining": [
+        "historical engineering contract is not satisfied; do not alter annotation to mask it"
+      ],
+      "repair_evidence": null,
+      "model_evidence": {
+        "actual_solid_valid": true,
+        "actual_volume_mm3": 1825.3958017774974,
+        "actual_floor_plane_areas_mm2": {
+          "0.6": 214.48242615434935,
+          "0.8": null
+        }
+      }
+    },
+    "stale-section": {
+      "status": "INCOMPLETE",
+      "pre_old": "FAIL",
+      "pre_display": "FAIL",
+      "post_status": null,
+      "published": false,
+      "input_unchanged": true,
+      "output_hashes": null,
+      "timings_s": {
+        "diagnosis": 15.87301,
+        "total_wall": 18.022543
+      },
+      "remaining": [
+        "historical engineering contract is not satisfied; do not alter annotation to mask it"
+      ],
+      "repair_evidence": null,
+      "model_evidence": {
+        "actual_solid_valid": true,
+        "actual_volume_mm3": 1868.2922870083605,
+        "actual_floor_plane_areas_mm2": {
+          "0.6": null,
+          "0.8": 214.48242615434935
+        }
+      }
+    },
+    "unknown-format": {
+      "status": "PARTIAL_VERIFIED",
+      "pre_old": "PASS",
+      "pre_display": "INCOMPLETE",
+      "post_status": null,
+      "published": false,
+      "input_unchanged": true,
+      "output_hashes": null,
+      "timings_s": {
+        "diagnosis": 14.52425,
+        "total_wall": 14.532979
+      },
+      "remaining": [
+        "display grammar or text evidence not established; preserve representation"
+      ],
+      "repair_evidence": null,
+      "model_evidence": null
+    },
+    "original": {
+      "status": "ALREADY_VALID",
+      "pre_old": "PASS",
+      "pre_display": "PASS",
+      "post_status": null,
+      "published": false,
+      "input_unchanged": true,
+      "output_hashes": null,
+      "timings_s": {
+        "diagnosis": 15.690019,
+        "total_wall": 15.696259
+      },
+      "remaining": [],
+      "repair_evidence": null,
+      "model_evidence": null
+    },
+    "stale-restore-authorized": {
+      "status": "REPAIRED",
+      "pre_old": "FAIL",
+      "pre_display": "FAIL",
+      "post_status": "PASS",
+      "published": true,
+      "input_unchanged": true,
+      "output_hashes": {
+        "inventory.csv": "cc0c7a9a2d543c87d8e1b2d54cecc154aeb62691d47f3700b9e6a7b7b622b2cd",
+        "section.dxf": "1a2d9f8fa06a2f80d17afc522bf18063a9fc5492aa7b02c272ac7979d8554079",
+        "assembly.step": "fff2ff740fb77aded6b26d202880d2682ca68a4ade027896c5fea2979ad476c2",
+        "speaker_adapter.step": "4695014cf4eb6fb06d8489ba42846fc60c47a1deb021f498316c3eb71b8bd259",
+        "NOTICE.txt": "46ae0b4f524af8fda9c53c198b31e27f2a6752c76a0b8cd072304723524c7f63",
+        "LICENSE-CERN-OHL-P-2.0": "6e471d647db50527d0c75ee5f1a55a74012ab177c73282bef0bdc7f6562b7ded"
+      },
+      "timings_s": {
+        "diagnosis": 15.853984,
+        "repair": 0.008349,
+        "independent_verification": 15.782896,
+        "total_wall": 31.658631
+      },
+      "remaining": [],
+      "repair_evidence": {
+        "authorized_strategy": "restore_exact_reference_section",
+        "all_five_other_members_match_reference": true,
+        "reference_zip_sha256": "d781062ba513b54a08fff283b924d307d71da723c090a284df586cdf7f0eb2d8",
+        "previous_drawing_failure_fields": [
+          "drawing_actual_dimension",
+          "drawing_actual_section_lines"
+        ],
+        "restored_section_sha256": "1a2d9f8fa06a2f80d17afc522bf18063a9fc5492aa7b02c272ac7979d8554079"
+      },
+      "model_evidence": null
+    }
+  }
+}

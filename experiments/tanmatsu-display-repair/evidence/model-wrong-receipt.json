@@ -1,0 +1,96 @@
+{
+  "status": "INCOMPLETE",
+  "published": false,
+  "remaining": [
+    "historical engineering contract is not satisfied; do not alter annotation to mask it"
+  ],
+  "paid_api_calls": 0,
+  "charge_estimate": null,
+  "timings_s": {
+    "diagnosis": 14.970867,
+    "total_wall": 17.64919
+  },
+  "input_hashes": {
+    "inventory.csv": "cc0c7a9a2d543c87d8e1b2d54cecc154aeb62691d47f3700b9e6a7b7b622b2cd",
+    "section.dxf": "1a2d9f8fa06a2f80d17afc522bf18063a9fc5492aa7b02c272ac7979d8554079",
+    "assembly.step": "fff2ff740fb77aded6b26d202880d2682ca68a4ade027896c5fea2979ad476c2",
+    "speaker_adapter.step": "aabf1f20568a6b4aa2fa840f0dc5417279a0e0b1e87eed3a9284cf2ffc456ceb",
+    "NOTICE.txt": "46ae0b4f524af8fda9c53c198b31e27f2a6752c76a0b8cd072304723524c7f63",
+    "LICENSE-CERN-OHL-P-2.0": "6e471d647db50527d0c75ee5f1a55a74012ab177c73282bef0bdc7f6562b7ded"
+  },
+  "request": {
+    "strategy": "display_text_only",
+    "authorized_scope": "dimension_group1_and_associated_text_group1",
+    "target_mm": 0.8
+  },
+  "pre": {
+    "status": "INCOMPLETE",
+    "old_status": "INCOMPLETE",
+    "display_gate": {
+      "status": "PASS",
+      "actual_measurement_mm": 0.8,
+      "dimtype": 0,
+      "layer": "INSPECTION",
+      "declared_text": {
+        "status": "PASS",
+        "raw": "<>",
+        "mode": "default actual measurement"
+      },
+      "associated_block": "*D1",
+      "stored_texts": [
+        {
+          "entity_type": "MTEXT",
+          "raw": "0,8",
+          "plain": "0,8"
+        }
+      ],
+      "stored_display": {
+        "status": "PASS",
+        "raw": "0,8",
+        "value_mm": "0.8",
+        "reason": null
+      }
+    },
+    "wall_s": 14.817252,
+    "old_returncode": 3,
+    "old_full_receipt": {
+      "status": "INCOMPLETE",
+      "accepted_artifact": false,
+      "limitations": [
+        "upstream change request",
+        "speaker or PCB fit",
+        "acoustic or load suitability",
+        "complete device assembly",
+        "original BOM or manufacturing drawing",
+        "parametric source edit"
+      ],
+      "paid_api_calls": 0,
+      "charge_estimate": null,
+      "environment": {
+        "python": "3.12.16",
+        "cadquery": "2.7.0",
+        "ocp": "7.8.1.1",
+        "ezdxf": "1.4.5"
+      },
+      "reason": "ValueError: floor selection ambiguous or absent",
+      "input_hashes": {
+        "upstream.FCStd": "0adaae78834c6298c1e16d8a454e0749c167caf44557b1ddd3e03527712b34df",
+        "speaker_adapter.step": "aabf1f20568a6b4aa2fa840f0dc5417279a0e0b1e87eed3a9284cf2ffc456ceb",
+        "spacer.step": "a6577c1ab12c8f373eb3ed857f0acd58236d84578e91fa3042abc73bba966f3f"
+      },
+      "source_unchanged": true,
+      "wall_s": 13.546858,
+      "cpu_s": 14.3632
+    }
+  },
+  "model_evidence": {
+    "actual_solid_valid": true,
+    "actual_volume_mm3": 1825.3958017774974,
+    "actual_floor_plane_areas_mm2": {
+      "0.6": 214.48242615434935,
+      "0.8": null
+    }
+  },
+  "suggested_next": "reconcile the actual model/assembly/drawing revision under explicit geometry authorization; restore exact accepted reference section only when non-drawing members match and only section checks fail",
+  "candidate_unchanged": true
+}

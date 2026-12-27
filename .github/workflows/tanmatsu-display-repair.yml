@@ -1,0 +1,35 @@
+name: Tanmatsu authorized display and reference repair
+on:
+  push:
+    branches: [research/tanmatsu-display-repair-v01]
+    paths:
+      - experiments/tanmatsu-display-repair/**
+      - .github/workflows/tanmatsu-display-repair.yml
+permissions:
+  contents: read
+jobs:
+  replay:
+    runs-on: ubuntu-24.04
+    timeout-minutes: 12
+    steps:
+      - uses: actions/checkout@de0fac2e4500dabe0009e67214ff5f5447ce83dd
+        with:
+          persist-credentials: false
+      - uses: actions/setup-python@a309ff8b426b58ec0e2a45f0f869d46889d02405
+        with:
+          python-version: '3.12.16'
+          architecture: x64
+      - run: |
+          python -m pip install --only-binary=:all: -r requirements-research.txt -r experiments/step-assembly-matched-contract/requirements-step.txt
+          python -m pip check
+      - working-directory: experiments/tanmatsu-display-repair
+        run: |
+          sh ../public-tanmatsu-subset/fetch_inputs.sh ci-inputs
+          sha256sum -c evidence/archives.sha256
+          python -B test_repair.py --inputs ci-inputs --package ../public-tanmatsu-subset/evidence/package.zip --out ci-run
+          for n in explicit stored; do
+            mkdir "archive-$n"
+            unzip -q "evidence/repaired-$n.zip" -d "archive-$n"
+            python -B ../tanmatsu-display-gate/dimension_gate.py verify --inputs ci-inputs --package-dir "archive-$n" > "archive-$n.json"
+            python -B -c 'import json,sys; from pathlib import Path; n=sys.argv[1]; r=json.load(open(f"archive-{n}.json")); receipt=json.load(open(f"evidence/{n}-wrong-receipt.json")); assert r["status"]=="PASS" and all(r["old_full_receipt"]["output_hashes"][k]==h for k,h in receipt["output_hashes"].items()); assert Path(f"archive-{n}/REPAIR-NOTICE.txt").read_bytes()==Path("REPAIR-NOTICE.txt").read_bytes(); print("archived repaired package independently verified:",n)' "$n"
+          done

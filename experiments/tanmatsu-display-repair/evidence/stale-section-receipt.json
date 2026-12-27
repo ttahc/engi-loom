@@ -1,0 +1,514 @@
+{
+  "status": "INCOMPLETE",
+  "published": false,
+  "remaining": [
+    "historical engineering contract is not satisfied; do not alter annotation to mask it"
+  ],
+  "paid_api_calls": 0,
+  "charge_estimate": null,
+  "timings_s": {
+    "diagnosis": 15.87301,
+    "total_wall": 18.022543
+  },
+  "input_hashes": {
+    "inventory.csv": "cc0c7a9a2d543c87d8e1b2d54cecc154aeb62691d47f3700b9e6a7b7b622b2cd",
+    "section.dxf": "89970d44aafd968220602f84eeb6b3781270c2651999877c8927dbcb60143780",
+    "assembly.step": "fff2ff740fb77aded6b26d202880d2682ca68a4ade027896c5fea2979ad476c2",
+    "speaker_adapter.step": "4695014cf4eb6fb06d8489ba42846fc60c47a1deb021f498316c3eb71b8bd259",
+    "NOTICE.txt": "46ae0b4f524af8fda9c53c198b31e27f2a6752c76a0b8cd072304723524c7f63",
+    "LICENSE-CERN-OHL-P-2.0": "6e471d647db50527d0c75ee5f1a55a74012ab177c73282bef0bdc7f6562b7ded"
+  },
+  "request": {
+    "strategy": "display_text_only",
+    "authorized_scope": "dimension_group1_and_associated_text_group1",
+    "target_mm": 0.8
+  },
+  "pre": {
+    "status": "FAIL",
+    "old_status": "FAIL",
+    "display_gate": {
+      "status": "FAIL",
+      "actual_measurement_mm": 0.6,
+      "dimtype": 0,
+      "layer": "INSPECTION",
+      "declared_text": {
+        "status": "PASS",
+        "raw": "<>",
+        "mode": "default actual measurement"
+      },
+      "associated_block": "*D1",
+      "stored_texts": [
+        {
+          "entity_type": "MTEXT",
+          "raw": "0,6",
+          "plain": "0,6"
+        }
+      ],
+      "stored_display": {
+        "status": "FAIL",
+        "raw": "0,6",
+        "value_mm": "0.6",
+        "reason": "known wrong decimal display"
+      }
+    },
+    "wall_s": 15.756125,
+    "old_returncode": 2,
+    "old_full_receipt": {
+      "status": "FAIL",
+      "accepted_artifact": false,
+      "limitations": [
+        "upstream change request",
+        "speaker or PCB fit",
+        "acoustic or load suitability",
+        "complete device assembly",
+        "original BOM or manufacturing drawing",
+        "parametric source edit"
+      ],
+      "paid_api_calls": 0,
+      "charge_estimate": null,
+      "environment": {
+        "python": "3.12.16",
+        "cadquery": "2.7.0",
+        "ocp": "7.8.1.1",
+        "ezdxf": "1.4.5"
+      },
+      "checks": {
+        "actual_single_label": true,
+        "valid_speaker": true,
+        "floor_z_area": true,
+        "same_outer_envelope": true,
+        "delta_volume": true,
+        "no_lost_material": true,
+        "exact_added_volume": true,
+        "delta_footprint": true,
+        "no_added_intersection": true,
+        "selected_paths_only": true,
+        "raw_occurrence_names": true,
+        "spacer_placement": true,
+        "spacer_geometry": true,
+        "speaker_adapter_placement": true,
+        "speaker_adapter_geometry": true,
+        "derived_inventory_matches_assembly_and_part_bytes": true,
+        "drawing_audit": true,
+        "drawing_units_mm": true,
+        "drawing_actual_section_lines": false,
+        "drawing_actual_dimension": false,
+        "license_notice_present": true
+      },
+      "speaker_before": {
+        "valid": true,
+        "solids": 1,
+        "volume": 1825.3958017774974,
+        "integration_estimate": 4.104021197608401e-16,
+        "center": [
+          1.371179911710553,
+          -0.01368499355948432,
+          1.9731009351390327
+        ],
+        "bbox": [
+          -13.25,
+          -18.25,
+          0.0,
+          23.25,
+          18.25,
+          4.2
+        ],
+        "area": 2300.9688576624458,
+        "face_types": {
+          "PLANE": 16,
+          "CYLINDER": 2
+        },
+        "default_volume": 1825.395801777478
+      },
+      "speaker_after": {
+        "valid": true,
+        "solids": 1,
+        "volume": 1868.2922870083605,
+        "integration_estimate": 3.031434779788419e-16,
+        "center": [
+          1.7097263198744397,
+          -0.0674239911064701,
+          1.9438702008254798
+        ],
+        "bbox": [
+          -13.25,
+          -18.25,
+          0.0,
+          23.25,
+          18.25,
+          4.2
+        ],
+        "area": 2295.853045148541,
+        "face_types": {
+          "PLANE": 16,
+          "CYLINDER": 2
+        },
+        "default_volume": 1868.2922870083396
+      },
+      "added_volume": 42.89648523086973,
+      "actual_delta_volume": 42.89648523087078,
+      "added_intersections": {
+        "case": 0.0,
+        "spacer": 0.0
+      },
+      "assembly": {
+        "spacer": {
+          "position": [
+            0.0,
+            0.0,
+            0.0
+          ],
+          "rotation": [
+            0.0,
+            -0.0,
+            0.0
+          ],
+          "expected": {
+            "valid": true,
+            "solids": 1,
+            "volume": 6220.2276541636675,
+            "integration_estimate": 2.896922206508986e-15,
+            "center": [
+              -3.9946849512905787,
+              3.9375179587468296,
+              1.1823847142924466
+            ],
+            "bbox": [
+              -59.1,
+              -65.0,
+              -3.8000000000000003,
+              59.5,
+              65.0,
+              2.4
+            ],
+            "area": 9024.87821803226,
+            "face_types": {
+              "PLANE": 183,
+              "CYLINDER": 77
+            },
+            "default_volume": 6220.227654163183
+          },
+          "actual": {
+            "valid": true,
+            "solids": 1,
+            "volume": 6220.227654163369,
+            "integration_estimate": 2.896922206508986e-15,
+            "center": [
+              -3.9946849512910694,
+              3.937517958745755,
+              1.1823847142924435
+            ],
+            "bbox": [
+              -59.1,
+              -65.0,
+              -3.8000000000000003,
+              59.5,
+              65.0,
+              2.4
+            ],
+            "area": 9024.878218032278,
+            "face_types": {
+              "PLANE": 183,
+              "CYLINDER": 77
+            },
+            "default_volume": 6220.227654163151
+          }
+        },
+        "speaker_adapter": {
+          "position": [
+            29.6,
+            -40.2,
+            -5.8
+          ],
+          "rotation": [
+            0.0,
+            -0.0,
+            0.0
+          ],
+          "expected": {
+            "valid": true,
+            "solids": 1,
+            "volume": 1868.2922870083605,
+            "integration_estimate": 3.031434779788419e-16,
+            "center": [
+              1.7097263198744397,
+              -0.0674239911064701,
+              1.9438702008254798
+            ],
+            "bbox": [
+              -13.25,
+              -18.25,
+              0.0,
+              23.25,
+              18.25,
+              4.2
+            ],
+            "area": 2295.853045148541,
+            "face_types": {
+              "PLANE": 16,
+              "CYLINDER": 2
+            },
+            "default_volume": 1868.2922870083396
+          },
+          "actual": {
+            "valid": true,
+            "solids": 1,
+            "volume": 1868.2922870083605,
+            "integration_estimate": 3.031434779788419e-16,
+            "center": [
+              1.7097263198744397,
+              -0.0674239911064701,
+              1.9438702008254798
+            ],
+            "bbox": [
+              -13.25,
+              -18.25,
+              0.0,
+              23.25,
+              18.25,
+              4.2
+            ],
+            "area": 2295.853045148541,
+            "face_types": {
+              "PLANE": 16,
+              "CYLINDER": 2
+            },
+            "default_volume": 1868.2922870083396
+          }
+        }
+      },
+      "drawing": {
+        "checks": {
+          "audit": true,
+          "units_mm": true,
+          "actual_section_lines": false,
+          "actual_dimension": false
+        },
+        "segments": [
+          [
+            [
+              -13.25,
+              0.0
+            ],
+            [
+              -13.25,
+              4.2
+            ]
+          ],
+          [
+            [
+              -13.25,
+              0.0
+            ],
+            [
+              -10.17,
+              0.0
+            ]
+          ],
+          [
+            [
+              -13.25,
+              4.2
+            ],
+            [
+              -10.17,
+              4.2
+            ]
+          ],
+          [
+            [
+              -10.17,
+              0.0
+            ],
+            [
+              -10.17,
+              4.2
+            ]
+          ],
+          [
+            [
+              10.17,
+              0.0
+            ],
+            [
+              10.17,
+              0.6
+            ]
+          ],
+          [
+            [
+              10.17,
+              0.0
+            ],
+            [
+              23.25,
+              0.0
+            ]
+          ],
+          [
+            [
+              10.17,
+              0.6
+            ],
+            [
+              22.25,
+              0.6
+            ]
+          ],
+          [
+            [
+              22.25,
+              0.6
+            ],
+            [
+              22.25,
+              4.2
+            ]
+          ],
+          [
+            [
+              22.25,
+              4.2
+            ],
+            [
+              23.25,
+              4.2
+            ]
+          ],
+          [
+            [
+              23.25,
+              0.0
+            ],
+            [
+              23.25,
+              4.2
+            ]
+          ]
+        ],
+        "dimension_mm": 0.6,
+        "anchors": [
+          [
+            18.0,
+            0.0,
+            0.0
+          ],
+          [
+            18.0,
+            0.6,
+            0.0
+          ]
+        ]
+      },
+      "source_author_bodies": {
+        "spacer": {
+          "body": "Body",
+          "label": "spacer",
+          "placement_raw": {
+            "Px": "0.0000000000000000",
+            "Py": "0.0000000000000000",
+            "Pz": "0.0000000000000000",
+            "Q0": "0.0000000000000000",
+            "Q1": "0.0000000000000000",
+            "Q2": "0.0000000000000000",
+            "Q3": "1.0000000000000000",
+            "A": "0.0000000000000000",
+            "Ox": "0.0000000000000000",
+            "Oy": "0.0000000000000000",
+            "Oz": "1.0000000000000000"
+          },
+          "cached_brep_sha256": "35d4015fca2bbc4fef64fbfc4ad9b3a33de80b49fb66fd8b3bfc5086aa9feeed"
+        },
+        "speaker_adapter": {
+          "body": "Body002",
+          "label": "speaker_adapter",
+          "placement_raw": {
+            "Px": "29.6000000000000050",
+            "Py": "-40.1999999999999957",
+            "Pz": "-5.8000000000000007",
+            "Q0": "0.0000000000000000",
+            "Q1": "0.0000000000000000",
+            "Q2": "0.0000000000000000",
+            "Q3": "1.0000000000000000",
+            "A": "0.0000000000000000",
+            "Ox": "0.0000000000000000",
+            "Oy": "0.0000000000000000",
+            "Oz": "1.0000000000000000"
+          },
+          "cached_brep_sha256": "5f34585c70b94ddbee8d48841e8d93ce68076cac303a07d1598cc23e21d96ab6"
+        },
+        "case": {
+          "body": "Body001",
+          "label": "case",
+          "placement_raw": {
+            "Px": "0.0000000000000000",
+            "Py": "0.0000000000000000",
+            "Pz": "-13.5999999999999996",
+            "Q0": "0.0000000000000000",
+            "Q1": "0.0000000000000000",
+            "Q2": "0.0000000000000000",
+            "Q3": "1.0000000000000000",
+            "A": "0.0000000000000000",
+            "Ox": "0.0000000000000000",
+            "Oy": "0.0000000000000000",
+            "Oz": "1.0000000000000000"
+          },
+          "cached_brep_sha256": "d038de29f9797a7de523b2b7ffbe689455ad857e9e5db6ccfeb73a837f3536a1"
+        }
+      },
+      "source_diagnostics": {
+        "spacer": {
+          "done": true,
+          "failures": ""
+        },
+        "speaker_adapter": {
+          "done": true,
+          "failures": ""
+        }
+      },
+      "part_diagnostics": {
+        "done": true,
+        "failures": ""
+      },
+      "assembly_diagnostics": {
+        "done": true,
+        "failures": ""
+      },
+      "output_hashes": {
+        "inventory.csv": "cc0c7a9a2d543c87d8e1b2d54cecc154aeb62691d47f3700b9e6a7b7b622b2cd",
+        "section.dxf": "89970d44aafd968220602f84eeb6b3781270c2651999877c8927dbcb60143780",
+        "assembly.step": "fff2ff740fb77aded6b26d202880d2682ca68a4ade027896c5fea2979ad476c2",
+        "speaker_adapter.step": "4695014cf4eb6fb06d8489ba42846fc60c47a1deb021f498316c3eb71b8bd259",
+        "NOTICE.txt": "46ae0b4f524af8fda9c53c198b31e27f2a6752c76a0b8cd072304723524c7f63",
+        "LICENSE-CERN-OHL-P-2.0": "6e471d647db50527d0c75ee5f1a55a74012ab177c73282bef0bdc7f6562b7ded"
+      },
+      "input_hashes": {
+        "upstream.FCStd": "0adaae78834c6298c1e16d8a454e0749c167caf44557b1ddd3e03527712b34df",
+        "speaker_adapter.step": "aabf1f20568a6b4aa2fa840f0dc5417279a0e0b1e87eed3a9284cf2ffc456ceb",
+        "spacer.step": "a6577c1ab12c8f373eb3ed857f0acd58236d84578e91fa3042abc73bba966f3f"
+      },
+      "source_unchanged": true,
+      "wall_s": 14.508609,
+      "cpu_s": 15.656124
+    }
+  },
+  "model_evidence": {
+    "actual_solid_valid": true,
+    "actual_volume_mm3": 1868.2922870083605,
+    "actual_floor_plane_areas_mm2": {
+      "0.6": null,
+      "0.8": 214.48242615434935
+    }
+  },
+  "suggested_next": "reconcile geometry revision with explicit authorization. A stale section can be restored only if the five other members equal the accepted reference; the exact official 0.6 part can be restored to the fixed accepted 0.8 part only if all five other members prove the accepted revision.",
+  "verified_reference_member_matches": {
+    "LICENSE-CERN-OHL-P-2.0": true,
+    "inventory.csv": true,
+    "speaker_adapter.step": true,
+    "assembly.step": true,
+    "NOTICE.txt": true,
+    "section.dxf": false
+  },
+  "verified_reference_scope": "byte equality to prior accepted package, not full current cross-file acceptance",
+  "candidate_unchanged": true
+}
