@@ -1,0 +1,309 @@
+{
+  "geometry_backend": "freecad",
+  "cases": {
+    "dxf-execute": {
+      "outcome": "ACCEPTED",
+      "reason": null,
+      "route": "ezdxf-direct",
+      "wall_s": 0.693544,
+      "cli_wall_s": 0.88292,
+      "timings_s": {
+        "selection": 3e-05,
+        "backend_load": 0.642174,
+        "execution": 0.031868,
+        "acceptance": 0.017583,
+        "total_wall": 0.693544,
+        "parent_cpu": 1.460414
+      },
+      "sha256": "b1b403dccfc6f976a8fdccce0f8bcc636ef3f56ef53cbd5849129e3d80f368fb",
+      "artifact_bytes": 16105,
+      "acceptance": "PASS",
+      "source_unchanged": true
+    },
+    "step-execute": {
+      "outcome": "ACCEPTED",
+      "reason": null,
+      "route": "bounded-STEP-split",
+      "wall_s": 2.945199,
+      "cli_wall_s": 3.527612,
+      "timings_s": {
+        "selection": 2.2e-05,
+        "backend_load": 2.184315,
+        "execution": 0.006622,
+        "acceptance": 0.753272,
+        "total_wall": 2.945199,
+        "parent_cpu": 2.727147
+      },
+      "sha256": "c834f32a96efd1ee445eebe0fa2e7a0ffa67347d8337359dd0b82d7a02015c24",
+      "artifact_bytes": 20251,
+      "acceptance": "PASS",
+      "source_unchanged": true
+    },
+    "dxf-verify": {
+      "outcome": "ACCEPTED",
+      "reason": null,
+      "route": "ezdxf-direct",
+      "wall_s": 0.317537,
+      "cli_wall_s": 0.486627,
+      "timings_s": {
+        "selection": 2.2e-05,
+        "backend_load": 0.304857,
+        "acceptance": 0.012045,
+        "total_wall": 0.317537,
+        "parent_cpu": 1.140471
+      },
+      "sha256": "b1b403dccfc6f976a8fdccce0f8bcc636ef3f56ef53cbd5849129e3d80f368fb",
+      "artifact_bytes": 16105,
+      "acceptance": "PASS",
+      "source_unchanged": true
+    },
+    "step-verify": {
+      "outcome": "ACCEPTED",
+      "reason": null,
+      "route": "bounded-STEP-split",
+      "wall_s": 3.1241,
+      "cli_wall_s": 3.859722,
+      "timings_s": {
+        "selection": 2.1e-05,
+        "backend_load": 2.189803,
+        "acceptance": 0.933017,
+        "total_wall": 3.1241,
+        "parent_cpu": 3.005009
+      },
+      "sha256": "c834f32a96efd1ee445eebe0fa2e7a0ffa67347d8337359dd0b82d7a02015c24",
+      "artifact_bytes": 20251,
+      "acceptance": "PASS",
+      "source_unchanged": true
+    },
+    "dxf-unproven": {
+      "outcome": "REJECTED",
+      "reason": "UNPROVEN_REQUIRED_SEMANTICS",
+      "route": null,
+      "wall_s": 0.000272,
+      "cli_wall_s": 0.069542,
+      "timings_s": {
+        "selection": 1.7e-05,
+        "total_wall": 0.000272,
+        "parent_cpu": 0.000271
+      },
+      "sha256": null,
+      "artifact_bytes": null,
+      "acceptance": null,
+      "source_unchanged": true
+    },
+    "step-no-split-auth": {
+      "outcome": "REJECTED",
+      "reason": "EXACT_SCOPE_AUTHORIZATION_REQUIRED",
+      "route": null,
+      "wall_s": 0.000252,
+      "cli_wall_s": 0.070344,
+      "timings_s": {
+        "selection": 2.1e-05,
+        "total_wall": 0.000252,
+        "parent_cpu": 0.00025
+      },
+      "sha256": null,
+      "artifact_bytes": null,
+      "acceptance": null,
+      "source_unchanged": true
+    },
+    "dxf-stale": {
+      "outcome": "INCOMPLETE",
+      "reason": "STALE_SOURCE",
+      "route": null,
+      "wall_s": 0.000994,
+      "cli_wall_s": 0.180053,
+      "timings_s": {
+        "selection": 2.3e-05,
+        "total_wall": 0.000994,
+        "parent_cpu": 0.001005
+      },
+      "sha256": null,
+      "artifact_bytes": null,
+      "acceptance": null,
+      "source_unchanged": true
+    },
+    "no-native-route": {
+      "outcome": "REJECTED",
+      "reason": "NO_VERIFIED_ROUTE",
+      "route": null,
+      "wall_s": 0.000242,
+      "cli_wall_s": 0.078297,
+      "timings_s": {
+        "selection": 2.2e-05,
+        "total_wall": 0.000242,
+        "parent_cpu": 0.00024
+      },
+      "sha256": null,
+      "artifact_bytes": null,
+      "acceptance": null,
+      "source_unchanged": true
+    },
+    "missing-baseline": {
+      "outcome": "INCOMPLETE",
+      "reason": "BASELINE_CONTRACT_REQUIRED",
+      "route": null,
+      "wall_s": 0.000232,
+      "cli_wall_s": 0.072375,
+      "timings_s": {
+        "selection": 1.7e-05,
+        "total_wall": 0.000232,
+        "parent_cpu": 0.00023
+      },
+      "sha256": null,
+      "artifact_bytes": null,
+      "acceptance": null,
+      "source_unchanged": true
+    },
+    "no-usage-permission": {
+      "outcome": "REJECTED",
+      "reason": "EXACT_USAGE_MAPPING_REQUIRED",
+      "route": null,
+      "wall_s": 0.000298,
+      "cli_wall_s": 0.060124,
+      "timings_s": {
+        "selection": 2.2e-05,
+        "total_wall": 0.000298,
+        "parent_cpu": 0.000296
+      },
+      "sha256": null,
+      "artifact_bytes": null,
+      "acceptance": null,
+      "source_unchanged": true
+    },
+    "dxf-existing": {
+      "outcome": "REJECTED",
+      "reason": "OUTPUT_EXISTS",
+      "route": "ezdxf-direct",
+      "wall_s": 0.000515,
+      "cli_wall_s": 0.09559,
+      "timings_s": {
+        "selection": 2.5e-05,
+        "total_wall": 0.000515,
+        "parent_cpu": 0.000514
+      },
+      "sha256": null,
+      "artifact_bytes": null,
+      "acceptance": null,
+      "source_unchanged": true
+    },
+    "dxf-source-alias": {
+      "outcome": "REJECTED",
+      "reason": "SOURCE_OUTPUT_ALIAS",
+      "route": null,
+      "wall_s": 0.000227,
+      "cli_wall_s": 0.056416,
+      "timings_s": {
+        "total_wall": 0.000227,
+        "parent_cpu": 0.000235
+      },
+      "sha256": null,
+      "artifact_bytes": null,
+      "acceptance": null,
+      "source_unchanged": true
+    },
+    "dxf-verify-unchanged-source": {
+      "outcome": "REJECTED",
+      "reason": "SOURCE_OUTPUT_ALIAS",
+      "route": null,
+      "wall_s": 0.000313,
+      "cli_wall_s": 0.085977,
+      "timings_s": {
+        "total_wall": 0.000313,
+        "parent_cpu": 0.000321
+      },
+      "sha256": null,
+      "artifact_bytes": null,
+      "acceptance": null,
+      "source_unchanged": true
+    },
+    "dxf-verify-wrong-radius": {
+      "outcome": "REJECTED",
+      "reason": "ACCEPTANCE_FAIL",
+      "route": "ezdxf-direct",
+      "wall_s": 0.361023,
+      "cli_wall_s": 0.502434,
+      "timings_s": {
+        "selection": 2.2e-05,
+        "backend_load": 0.346737,
+        "acceptance": 0.013373,
+        "total_wall": 0.361023,
+        "parent_cpu": 1.181965
+      },
+      "sha256": null,
+      "artifact_bytes": null,
+      "acceptance": "FAIL",
+      "source_unchanged": true
+    },
+    "step-verify-leaf-copy": {
+      "outcome": "REJECTED",
+      "reason": "ACCEPTANCE_FAIL",
+      "route": "bounded-STEP-split",
+      "wall_s": 2.755693,
+      "cli_wall_s": 3.485893,
+      "timings_s": {
+        "selection": 2.4e-05,
+        "backend_load": 2.169719,
+        "acceptance": 0.584917,
+        "total_wall": 2.755693,
+        "parent_cpu": 3.025024
+      },
+      "sha256": null,
+      "artifact_bytes": null,
+      "acceptance": "FAIL",
+      "source_unchanged": true
+    },
+    "step-verify-missing-file": {
+      "outcome": "INCOMPLETE",
+      "reason": "CANDIDATE_UNAVAILABLE",
+      "route": "bounded-STEP-split",
+      "wall_s": 0.000513,
+      "cli_wall_s": 0.059296,
+      "timings_s": {
+        "selection": 2.6e-05,
+        "total_wall": 0.000513,
+        "parent_cpu": 0.000513
+      },
+      "sha256": null,
+      "artifact_bytes": null,
+      "acceptance": null,
+      "source_unchanged": true
+    },
+    "unproven-source": {
+      "outcome": "REJECTED",
+      "reason": "UNPROVEN_SOURCE_FIXTURE",
+      "route": null,
+      "wall_s": 0.000365,
+      "cli_wall_s": 0.054079,
+      "timings_s": {
+        "selection": 2.1e-05,
+        "total_wall": 0.000365,
+        "parent_cpu": 0.000364
+      },
+      "sha256": null,
+      "artifact_bytes": null,
+      "acceptance": null,
+      "source_unchanged": true
+    }
+  },
+  "assertions": {
+    "actual_cli_catalog_two": true,
+    "two_execute_and_separate_verify": true,
+    "explicit_no_verified_route_early": true,
+    "stale_and_baseline_incomplete": true,
+    "no_artifact_overwrite": true,
+    "alias_refused": true,
+    "actual_wrong_radius_rejected": true,
+    "actual_leaf_copy_rejected": true,
+    "missing_candidate_incomplete": true,
+    "source_bytes_unchanged": true,
+    "accepted_receipts_bind_artifacts": true,
+    "only_accepted_execute_outputs": true,
+    "zero_paid_api_calls_cost_not_invented": true,
+    "step_actual_expected_exact_bytes": true,
+    "step_usage_contract_verified": true,
+    "source_and_output_timings_measured": true
+  },
+  "passed": 16,
+  "total": 16
+}

@@ -1,0 +1,52 @@
+{
+  "capability": "step-authorized-split-v01",
+  "schema": "AP214",
+  "operation": {
+    "kind": "set_B_local_x_mm",
+    "before": 10,
+    "after": 13
+  },
+  "target": "ROOT/S1/B",
+  "source_sha256": "d7bb3b88a602a6fd655b3d2b5f0baec2da4c8442d6ba7e67572d163c8c5ce7f0",
+  "scope": {
+    "geometry_paths": [
+      "ROOT/S1/B"
+    ],
+    "definition_change": "split_only_ROOT/S1_subassembly_definition",
+    "definition_partition": [
+      [
+        "ROOT"
+      ],
+      [
+        "ROOT/A",
+        "ROOT/S1/B",
+        "ROOT/S2/B"
+      ],
+      [
+        "ROOT/S1"
+      ],
+      [
+        "ROOT/S2"
+      ]
+    ]
+  },
+  "required": [
+    "geometry",
+    "root_path",
+    "definition_sharing",
+    "bom_quantity",
+    "local_placement",
+    "leaf_product_id",
+    "leaf_display_name",
+    "representation_context",
+    "native_load_diagnostics",
+    "occurrence_usage_id"
+  ],
+  "route": "bounded-STEP-split",
+  "usage_permission": {
+    "ROOT/S1/B": {
+      "from": "5",
+      "to": "split-local-B"
+    }
+  }
+}
