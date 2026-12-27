@@ -1,0 +1,89 @@
+{
+  "status": "INCOMPLETE",
+  "accepted_artifact": false,
+  "limitations": [
+    "upstream change request",
+    "speaker or PCB fit",
+    "acoustic or load suitability",
+    "complete device assembly",
+    "original BOM or manufacturing drawing",
+    "parametric source edit"
+  ],
+  "paid_api_calls": 0,
+  "charge_estimate": null,
+  "environment": {
+    "python": "3.12.16",
+    "cadquery": "2.7.0",
+    "ocp": "7.8.1.1",
+    "ezdxf": "1.4.5"
+  },
+  "reason": "three-body roundtrip not accepted; compare actual case",
+  "case_original": {
+    "valid": true,
+    "solids": 1,
+    "volume": 40659.5482969382,
+    "integration_estimate": 1.9712158773172472e-11,
+    "center": [
+      -0.013872578655697769,
+      -7.321163538324004,
+      -9.838789742964346
+    ],
+    "bbox": [
+      -60.000000100000015,
+      -67.5,
+      -13.600000099999999,
+      60.000000100000015,
+      67.5,
+      3.9000000000000075
+    ],
+    "area": 47111.479048369416,
+    "face_types": {
+      "CYLINDER": 85,
+      "PLANE": 292,
+      "CONE": 17,
+      "TORUS": 8
+    },
+    "default_volume": 40659.610212328545
+  },
+  "case_roundtrip": {
+    "valid": false,
+    "solids": 1,
+    "volume": 40633.097713330964,
+    "integration_estimate": 1.9684316929945516e-11,
+    "center": [
+      0.009398205886694865,
+      -7.320814530581041,
+      -9.839012193393145
+    ],
+    "bbox": [
+      -60.0000001,
+      -67.5,
+      -13.6000001,
+      60.00000010000233,
+      67.500000000001,
+      3.9000000000016986
+    ],
+    "area": 47091.41727101483,
+    "face_types": {
+      "CYLINDER": 85,
+      "PLANE": 292,
+      "CONE": 17,
+      "TORUS": 8
+    },
+    "default_volume": 40633.156984406975
+  },
+  "case_equal": false,
+  "boolean_cut_observation": {
+    "source_minus_output_mm3": 0.0,
+    "output_minus_source_mm3": 0.0
+  },
+  "experimental_sha256": "bd663044cc0e1326ead5e629e5cf7ca6977ba3fa57627da9898a46da11d7b65b",
+  "input_hashes": {
+    "upstream.FCStd": "0adaae78834c6298c1e16d8a454e0749c167caf44557b1ddd3e03527712b34df",
+    "speaker_adapter.step": "aabf1f20568a6b4aa2fa840f0dc5417279a0e0b1e87eed3a9284cf2ffc456ceb",
+    "spacer.step": "a6577c1ab12c8f373eb3ed857f0acd58236d84578e91fa3042abc73bba966f3f"
+  },
+  "source_unchanged": true,
+  "wall_s": 40.615509,
+  "cpu_s": 63.980436
+}

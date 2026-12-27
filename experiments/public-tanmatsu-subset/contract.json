@@ -1,0 +1,12 @@
+{
+  "case": "tanmatsu-release6-speaker-adapter-floor-research",
+  "source_commit": "09a81249c02787f4dc9183d4df942b4111e8dded",
+  "source_release": "release-6",
+  "scope": "Selected two authored bodies only; case is unchanged interference reference, not accepted assembly output",
+  "target": {"body": "Body002", "product": "speaker_adapter", "face": "unique planar recessed floor local z=0.6", "operation": "add material within exact original floor footprint", "old_mm": 0.6, "new_mm": 0.8},
+  "required": ["valid_closed_solid", "exact_local_material_addition", "unchanged_outer_envelope", "zero_added_intersection_case_spacer", "source_placement_preservation", "two_part_derived_inventory", "actual_section_drawing_correspondence", "source_bytes_unchanged"],
+  "authorized_geometry": ["speaker_adapter recessed floor only"],
+  "derived_inventory": {"spacer": 1, "speaker_adapter": 1},
+  "tolerances": {"geometry_mm": 0.00001, "volume_mm3": 0.001, "area_mm2": 0.002},
+  "not_claimed": ["upstream change request", "speaker or PCB fit", "acoustic or load suitability", "complete device assembly", "original BOM or manufacturing drawing", "parametric source edit"]
+}

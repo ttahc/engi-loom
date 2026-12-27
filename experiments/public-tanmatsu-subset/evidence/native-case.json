@@ -1,0 +1,19 @@
+{
+  "version": [
+    "1",
+    "0",
+    "0",
+    "",
+    "https://code.launchpad.net/~vcs-imports/freecad/trunk",
+    "2026/08/25 11:49:11"
+  ],
+  "occt": "7.8.1",
+  "source_valid": true,
+  "source_volume_mm3": 40659.610212328545,
+  "output_valid": false,
+  "output_volume_mm3": 40633.096155820764,
+  "source_sha256": "0adaae78834c6298c1e16d8a454e0749c167caf44557b1ddd3e03527712b34df",
+  "output_step_sha256": "fc06c42c0f59767d64f18e9bf1ac670b39e4b04035af257db54197123a2f9563",
+  "wall_s": 4.531470071000058,
+  "status": "INCOMPLETE"
+}

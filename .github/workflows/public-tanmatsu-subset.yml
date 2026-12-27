@@ -1,0 +1,30 @@
+name: Public Tanmatsu derived delivery
+on:
+  push:
+    branches: [research/public-tanmatsu-subset-v01]
+    paths:
+      - experiments/public-tanmatsu-subset/**
+      - .github/workflows/public-tanmatsu-subset.yml
+permissions:
+  contents: read
+jobs:
+  replay:
+    runs-on: ubuntu-24.04
+    timeout-minutes: 12
+    steps:
+      - uses: actions/checkout@de0fac2e4500dabe0009e67214ff5f5447ce83dd
+        with:
+          persist-credentials: false
+      - uses: actions/setup-python@a309ff8b426b58ec0e2a45f0f869d46889d02405
+        with:
+          python-version: '3.12.16'
+          architecture: x64
+      - run: |
+          python -m pip install --only-binary=:all: -r requirements-research.txt -r experiments/step-assembly-matched-contract/requirements-step.txt
+          python -m pip check
+      - working-directory: experiments/public-tanmatsu-subset
+        run: |
+          sh fetch_inputs.sh ci-inputs
+          sha256sum -c evidence/package.sha256
+          unzip -q evidence/package.zip -d archive
+          python -B test_case.py --inputs ci-inputs --out ci-run --archive archive --diagnose-three
